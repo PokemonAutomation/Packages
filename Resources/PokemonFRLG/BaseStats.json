@@ -1901,7 +1901,7 @@
     },
     "latios": {
         "baseStats": [80,90,80,130,110,110],
-        "genderThreshold": -2,
+        "genderThreshold": -1,
         "abilities": ["Levitate"]
     },
     "kyogre": {
