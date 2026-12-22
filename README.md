@@ -25,7 +25,7 @@ To create slugs for Pokémon forms, we have following rules:
 
 - Mega forms add "-mega" to the end of the slug, e.g. `lucario-mega`, `charizard-mega-x`.
 
-- Regional forms add "-\<region_name\>" to the end of the slug, e.g. `rattata-alola`. If a Pokémon species has a new regional form in an upcoming generation, we don't retroactively add a regional name to the base form's slug to ensure backward comaptibility. For example, Kantonian rattata is still `rattata`. We don't use `rattata-kanto`.
+- Regional forms add "-\<region_name\>" to the end of the slug, e.g. `rattata-alola`. If a Pokémon species has a new regional form in an upcoming generation, we don't retroactively add a regional name to the base form's slug to ensure backward compatibility. For example, Kantonian rattata is still `rattata`. We don't use `rattata-kanto`.
 
 - Gigantamax forms add "-gmax" to the end of the slug, e.g. `venusaur-gmax`.
 
@@ -58,7 +58,7 @@ This file is built by *Scripts/build_all_form_display_map.py* using data in othe
 ### *Pokemon/GeneralFormDisplayMap.json*
 A dictionary of Pokémon species slug -> list of tuples. Each tuple represents a form of this species. Each tuple has two elements: the first is the form's slug; the second is the English display name of that form.
 
-This file lists all the general form differences that don't go to catgories of gender differences, regional forms, Mega forms and Gigantamax forms. Since there are only two species having special Terastallized forms, those forms are in this file as well.
+This file lists all the general form differences that don't go to categories of gender differences, regional forms, Mega forms and Gigantamax forms. Since there are only two species having special Terastallized forms, those forms are in this file as well.
 
 All the notes for **Pokemon/AllFormDisplayMap.json** apply in this file.
 
@@ -68,7 +68,7 @@ Collects all the Gigantamax forms. Each line is a Gigantamax form slug.
 
 ### *Pokemon/ImpossibleToDiscernForms.txt*
 Collects all the form groups that are impossible or almost impossible to tell apart the forms within each group.
-Each line is a such form group, where each group is those form slugs spearated by ", ".
+Each line is a such form group, where each group is those form slugs separated by ", ".
 
 ### *Pokemon/MajorGenderDifferenceList.txt*
 Collects all the Pokémon species or regional forms with very different gender appearances.

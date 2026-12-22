@@ -11,11 +11,11 @@ Input files/folders:
     Each file inside is named like poke_capture_<dex_id>_<form_id>_<gender>_<gmax>_<subform_id>_<f/b>_<n/r>.png
     The commit of the repo this script uses is: 08048a0ca180b3682dfef9d29f6291a2e1083927
     The sprite_size is controlled by the variable `sprite_size` in this script (currently set to 64).
-- Packages/SerialPrograms/Resources/Pokemon/Pokedex/Pokedex-National.json
+- Packages/Resources/Pokemon/Pokedex/Pokedex-National.json
     national Pokédex — list of all species slugs, used to determine ordering of sprites in the combined image
-- Packages/SerialPrograms/Resources/Pokemon/AllFormDisplayMap.json
+- Packages/Resources/Pokemon/AllFormDisplayMap.json
     maps each species to its visually distinct forms (output of build_all_form_display_map.py)
-- Packages/SerialPrograms/Scripts/AllFormHomeSpriteMap.json
+- Packages/Scripts/AllFormHomeSpriteMap.json
     maps each form slug (and shiny variant slug) to its Home sprite image filename
     (filename inside ../../HomeImages/<sprite_size>x<sprite_size>/). This JSON file is the output of
     build_all_form_home_sprite_map.py.
@@ -77,8 +77,8 @@ sprite_size = 64
 current_path: Path = Path(os.getcwd())
 
 git_root_dir: Path = get_git_root_dir(current_path)
-pokemon_folder_path: Path = git_root_dir / "Packages/SerialPrograms/Resources/Pokemon" 
-package_script_path: Path = git_root_dir / "Packages/SerialPrograms/Scripts/"
+pokemon_folder_path: Path = git_root_dir / "Packages/Resources/Pokemon" 
+package_script_path: Path = git_root_dir / "Packages/Scripts/"
 pokedex_json_path: Path = pokemon_folder_path / "Pokedex/Pokedex-National.json"
 home_image_dir = git_root_dir / "HomeImages" / f"{sprite_size}x{sprite_size}"
 
@@ -89,7 +89,7 @@ with open(str(pokedex_json_path), "r", encoding="utf-8") as f:
     pokedex = json.load(f)
 print(f"Pokedex size: {len(pokedex)}")
 
-all_form_map_json_path: Path = git_root_dir / "Packages/SerialPrograms/Resources/Pokemon/AllFormDisplayMap.json"
+all_form_map_json_path: Path = git_root_dir / "Packages/Resources/Pokemon/AllFormDisplayMap.json"
 with open(str(all_form_map_json_path), "r", encoding="utf-8") as f:
     all_form_map = json.load(f)
 
