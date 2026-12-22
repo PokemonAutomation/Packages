@@ -74,6 +74,9 @@
     "arceus": [
         "阿爾宙斯"
     ],
+    "archaludon": [
+        "鋁鋼橋龍"
+    ],
     "archen": [
         "始祖小鳥"
     ],
@@ -452,6 +455,9 @@
     "clobbopus": [
         "拳拳蛸"
     ],
+    "clodsire": [
+        "土王"
+    ],
     "cloyster": [
         "刺甲貝"
     ],
@@ -622,6 +628,9 @@
     ],
     "diglett": [
         "地鼠"
+    ],
+    "dipplin": [
+        "裹蜜蟲"
     ],
     "ditto": [
         "百變怪"
@@ -853,6 +862,9 @@
     "ferrothorn": [
         "堅果啞鈴"
     ],
+    "fezandipiti": [
+        "吉雉雞"
+    ],
     "fidough": [
         "狗仔包"
     ],
@@ -1080,6 +1092,9 @@
     "gothorita": [
         "哥德小童"
     ],
+    "gouging-fire": [
+        "破空焰"
+    ],
     "gourgeist": [
         "南瓜怪人"
     ],
@@ -1242,6 +1257,9 @@
     "huntail": [
         "獵斑魚"
     ],
+    "hydrapple": [
+        "蜜集大蛇"
+    ],
     "hydreigon": [
         "三首惡龍"
     ],
@@ -1272,14 +1290,23 @@
     "inteleon": [
         "千面避役"
     ],
+    "iron-boulder": [
+        "鐵磐岩"
+    ],
     "iron-bundle": [
         "鐵包袱"
+    ],
+    "iron-crown": [
+        "鐵頭殼"
     ],
     "iron-hands": [
         "鐵臂膀"
     ],
     "iron-jugulis": [
         "鐵脖頸"
+    ],
+    "iron-leaves": [
+        "鐵斑葉"
     ],
     "iron-moth": [
         "鐵毒蛾"
@@ -1777,6 +1804,9 @@
     "munchlax": [
         "小卡比獸"
     ],
+    "munkidori": [
+        "願增猿"
+    ],
     "munna": [
         "食夢夢"
     ],
@@ -1867,8 +1897,14 @@
     "oddish": [
         "走路草"
     ],
+    "ogerpon": [
+        "厄鬼椪"
+    ],
     "oinkologne": [
         "飄香豚"
+    ],
+    "okidogi": [
+        "夠讚狗"
     ],
     "omanyte": [
         "菊石獸"
@@ -1951,6 +1987,9 @@
     "pawniard": [
         "駒刀小兵"
     ],
+    "pecharunt": [
+        "桃歹郎"
+    ],
     "pelipper": [
         "大嘴鷗"
     ],
@@ -2031,6 +2070,9 @@
     ],
     "poliwrath": [
         "蚊香泳士"
+    ],
+    "poltchageist": [
+        "斯魔茶"
     ],
     "polteageist": [
         "怖思壺"
@@ -2113,6 +2155,9 @@
     ],
     "rabsca": [
         "蟲甲聖"
+    ],
+    "raging-bolt": [
+        "猛雷鼓"
     ],
     "raichu": [
         "雷丘",
@@ -2406,6 +2451,9 @@
     "simisear": [
         "爆香猿"
     ],
+    "sinistcha": [
+        "來悲粗茶"
+    ],
     "sinistea": [
         "來悲茶"
     ],
@@ -2694,6 +2742,9 @@
     "tepig": [
         "暖暖豬"
     ],
+    "terapagos": [
+        "太樂巴戈斯"
+    ],
     "terrakion": [
         "代拉基翁"
     ],
@@ -2936,6 +2987,9 @@
     ],
     "wailord": [
         "吼鯨王"
+    ],
+    "walking-wake": [
+        "波盪水"
     ],
     "walrein": [
         "帝牙海獅"

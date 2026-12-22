@@ -74,6 +74,9 @@
     "arceus": [
         "Arceus"
     ],
+    "archaludon": [
+        "Briduradon"
+    ],
     "archen": [
         "Flapteryx"
     ],
@@ -443,6 +446,9 @@
     "clobbopus": [
         "Klopptopus"
     ],
+    "clodsire": [
+        "Suelord"
+    ],
     "cloyster": [
         "Austos"
     ],
@@ -613,6 +619,9 @@
     ],
     "diglett": [
         "Digda"
+    ],
+    "dipplin": [
+        "Sirapfel"
     ],
     "ditto": [
         "Ditto"
@@ -836,6 +845,9 @@
     "ferrothorn": [
         "Tentantel"
     ],
+    "fezandipiti": [
+        "Beatori"
+    ],
     "fidough": [
         "Hefel"
     ],
@@ -1052,6 +1064,9 @@
     "gothorita": [
         "Hypnomorba"
     ],
+    "gouging-fire": [
+        "Keilflamme"
+    ],
     "gourgeist": [
         "Pumpdjinn"
     ],
@@ -1214,6 +1229,9 @@
     "huntail": [
         "Aalabyss"
     ],
+    "hydrapple": [
+        "Hydrapfel"
+    ],
     "hydreigon": [
         "Trikephalo"
     ],
@@ -1244,14 +1262,23 @@
     "inteleon": [
         "Intelleon"
     ],
+    "iron-boulder": [
+        "Eisenfels"
+    ],
     "iron-bundle": [
         "Eisenbündel"
+    ],
+    "iron-crown": [
+        "Eisenhaupt"
     ],
     "iron-hands": [
         "Eisenhand"
     ],
     "iron-jugulis": [
         "Eisenhals"
+    ],
+    "iron-leaves": [
+        "Eisenblatt"
     ],
     "iron-moth": [
         "Eisenfalter"
@@ -1733,6 +1760,9 @@
     "munchlax": [
         "Mampfaxo"
     ],
+    "munkidori": [
+        "Benesaru"
+    ],
     "munna": [
         "Somniam"
     ],
@@ -1820,8 +1850,14 @@
     "oddish": [
         "Myrapla"
     ],
+    "ogerpon": [
+        "Ogerpon"
+    ],
     "oinkologne": [
         "Fragrunz"
+    ],
+    "okidogi": [
+        "Boninu"
     ],
     "omanyte": [
         "Amonitas"
@@ -1904,6 +1940,9 @@
     "pawniard": [
         "Gladiantri"
     ],
+    "pecharunt": [
+        "Infamomo"
+    ],
     "pelipper": [
         "Pelipper"
     ],
@@ -1985,6 +2024,9 @@
     "poliwrath": [
         "Quappo"
     ],
+    "poltchageist": [
+        "Mortcha"
+    ],
     "polteageist": [
         "Mortipot"
     ],
@@ -2065,6 +2107,9 @@
     ],
     "rabsca": [
         "Skarabaks"
+    ],
+    "raging-bolt": [
+        "Furienblitz"
     ],
     "raichu": [
         "Raichu"
@@ -2344,6 +2389,9 @@
     ],
     "simisear": [
         "Grillchita"
+    ],
+    "sinistcha": [
+        "Fatalitcha"
     ],
     "sinistea": [
         "Fatalitee"
@@ -2630,6 +2678,9 @@
     "tepig": [
         "Floink"
     ],
+    "terapagos": [
+        "Terapagos"
+    ],
     "terrakion": [
         "Terrakium"
     ],
@@ -2869,6 +2920,9 @@
     ],
     "wailord": [
         "Wailord"
+    ],
+    "walking-wake": [
+        "Windewoge"
     ],
     "walrein": [
         "Walraisa"
