@@ -64,7 +64,7 @@
     "tauros-paldea": [
         [
             "tauros-paldea-aqua-breed",
-            "Paldean Tauros Combat Breed"
+            "Paldean Tauros Aqua Breed"
         ],
         [
             "tauros-paldea-blaze-breed",
@@ -72,7 +72,7 @@
         ],
         [
             "tauros-paldea-combat-breed",
-            "Paldean Tauros Aqua Breed"
+            "Paldean Tauros Combat Breed"
         ]
     ],
     "pichu": [
@@ -410,7 +410,7 @@
         ],
         [
             "arceus-fighting",
-            "Arceus Fight"
+            "Arceus Fighting"
         ],
         [
             "arceus-flying",
@@ -594,19 +594,19 @@
         ],
         [
             "genesect-chill-drive",
-            "Shock Drive Genesect"
-        ],
-        [
-            "genesect-douse-drive",
-            "Burn Drive Genesect"
-        ],
-        [
-            "genesect-shock-drive",
             "Chill Drive Genesect"
         ],
         [
-            "genesect-burn-drive",
+            "genesect-douse-drive",
             "Douse Drive Genesect"
+        ],
+        [
+            "genesect-shock-drive",
+            "Shock Drive Genesect"
+        ],
+        [
+            "genesect-burn-drive",
+            "Burn Drive Genesect"
         ]
     ],
     "greninja": [
@@ -1412,7 +1412,7 @@
         ],
         [
             "alcremie-gmax-shiny",
-            "shiny Gigantamax Alcremie"
+            "Shiny Gigantamax Alcremie"
         ]
     ],
     "eiscue": [
@@ -1540,11 +1540,11 @@
         ],
         [
             "squawkabilly-white-plumage",
-            "Squawkabilly Yellow Plumage"
+            "Squawkabilly White Plumage"
         ],
         [
             "squawkabilly-yellow-plumage",
-            "Squawkabilly White Plumage"
+            "Squawkabilly Yellow Plumage"
         ]
     ],
     "palafin": [
