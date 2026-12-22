@@ -47,7 +47,7 @@ def get_git_root_dir(current_path: Path) -> Path:
     original_path = current_path
     while current_path.name != 'Packages':
         if str(current_path) == "/":
-            raise RuntimeError(f"canot find root Git folder, Packages/ from path {original_path}")
+            raise RuntimeError(f"cannot find root Git folder, Packages/ from path {original_path}")
         current_path = current_path.parent
     return current_path.parent
 

@@ -41,7 +41,7 @@ def get_git_root_dir(current_path: Path) -> Path:
     original_path = current_path
     while current_path.name != 'Packages':
         if str(current_path) == "/":
-            raise RuntimeError(f"canot find root Git folder, Packages/ from path {original_path}")
+            raise RuntimeError(f"cannot find root Git folder, Packages/ from path {original_path}")
         current_path = current_path.parent
     return current_path.parent
 
@@ -77,8 +77,8 @@ all_image_names = sorted(all_image_names)
 # - mf: sprite is for both male and female, implying the pokemon can be male or female and there is no form differences between male and females
 # - mo: sprite is for male only
 # - fo: sprite is for female only
-# - md: sprite is for male only, both male and female in this pokemon species belong to the same techinical form, meaning they only differ by appearance
-# - fd: sprite is for female only, both male and female in this pokemon species belong to the same techinical form, meaning they only differ by appearance
+# - md: sprite is for male only, both male and female in this pokemon species belong to the same technical form, meaning they only differ by appearance
+# - fd: sprite is for female only, both male and female in this pokemon species belong to the same technical form, meaning they only differ by appearance
 # - uk: the pokemon has unknown gender
 #
 # <gigantamax> is either "g" for Gigantamax form or "n" for non-Gigantamax form
@@ -585,8 +585,8 @@ for dex_id, species in enumerate(pokedex):
 
     has_shiny_form = any(form.endswith("-shiny") for form in forms)
     if has_shiny_form: # and species != "minior":
-        print("Sepcial situation!")
-        print(f"Sepcies {species} has {len(forms)} forms: {forms}")
+        print("Special situation!")
+        print(f"Species {species} has {len(forms)} forms: {forms}")
         print(f"normal images: {len(normal_image_names)}")
         for image_path in normal_image_names:
             print(image_path)
