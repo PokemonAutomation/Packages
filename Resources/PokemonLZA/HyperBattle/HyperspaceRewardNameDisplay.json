@@ -1,7 +1,7 @@
 {
     "beast-ball": {
-        "chi_sim": "究極球",
-        "chi_tra": "究极球",
+        "chi_sim": "究极球",
+        "chi_tra": "究極球",
         "deu": "Ultraball",
         "eng": "Beast Ball",
         "fra": "Ultra Ball",
@@ -11,8 +11,8 @@
         "spa": "Ente Ball"
     },
     "dream-ball": {
-        "chi_sim": "夢境球",
-        "chi_tra": "梦境球",
+        "chi_sim": "梦境球",
+        "chi_tra": "夢境球",
         "deu": "Traumball",
         "eng": "Dream Ball",
         "fra": "Rêve Ball",
@@ -40,7 +40,7 @@
         "fra": "Copain Ball",
         "ita": "Friend Ball",
         "jpn": "フレンドボール",
-        "kor": "프랜드볼",
+        "kor": "프렌드볼",
         "spa": "Amigo Ball"
     },
     "heavy-ball": {
@@ -184,7 +184,7 @@
         "ita": "Baccapesca dimensionale",
         "jpn": "いじげんモモンのみ",
         "kor": "이차원 복슝열매",
-        "spa": ["Baya Meloc D", "Baya Duraz D"]
+        "spa": "Baya Meloc D"
     },
     "hyper-rawst-berry": {
         "chi_sim": "异次元莓莓果",
@@ -250,7 +250,7 @@
         "ita": "Baccacedro dimensionale",
         "jpn": "いじげんオボンのみ",
         "kor": "이차원 자뭉열매",
-        "spa": ["Baya Zidra D", "Baya Citrón D"]
+        "spa": "Baya Zidra D"
     },
     "hyper-pomeg-berry": {
         "chi_sim": "异次元榴石果",
@@ -408,7 +408,7 @@
     },
     "hyper-coba-berry": {
         "chi_sim": "异次元棱瓜果",
-        "chi_tra": "異次元棱瓜果",
+        "chi_tra": "異次元稜瓜果",
         "deu": "Dimensions-Kobabeere",
         "eng": "Hyper Coba Berry",
         "fra": "Extra Baie Cobaba",
@@ -496,7 +496,7 @@
     },
     "hyper-chilan-berry": {
         "chi_sim": "异次元灯浆果",
-        "chi_tra": "異次元姑娘果",
+        "chi_tra": "異次元燈漿果",
         "deu": "Dimensions-Latchibeere",
         "eng": "Hyper Chilan Berry",
         "fra": "Extra Baie Zalis",
