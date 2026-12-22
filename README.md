@@ -6,7 +6,7 @@ In this doc we define a Pokémon "species" to mean all the Pokémon that share t
 
 ## Slug
 
-A slug is a string that uniquely identify an object for a program to manage it. Each Pokémon and in-game item needs a slug for SerialPrograms to identify it internally.
+A slug is a string that uniquely identifies an object for a program to manage it. Each Pokémon and in-game item needs a slug for SerialPrograms to identify it internally.
 For example, slugs for all the Pokémon species can be found in [*Pokedex-National.json*](Resources/Pokemon/Pokedex/Pokedex-National.json).
 
 We set a slug to consist only of lowercase letters, digits and hyphens. To sanitize Pokémon names into slugs, we convert white spaces and special characters to hyphens if they are in the middle of a name:
@@ -50,7 +50,7 @@ The data for forms are mostly sourced from [this Bulbapedia page](https://bulbap
 
 Notes:
 - Shiny versions are not counted in this file as almost all forms have unique shiny counterparts. The only exceptions are rare cases like Alcremie and Minior. Multiple forms of them have the same shiny appearances. So to keep track of this, their unique shiny form slugs are included in this file.
-- Different Spinda appearance variations are not counted in this file. There are too many Spinda variations to collect any way!
+- Different Spinda appearance variations are not counted in this file. There are too many Spinda variations to collect anyway!
 - Technical forms that don't have unique appearances are not included in this file. For example, Rockruff has a technical form that has Own Tempo ability. Scatterbug and Spewpa have different technical forms that lead to different Vivillon forms when evolved. We don't count them in this file.
 
 This file is built by *Scripts/build_all_form_display_map.py* using data in other form-related files.
@@ -68,7 +68,7 @@ Collects all the Gigantamax forms. Each line is a Gigantamax form slug.
 
 ### *Pokemon/ImpossibleToDiscernForms.txt*
 Collects all the form groups that are impossible or almost impossible to tell apart the forms within each group.
-Each line is a such form group, where each group is those form slugs separated by ", ".
+Each line is such a form group, where each group is those form slugs separated by ", ".
 
 ### *Pokemon/MajorGenderDifferenceList.txt*
 Collects all the Pokémon species or regional forms with very different gender appearances.
