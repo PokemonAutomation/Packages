@@ -2,7 +2,7 @@
     "poke-ball": {
         "eng": "Poké Ball",
         "jpn": "モンスターボール",
-        "spa": "Poke Ball",
+        "spa": "Poké Ball",
         "fra": "Poké Ball",
         "deu": "Pokéball",
         "ita": "Poké Ball",
@@ -260,7 +260,7 @@
         "deu": "Safariball",
         "ita": "Safari Ball",
         "kor": "사파리볼",
-        "chi_sim": "狞猎球",
+        "chi_sim": "狩猎球",
         "chi_tra": "狩獵球"
     },
     "beast-ball": {
@@ -292,7 +292,7 @@
         "fra": "Parc Ball",
         "deu": "Parkball",
         "ita": "Parco Ball",
-        "kor": "파크볼 ",
+        "kor": "파크볼",
         "chi_sim": "公园球",
         "chi_tra": "公園球"
     },
@@ -781,7 +781,7 @@
         "spa": "Baya Kouba",
         "kor": "바코열매",
         "chi_sim": "棱瓜果",
-        "chi_tra": "棱瓜果"
+        "chi_tra": "稜瓜果"
     },
     "payapa-berry": {
         "eng": "Payapa Berry",
@@ -869,7 +869,7 @@
         "spa": "Baya Chilan",
         "kor": "카리열매",
         "chi_sim": "灯浆果",
-        "chi_tra": "姑娘果"
+        "chi_tra": "燈漿果"
     },
     "liechi-berry": {
         "eng": "Liechi Berry",

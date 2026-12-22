@@ -1,7 +1,7 @@
 {
     "beast-ball": {
-        "chi_sim": "究極球",
-        "chi_tra": "究极球",
+        "chi_sim": "究极球",
+        "chi_tra": "究極球",
         "deu": "Ultraball",
         "eng": "Beast Ball",
         "fra": "Ultra Ball",
@@ -11,8 +11,8 @@
         "spa": "Ente Ball"
     },
     "dream-ball": {
-        "chi_sim": "夢境球",
-        "chi_tra": "梦境球",
+        "chi_sim": "梦境球",
+        "chi_tra": "夢境球",
         "deu": "Traumball",
         "eng": "Dream Ball",
         "fra": "Rêve Ball",
@@ -40,7 +40,7 @@
         "fra": "Copain Ball",
         "ita": "Friend Ball",
         "jpn": "フレンドボール",
-        "kor": "프랜드볼",
+        "kor": "프렌드볼",
         "spa": "Amigo Ball"
     },
     "heavy-ball": {
@@ -532,7 +532,7 @@
         "chi_tra": "火",
         "deu": "Feuer",
         "eng": "Fire Tera Shards",
-        "fra": "Feuer",
+        "fra": "Feu",
         "ita": "Fuoco",
         "jpn": "ほのお",
         "kor": "불꽃",
@@ -660,7 +660,7 @@
         "spa": "Roca"
     },
     "ghost": {
-        "chi_sim": "幽靈",
+        "chi_sim": "幽灵",
         "chi_tra": "幽靈",
         "deu": "Geist",
         "eng": "Ghost Tera Shards",
