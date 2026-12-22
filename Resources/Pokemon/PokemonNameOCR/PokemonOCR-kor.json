@@ -74,6 +74,9 @@
     "arceus": [
         "아르세우스"
     ],
+    "archaludon": [
+        "브리두라스"
+    ],
     "archen": [
         "아켄"
     ],
@@ -451,6 +454,9 @@
     "clobbopus": [
         "때때무노"
     ],
+    "clodsire": [
+        "토오"
+    ],
     "cloyster": [
         "파르셀"
     ],
@@ -628,6 +634,9 @@
     ],
     "diglett": [
         "디그다"
+    ],
+    "dipplin": [
+        "과미르"
     ],
     "ditto": [
         "메타몽"
@@ -851,6 +860,9 @@
     "ferrothorn": [
         "너트령"
     ],
+    "fezandipiti": [
+        "기로치"
+    ],
     "fidough": [
         "쫀도기"
     ],
@@ -1068,6 +1080,9 @@
     "gothorita": [
         "고디보미"
     ],
+    "gouging-fire": [
+        "꿰뚫는화염"
+    ],
     "gourgeist": [
         "펌킨인"
     ],
@@ -1232,6 +1247,9 @@
     "huntail": [
         "헌테일"
     ],
+    "hydrapple": [
+        "과미드라"
+    ],
     "hydreigon": [
         "삼삼드래"
     ],
@@ -1262,14 +1280,23 @@
     "inteleon": [
         "인텔리레온"
     ],
+    "iron-boulder": [
+        "무쇠암석"
+    ],
     "iron-bundle": [
         "무쇠보따리"
+    ],
+    "iron-crown": [
+        "무쇠감투"
     ],
     "iron-hands": [
         "무쇠손"
     ],
     "iron-jugulis": [
         "무쇠머리"
+    ],
+    "iron-leaves": [
+        "무쇠잎새"
     ],
     "iron-moth": [
         "무쇠독나방"
@@ -1757,6 +1784,9 @@
     "munchlax": [
         "먹고자"
     ],
+    "munkidori": [
+        "이야후"
+    ],
     "munna": [
         "몽나"
     ],
@@ -1844,8 +1874,14 @@
     "oddish": [
         "뚜벅쵸"
     ],
+    "ogerpon": [
+        "오거폰"
+    ],
     "oinkologne": [
         "퍼퓨돈"
+    ],
+    "okidogi": [
+        "조타구"
     ],
     "omanyte": [
         "암나이트"
@@ -1928,6 +1964,9 @@
     "pawniard": [
         "자망칼"
     ],
+    "pecharunt": [
+        "복숭악동"
+    ],
     "pelipper": [
         "패리퍼"
     ],
@@ -2008,6 +2047,9 @@
     ],
     "poliwrath": [
         "강챙이"
+    ],
+    "poltchageist": [
+        "차데스"
     ],
     "polteageist": [
         "포트데스"
@@ -2092,6 +2134,9 @@
     ],
     "rabsca": [
         "베라카스"
+    ],
+    "raging-bolt": [
+        "날뛰는우레"
     ],
     "raichu": [
         "라이츄"
@@ -2373,6 +2418,9 @@
     ],
     "simisear": [
         "바오키"
+    ],
+    "sinistcha": [
+        "그우린차"
     ],
     "sinistea": [
         "데인차"
@@ -2660,6 +2708,9 @@
     "tepig": [
         "뚜꾸리"
     ],
+    "terapagos": [
+        "테라파고스"
+    ],
     "terrakion": [
         "테라키온"
     ],
@@ -2900,6 +2951,9 @@
     ],
     "wailord": [
         "고래왕"
+    ],
+    "walking-wake": [
+        "굽이치는물결"
     ],
     "walrein": [
         "씨카이저"

@@ -74,6 +74,9 @@
     "arceus": [
         "アルセウス"
     ],
+    "archaludon": [
+        "ブリジュラス"
+    ],
     "archen": [
         "アーケン"
     ],
@@ -445,6 +448,9 @@
     "clobbopus": [
         "タタッコ"
     ],
+    "clodsire": [
+        "ドオー"
+    ],
     "cloyster": [
         "パルシェン"
     ],
@@ -615,6 +621,9 @@
     ],
     "diglett": [
         "ディグダ"
+    ],
+    "dipplin": [
+        "カミッチュ"
     ],
     "ditto": [
         "メタモン"
@@ -839,6 +848,9 @@
     "ferrothorn": [
         "ナットレイ"
     ],
+    "fezandipiti": [
+        "キチキギス"
+    ],
     "fidough": [
         "パピモッチ"
     ],
@@ -1055,6 +1067,9 @@
     "gothorita": [
         "ゴチミル"
     ],
+    "gouging-fire": [
+        "ウガツホムラ"
+    ],
     "gourgeist": [
         "パンプジン"
     ],
@@ -1217,6 +1232,9 @@
     "huntail": [
         "ハンテール"
     ],
+    "hydrapple": [
+        "カミツオロチ"
+    ],
     "hydreigon": [
         "サザンドラ"
     ],
@@ -1247,14 +1265,23 @@
     "inteleon": [
         "インテレオン"
     ],
+    "iron-boulder": [
+        "テツノイワオ"
+    ],
     "iron-bundle": [
         "テツノツツミ"
+    ],
+    "iron-crown": [
+        "テツノカシラ"
     ],
     "iron-hands": [
         "テツノカイナ"
     ],
     "iron-jugulis": [
         "テツノコウベ"
+    ],
+    "iron-leaves": [
+        "テツノイサハ"
     ],
     "iron-moth": [
         "テツノドクガ"
@@ -1740,6 +1767,9 @@
     "munchlax": [
         "ゴンベ"
     ],
+    "munkidori": [
+        "マシマシラ"
+    ],
     "munna": [
         "ムンナ"
     ],
@@ -1827,8 +1857,14 @@
     "oddish": [
         "ナゾノクサ"
     ],
+    "ogerpon": [
+        "オーガポン"
+    ],
     "oinkologne": [
         "パフュートン"
+    ],
+    "okidogi": [
+        "イイネイヌ"
     ],
     "omanyte": [
         "オムナイト"
@@ -1911,6 +1947,9 @@
     "pawniard": [
         "コマタナ"
     ],
+    "pecharunt": [
+        "モモワロウ"
+    ],
     "pelipper": [
         "ペリッパー"
     ],
@@ -1992,6 +2031,9 @@
     "poliwrath": [
         "ニョロボン"
     ],
+    "poltchageist": [
+        "チャデス"
+    ],
     "polteageist": [
         "ポットデス"
     ],
@@ -2072,6 +2114,9 @@
     ],
     "rabsca": [
         "ベラカス"
+    ],
+    "raging-bolt": [
+        "タケルライコ"
     ],
     "raichu": [
         "ライチュウ"
@@ -2351,6 +2396,9 @@
     ],
     "simisear": [
         "バオッキー"
+    ],
+    "sinistcha": [
+        "ヤバソチャ"
     ],
     "sinistea": [
         "ヤバチャ"
@@ -2637,6 +2685,9 @@
     "tepig": [
         "ポカブ"
     ],
+    "terapagos": [
+        "テラパゴス"
+    ],
     "terrakion": [
         "テラキオン"
     ],
@@ -2877,6 +2928,9 @@
     ],
     "wailord": [
         "ホエルオー"
+    ],
+    "walking-wake": [
+        "ウネルミナモ"
     ],
     "walrein": [
         "トドゼルガ"
