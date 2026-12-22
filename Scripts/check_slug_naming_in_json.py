@@ -122,7 +122,7 @@ def find_json_files(folder_path):
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python check_json_naming.py <folder_path>")
+        print("Usage: python check_slug_naming_in_json.py <folder_path>")
         print("\nChecks all JSON files in the folder for invalid object keys (attribute names).")
         print("Only lowercase letters, digits, and hyphens (-) are allowed for keys.")
         print("\nNote: String values (like display text) are NOT checked.")

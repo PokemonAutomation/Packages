@@ -1,5 +1,5 @@
 # macOS hidden file
 .DS_Store
 
-ignore Jupyter Notebooks
+# ignore Jupyter Notebooks
 *.ipynb
