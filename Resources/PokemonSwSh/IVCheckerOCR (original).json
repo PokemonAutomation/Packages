@@ -12,7 +12,7 @@
         "No Good": [ "ダメかも" ],
         "Decent": [ "まあまあ" ],
         "Pretty Good": [ "かなりいい" ],
-        "Very Good": [ "すごぐいい" ],
+        "Very Good": [ "すごくいい" ],
         "Fantastic": [ "すばらしい" ],
         "Best": [ "さいこう" ],
         "Hyper trained!": [ "きたえた!" ]
@@ -56,8 +56,8 @@
     "kor": {
         "No Good": [ "별로인 듯" ],
         "Decent": [ "적 당 하 다" ],
-        "Pretty Good": [ "상당이 좋다" ],
-        "Very Good": [ "굉장이 좋다" ],
+        "Pretty Good": [ "상당히 좋다" ],
+        "Very Good": [ "굉장히 좋다" ],
         "Fantastic": [ "훌 륭 하 다" ],
         "Best": [ "최 고" ],
         "Hyper trained!": [ "단 련 되 었 다 !" ]

@@ -2834,7 +2834,7 @@
         "deu": "Hydropi",
         "ita": "Mudkip",
         "kor": "물짱이",
-        "chi_sim": "水躍鱼",
+        "chi_sim": "水跃鱼",
         "chi_tra": "水躍魚"
     },
     "marshtomp": {
@@ -2845,7 +2845,7 @@
         "deu": "Moorabbel",
         "ita": "Marshtomp",
         "kor": "늪짱이",
-        "chi_sim": "沼躍鱼",
+        "chi_sim": "沼跃鱼",
         "chi_tra": "沼躍魚"
     },
     "swampert": {
@@ -3428,7 +3428,7 @@
         "deu": "Minun",
         "ita": "Minun",
         "kor": "마이농",
-        "chi_sim": "負电拍拍",
+        "chi_sim": "负电拍拍",
         "chi_tra": "負電拍拍"
     },
     "volbeat": {
@@ -3725,7 +3725,7 @@
         "deu": "Schmerbe",
         "ita": "Barboach",
         "kor": "미꾸리",
-        "chi_sim": "泥泥鰍",
+        "chi_sim": "泥泥鳅",
         "chi_tra": "泥泥鰍"
     },
     "whiscash": {
@@ -8719,7 +8719,7 @@
         "deu": "Anego",
         "ita": "Nihilego",
         "kor": "텅비드",
-        "chi_sim": "虛吾伊德",
+        "chi_sim": "虚吾伊德",
         "chi_tra": "虛吾伊德"
     },
     "buzzwole": {
@@ -8874,7 +8874,7 @@
         "ita": "Zeraora",
         "kor": "제라오라",
         "chi_sim": "捷拉奥拉",
-        "chi_tra": "捷拉奥拉"
+        "chi_tra": "捷拉奧拉"
     },
     "meltan": {
         "eng": "Meltan",
@@ -9464,7 +9464,7 @@
         "jpn": "オーロンゲ",
         "spa": "Grimmsnarl",
         "fra": "Angoliath",
-        "deu": "Olangaa",
+        "deu": "Olangaar",
         "ita": "Grimmsnarl",
         "kor": "오롱털",
         "chi_sim": "长毛巨魔",
