@@ -327,7 +327,7 @@
         "types": ["electric", "steel"],
         "abilities": ["magnet-pull", "sturdy"]
     },
-    "farfetchd": {
+    "farfetch-d": {
         "types": ["normal", "flying"],
         "abilities": ["keen-eye", "inner-focus"]
     },
