@@ -1,7 +1,7 @@
 """
 Build a JSON resource file, AllFormDisplayMap.json that stores all the pokemon forms and their display names.
 
-See Packages/Resources/README.md on more details about AllFormDisplayMap.json.
+See Packages/README.md on more details about AllFormDisplayMap.json.
 
 Input files (all under Resources/Pokemon/):
 - Pokedex/Pokedex-National.json      : national Pokédex — list of all species slugs

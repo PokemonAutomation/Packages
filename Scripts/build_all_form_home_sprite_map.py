@@ -7,13 +7,13 @@ Input files/folders:
     repo. The repo is maintained by Zyro, at https://github.com/zyro670/HomeImages. The folder 128x128 hosts Home sprites of
     128x128 resolution. Each file inside is named like poke_capture_<dex_id>_<form_id>_<gender>_<gmax>_<subform_id>_<f/b>_<n/r>.png
     The commit of the repo this script uses is: 08048a0ca180b3682dfef9d29f6291a2e1083927
-- Packages/SerialPrograms/Resources/Pokemon/Pokedex/Pokedex-National.json
+- Packages/Resources/Pokemon/Pokedex/Pokedex-National.json
     national Pokédex — list of all species slugs
-- Packages/SerialPrograms/Resources/Pokemon/SpecialPokemonWithNoShinyForm.txt
+- Packages/Resources/Pokemon/SpecialPokemonWithNoShinyForm.txt
     species/forms that have no shiny sprite (one slug per line)
-- Packages/SerialPrograms/Resources/Pokemon/PokemonNameDisplay.json
+- Packages/Resources/Pokemon/PokemonNameDisplay.json
     English (and other language) display names for each species
-- Packages/SerialPrograms/Resources/Pokemon/AllFormDisplayMap.json
+- Packages/Resources/Pokemon/AllFormDisplayMap.json
     maps each species to its visually distinct forms (output of build_all_form_display_map.py)
 
 Output file (written to the current working directory):
@@ -97,7 +97,7 @@ print(len(all_image_names))
 
 
 # Load pokemon national dex
-pokemon_folder_path: Path = git_root_dir / "Packages/SerialPrograms/Resources/Pokemon" 
+pokemon_folder_path: Path = git_root_dir / "Packages/Resources/Pokemon" 
 pokedex_json_path: Path = pokemon_folder_path / "Pokedex/Pokedex-National.json"
 special_pokemon_with_no_shiny_path: Path = pokemon_folder_path / "SpecialPokemonWithNoShinyForm.txt"
 
@@ -111,7 +111,7 @@ pokemon_species_display_json_path = pokemon_folder_path / "PokemonNameDisplay.js
 with open(str(pokemon_species_display_json_path), "rb") as f:
     display_names = json.load(f)
 
-all_form_map_json_path: Path = git_root_dir / "Packages/SerialPrograms/Resources/Pokemon/AllFormDisplayMap.json"
+all_form_map_json_path: Path = git_root_dir / "Packages/Resources/Pokemon/AllFormDisplayMap.json"
 with open(str(all_form_map_json_path), "r", encoding="utf-8") as f:
     all_form_map = json.load(f)
 
