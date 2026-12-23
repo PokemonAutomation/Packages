@@ -1,0 +1,34 @@
+{
+    "spriteWidth": 40,
+    "spriteHeight": 40,
+    "spriteLocations": {
+        "paralysis": {
+            "top": 0,
+            "left": 0
+        },
+        "freeze": {
+            "top": 0,
+            "left": 40
+        },
+        "burn": {
+            "top": 0,
+            "left": 80
+        },
+        "poison": {
+            "top": 40,
+            "left": 0
+        },
+        "bad-poison": {
+            "top": 40,
+            "left": 40
+        },
+        "sleep": {
+            "top": 40,
+            "left": 80
+        },
+        "fainted": {
+            "top": 80,
+            "left": 0
+        }
+    }
+}

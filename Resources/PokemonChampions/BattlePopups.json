@@ -1,0 +1,60 @@
+{
+    "ability": {
+        "eng": [
+            "{pokemon:0}’s {ability:1}"
+        ],
+        "jpn": [
+            "{pokemon:0}の {ability:1}"
+        ],
+        "spa": [
+            "{ability:1} de {pokemon:0}"
+        ],
+        "fra": [
+            "{ability:1} {~de|d’}{pokemon:0}"
+        ],
+        "deu": [
+            "{ability:1} von {pokemon:0}"
+        ],
+        "ita": [
+            "{ability:1} di {pokemon:0}"
+        ],
+        "kor": [
+            "{pokemon:0}의 {ability:1}"
+        ],
+        "chi_sim": [
+            "{pokemon:0}的 {ability:1}"
+        ],
+        "chi_tra": [
+            "{pokemon:0}的 {ability:1}"
+        ]
+    },
+    "item": {
+        "eng": [
+            "{pokemon:0}’s {item:1}"
+        ],
+        "jpn": [
+            "{pokemon:0}の {item:1}"
+        ],
+        "spa": [
+            "{item:1} de {pokemon:0}"
+        ],
+        "fra": [
+            "{item:1} {~de|d’}{pokemon:0}"
+        ],
+        "deu": [
+            "{item:1} von {pokemon:0}"
+        ],
+        "ita": [
+            "{pokemon:0} usa {item:1}"
+        ],
+        "kor": [
+            "{pokemon:0}의 {item:1}"
+        ],
+        "chi_sim": [
+            "{pokemon:0}的 {item:1}"
+        ],
+        "chi_tra": [
+            "{pokemon:0}使用了 {item:1}！"
+        ]
+    }
+}

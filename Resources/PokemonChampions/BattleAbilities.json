@@ -1,0 +1,6273 @@
+{
+    "eng": {
+        "stench": [
+            "Stench"
+        ],
+        "drizzle": [
+            "Drizzle"
+        ],
+        "speed-boost": [
+            "Speed Boost"
+        ],
+        "battle-armor": [
+            "Battle Armor"
+        ],
+        "sturdy": [
+            "Sturdy"
+        ],
+        "damp": [
+            "Damp"
+        ],
+        "limber": [
+            "Limber"
+        ],
+        "sand-veil": [
+            "Sand Veil"
+        ],
+        "static": [
+            "Static"
+        ],
+        "volt-absorb": [
+            "Volt Absorb"
+        ],
+        "water-absorb": [
+            "Water Absorb"
+        ],
+        "oblivious": [
+            "Oblivious"
+        ],
+        "cloud-nine": [
+            "Cloud Nine"
+        ],
+        "compound-eyes": [
+            "Compound Eyes"
+        ],
+        "insomnia": [
+            "Insomnia"
+        ],
+        "color-change": [
+            "Color Change"
+        ],
+        "immunity": [
+            "Immunity"
+        ],
+        "flash-fire": [
+            "Flash Fire"
+        ],
+        "shield-dust": [
+            "Shield Dust"
+        ],
+        "own-tempo": [
+            "Own Tempo"
+        ],
+        "suction-cups": [
+            "Suction Cups"
+        ],
+        "intimidate": [
+            "Intimidate"
+        ],
+        "shadow-tag": [
+            "Shadow Tag"
+        ],
+        "rough-skin": [
+            "Rough Skin"
+        ],
+        "levitate": [
+            "Levitate"
+        ],
+        "effect-spore": [
+            "Effect Spore"
+        ],
+        "synchronize": [
+            "Synchronize"
+        ],
+        "clear-body": [
+            "Clear Body"
+        ],
+        "natural-cure": [
+            "Natural Cure"
+        ],
+        "lightning-rod": [
+            "Lightning Rod"
+        ],
+        "swift-swim": [
+            "Swift Swim"
+        ],
+        "chlorophyll": [
+            "Chlorophyll"
+        ],
+        "illuminate": [
+            "Illuminate"
+        ],
+        "trace": [
+            "Trace"
+        ],
+        "huge-power": [
+            "Huge Power"
+        ],
+        "poison-point": [
+            "Poison Point"
+        ],
+        "inner-focus": [
+            "Inner Focus"
+        ],
+        "magma-armor": [
+            "Magma Armor"
+        ],
+        "water-veil": [
+            "Water Veil"
+        ],
+        "soundproof": [
+            "Soundproof"
+        ],
+        "rain-dish": [
+            "Rain Dish"
+        ],
+        "sand-stream": [
+            "Sand Stream"
+        ],
+        "pressure": [
+            "Pressure"
+        ],
+        "thick-fat": [
+            "Thick Fat"
+        ],
+        "early-bird": [
+            "Early Bird"
+        ],
+        "flame-body": [
+            "Flame Body"
+        ],
+        "run-away": [
+            "Run Away"
+        ],
+        "keen-eye": [
+            "Keen Eye"
+        ],
+        "hyper-cutter": [
+            "Hyper Cutter"
+        ],
+        "pickup": [
+            "Pickup"
+        ],
+        "hustle": [
+            "Hustle"
+        ],
+        "cute-charm": [
+            "Cute Charm"
+        ],
+        "plus": [
+            "Plus"
+        ],
+        "minus": [
+            "Minus"
+        ],
+        "forecast": [
+            "Forecast"
+        ],
+        "sticky-hold": [
+            "Sticky Hold"
+        ],
+        "shed-skin": [
+            "Shed Skin"
+        ],
+        "guts": [
+            "Guts"
+        ],
+        "marvel-scale": [
+            "Marvel Scale"
+        ],
+        "liquid-ooze": [
+            "Liquid Ooze"
+        ],
+        "overgrow": [
+            "Overgrow"
+        ],
+        "blaze": [
+            "Blaze"
+        ],
+        "torrent": [
+            "Torrent"
+        ],
+        "swarm": [
+            "Swarm"
+        ],
+        "rock-head": [
+            "Rock Head"
+        ],
+        "drought": [
+            "Drought"
+        ],
+        "vital-spirit": [
+            "Vital Spirit"
+        ],
+        "white-smoke": [
+            "White Smoke"
+        ],
+        "pure-power": [
+            "Pure Power"
+        ],
+        "shell-armor": [
+            "Shell Armor"
+        ],
+        "tangled-feet": [
+            "Tangled Feet"
+        ],
+        "motor-drive": [
+            "Motor Drive"
+        ],
+        "rivalry": [
+            "Rivalry"
+        ],
+        "steadfast": [
+            "Steadfast"
+        ],
+        "snow-cloak": [
+            "Snow Cloak"
+        ],
+        "gluttony": [
+            "Gluttony"
+        ],
+        "anger-point": [
+            "Anger Point"
+        ],
+        "unburden": [
+            "Unburden"
+        ],
+        "heatproof": [
+            "Heatproof"
+        ],
+        "simple": [
+            "Simple"
+        ],
+        "dry-skin": [
+            "Dry Skin"
+        ],
+        "download": [
+            "Download"
+        ],
+        "iron-fist": [
+            "Iron Fist"
+        ],
+        "poison-heal": [
+            "Poison Heal"
+        ],
+        "adaptability": [
+            "Adaptability"
+        ],
+        "skill-link": [
+            "Skill Link"
+        ],
+        "hydration": [
+            "Hydration"
+        ],
+        "solar-power": [
+            "Solar Power"
+        ],
+        "quick-feet": [
+            "Quick Feet"
+        ],
+        "sniper": [
+            "Sniper"
+        ],
+        "magic-guard": [
+            "Magic Guard"
+        ],
+        "no-guard": [
+            "No Guard"
+        ],
+        "stall": [
+            "Stall"
+        ],
+        "technician": [
+            "Technician"
+        ],
+        "leaf-guard": [
+            "Leaf Guard"
+        ],
+        "klutz": [
+            "Klutz"
+        ],
+        "mold-breaker": [
+            "Mold Breaker"
+        ],
+        "super-luck": [
+            "Super Luck"
+        ],
+        "aftermath": [
+            "Aftermath"
+        ],
+        "anticipation": [
+            "Anticipation"
+        ],
+        "forewarn": [
+            "Forewarn"
+        ],
+        "unaware": [
+            "Unaware"
+        ],
+        "filter": [
+            "Filter"
+        ],
+        "slow-start": [
+            "Slow Start"
+        ],
+        "scrappy": [
+            "Scrappy"
+        ],
+        "storm-drain": [
+            "Storm Drain"
+        ],
+        "ice-body": [
+            "Ice Body"
+        ],
+        "solid-rock": [
+            "Solid Rock"
+        ],
+        "snow-warning": [
+            "Snow Warning"
+        ],
+        "frisk": [
+            "Frisk"
+        ],
+        "reckless": [
+            "Reckless"
+        ],
+        "pickpocket": [
+            "Pickpocket"
+        ],
+        "sheer-force": [
+            "Sheer Force"
+        ],
+        "contrary": [
+            "Contrary"
+        ],
+        "unnerve": [
+            "Unnerve"
+        ],
+        "defiant": [
+            "Defiant"
+        ],
+        "cursed-body": [
+            "Cursed Body"
+        ],
+        "healer": [
+            "Healer"
+        ],
+        "friend-guard": [
+            "Friend Guard"
+        ],
+        "weak-armor": [
+            "Weak Armor"
+        ],
+        "heavy-metal": [
+            "Heavy Metal"
+        ],
+        "light-metal": [
+            "Light Metal"
+        ],
+        "multiscale": [
+            "Multiscale"
+        ],
+        "toxic-boost": [
+            "Toxic Boost"
+        ],
+        "harvest": [
+            "Harvest"
+        ],
+        "telepathy": [
+            "Telepathy"
+        ],
+        "moody": [
+            "Moody"
+        ],
+        "overcoat": [
+            "Overcoat"
+        ],
+        "poison-touch": [
+            "Poison Touch"
+        ],
+        "regenerator": [
+            "Regenerator"
+        ],
+        "big-pecks": [
+            "Big Pecks"
+        ],
+        "sand-rush": [
+            "Sand Rush"
+        ],
+        "analytic": [
+            "Analytic"
+        ],
+        "illusion": [
+            "Illusion"
+        ],
+        "imposter": [
+            "Imposter"
+        ],
+        "infiltrator": [
+            "Infiltrator"
+        ],
+        "mummy": [
+            "Mummy"
+        ],
+        "moxie": [
+            "Moxie"
+        ],
+        "justified": [
+            "Justified"
+        ],
+        "rattled": [
+            "Rattled"
+        ],
+        "magic-bounce": [
+            "Magic Bounce"
+        ],
+        "sap-sipper": [
+            "Sap Sipper"
+        ],
+        "prankster": [
+            "Prankster"
+        ],
+        "sand-force": [
+            "Sand Force"
+        ],
+        "aroma-veil": [
+            "Aroma Veil"
+        ],
+        "flower-veil": [
+            "Flower Veil"
+        ],
+        "cheek-pouch": [
+            "Cheek Pouch"
+        ],
+        "protean": [
+            "Protean"
+        ],
+        "fur-coat": [
+            "Fur Coat"
+        ],
+        "magician": [
+            "Magician"
+        ],
+        "bulletproof": [
+            "Bulletproof"
+        ],
+        "competitive": [
+            "Competitive"
+        ],
+        "strong-jaw": [
+            "Strong Jaw"
+        ],
+        "refrigerate": [
+            "Refrigerate"
+        ],
+        "sweet-veil": [
+            "Sweet Veil"
+        ],
+        "stance-change": [
+            "Stance Change"
+        ],
+        "gale-wings": [
+            "Gale Wings"
+        ],
+        "mega-launcher": [
+            "Mega Launcher"
+        ],
+        "grass-pelt": [
+            "Grass Pelt"
+        ],
+        "symbiosis": [
+            "Symbiosis"
+        ],
+        "tough-claws": [
+            "Tough Claws"
+        ],
+        "pixilate": [
+            "Pixilate"
+        ],
+        "gooey": [
+            "Gooey"
+        ],
+        "aerilate": [
+            "Aerilate"
+        ],
+        "parental-bond": [
+            "Parental Bond"
+        ],
+        "fairy-aura": [
+            "Fairy Aura"
+        ],
+        "stamina": [
+            "Stamina"
+        ],
+        "emergency-exit": [
+            "Emergency Exit"
+        ],
+        "water-compaction": [
+            "Water Compaction"
+        ],
+        "merciless": [
+            "Merciless"
+        ],
+        "stakeout": [
+            "Stakeout"
+        ],
+        "water-bubble": [
+            "Water Bubble"
+        ],
+        "berserk": [
+            "Berserk"
+        ],
+        "slush-rush": [
+            "Slush Rush"
+        ],
+        "long-reach": [
+            "Long Reach"
+        ],
+        "liquid-voice": [
+            "Liquid Voice"
+        ],
+        "surge-surfer": [
+            "Surge Surfer"
+        ],
+        "disguise": [
+            "Disguise"
+        ],
+        "battle-bond": [
+            "Battle Bond"
+        ],
+        "corrosion": [
+            "Corrosion"
+        ],
+        "queenly-majesty": [
+            "Queenly Majesty"
+        ],
+        "innards-out": [
+            "Innards Out"
+        ],
+        "fluffy": [
+            "Fluffy"
+        ],
+        "tangling-hair": [
+            "Tangling Hair"
+        ],
+        "receiver": [
+            "Receiver"
+        ],
+        "electric-surge": [
+            "Electric Surge"
+        ],
+        "psychic-surge": [
+            "Psychic Surge"
+        ],
+        "grassy-surge": [
+            "Grassy Surge"
+        ],
+        "libero": [
+            "Libero"
+        ],
+        "mirror-armor": [
+            "Mirror Armor"
+        ],
+        "stalwart": [
+            "Stalwart"
+        ],
+        "punk-rock": [
+            "Punk Rock"
+        ],
+        "sand-spit": [
+            "Sand Spit"
+        ],
+        "ripen": [
+            "Ripen"
+        ],
+        "mimicry": [
+            "Mimicry"
+        ],
+        "screen-cleaner": [
+            "Screen Cleaner"
+        ],
+        "steely-spirit": [
+            "Steely Spirit"
+        ],
+        "wandering-spirit": [
+            "Wandering Spirit"
+        ],
+        "hunger-switch": [
+            "Hunger Switch"
+        ],
+        "quick-draw": [
+            "Quick Draw"
+        ],
+        "unseen-fist": [
+            "Unseen Fist"
+        ],
+        "curious-medicine": [
+            "Curious Medicine"
+        ],
+        "transistor": [
+            "Transistor"
+        ],
+        "dragons-maw": [
+            "Dragon’s Maw"
+        ],
+        "seed-sower": [
+            "Seed Sower"
+        ],
+        "thermal-exchange": [
+            "Thermal Exchange"
+        ],
+        "purifying-salt": [
+            "Purifying Salt"
+        ],
+        "guard-dog": [
+            "Guard Dog"
+        ],
+        "zero-to-hero": [
+            "Zero to Hero"
+        ],
+        "commander": [
+            "Commander"
+        ],
+        "electromorphosis": [
+            "Electromorphosis"
+        ],
+        "good-as-gold": [
+            "Good as Gold"
+        ],
+        "opportunist": [
+            "Opportunist"
+        ],
+        "cud-chew": [
+            "Cud Chew"
+        ],
+        "sharpness": [
+            "Sharpness"
+        ],
+        "supreme-overlord": [
+            "Supreme Overlord"
+        ],
+        "costar": [
+            "Costar"
+        ],
+        "toxic-debris": [
+            "Toxic Debris"
+        ],
+        "armor-tail": [
+            "Armor Tail"
+        ],
+        "earth-eater": [
+            "Earth Eater"
+        ],
+        "hospitality": [
+            "Hospitality"
+        ],
+        "supersweet-syrup": [
+            "Supersweet Syrup"
+        ],
+        "piercing-drill": [
+            "Piercing Drill"
+        ],
+        "dragonize": [
+            "Dragonize"
+        ],
+        "eelevate": [
+            "Eelevate"
+        ],
+        "mega-sol": [
+            "Mega Sol"
+        ],
+        "fire-mane": [
+            "Fire Mane"
+        ],
+        "spicy-spray": [
+            "Spicy Spray"
+        ],
+        "aura-guard": [
+            "Aura Guard"
+        ],
+        "special-order": [
+            "Special Order"
+        ]
+    },
+    "jpn": {
+        "stench": [
+            "あくしゅう"
+        ],
+        "drizzle": [
+            "あめふらし"
+        ],
+        "speed-boost": [
+            "かそく"
+        ],
+        "battle-armor": [
+            "カブトアーマー"
+        ],
+        "sturdy": [
+            "がんじょう"
+        ],
+        "damp": [
+            "しめりけ"
+        ],
+        "limber": [
+            "じゅうなん"
+        ],
+        "sand-veil": [
+            "すながくれ"
+        ],
+        "static": [
+            "せいでんき"
+        ],
+        "volt-absorb": [
+            "ちくでん"
+        ],
+        "water-absorb": [
+            "ちょすい"
+        ],
+        "oblivious": [
+            "どんかん"
+        ],
+        "cloud-nine": [
+            "ノーてんき"
+        ],
+        "compound-eyes": [
+            "ふくがん"
+        ],
+        "insomnia": [
+            "ふみん"
+        ],
+        "color-change": [
+            "へんしょく"
+        ],
+        "immunity": [
+            "めんえき"
+        ],
+        "flash-fire": [
+            "もらいび"
+        ],
+        "shield-dust": [
+            "りんぷん"
+        ],
+        "own-tempo": [
+            "マイペース"
+        ],
+        "suction-cups": [
+            "きゅうばん"
+        ],
+        "intimidate": [
+            "いかく"
+        ],
+        "shadow-tag": [
+            "かげふみ"
+        ],
+        "rough-skin": [
+            "さめはだ"
+        ],
+        "levitate": [
+            "ふゆう"
+        ],
+        "effect-spore": [
+            "ほうし"
+        ],
+        "synchronize": [
+            "シンクロ"
+        ],
+        "clear-body": [
+            "クリアボディ"
+        ],
+        "natural-cure": [
+            "しぜんかいふく"
+        ],
+        "lightning-rod": [
+            "ひらいしん"
+        ],
+        "swift-swim": [
+            "すいすい"
+        ],
+        "chlorophyll": [
+            "ようりょくそ"
+        ],
+        "illuminate": [
+            "はっこう"
+        ],
+        "trace": [
+            "トレース"
+        ],
+        "huge-power": [
+            "ちからもち"
+        ],
+        "poison-point": [
+            "どくのトゲ"
+        ],
+        "inner-focus": [
+            "せいしんりょく"
+        ],
+        "magma-armor": [
+            "マグマのよろい"
+        ],
+        "water-veil": [
+            "みずのベール"
+        ],
+        "soundproof": [
+            "ぼうおん"
+        ],
+        "rain-dish": [
+            "あめうけざら"
+        ],
+        "sand-stream": [
+            "すなおこし"
+        ],
+        "pressure": [
+            "プレッシャー"
+        ],
+        "thick-fat": [
+            "あついしぼう"
+        ],
+        "early-bird": [
+            "はやおき"
+        ],
+        "flame-body": [
+            "ほのおのからだ"
+        ],
+        "run-away": [
+            "にげあし"
+        ],
+        "keen-eye": [
+            "するどいめ"
+        ],
+        "hyper-cutter": [
+            "かいりきバサミ"
+        ],
+        "pickup": [
+            "ものひろい"
+        ],
+        "hustle": [
+            "はりきり"
+        ],
+        "cute-charm": [
+            "メロメロボディ"
+        ],
+        "plus": [
+            "プラス"
+        ],
+        "minus": [
+            "マイナス"
+        ],
+        "forecast": [
+            "てんきや"
+        ],
+        "sticky-hold": [
+            "ねんちゃく"
+        ],
+        "shed-skin": [
+            "だっぴ"
+        ],
+        "guts": [
+            "こんじょう"
+        ],
+        "marvel-scale": [
+            "ふしぎなうろこ"
+        ],
+        "liquid-ooze": [
+            "ヘドロえき"
+        ],
+        "overgrow": [
+            "しんりょく"
+        ],
+        "blaze": [
+            "もうか"
+        ],
+        "torrent": [
+            "げきりゅう"
+        ],
+        "swarm": [
+            "むしのしらせ"
+        ],
+        "rock-head": [
+            "いしあたま"
+        ],
+        "drought": [
+            "ひでり"
+        ],
+        "vital-spirit": [
+            "やるき"
+        ],
+        "white-smoke": [
+            "しろいけむり"
+        ],
+        "pure-power": [
+            "ヨガパワー"
+        ],
+        "shell-armor": [
+            "シェルアーマー"
+        ],
+        "tangled-feet": [
+            "ちどりあし"
+        ],
+        "motor-drive": [
+            "でんきエンジン"
+        ],
+        "rivalry": [
+            "とうそうしん"
+        ],
+        "steadfast": [
+            "ふくつのこころ"
+        ],
+        "snow-cloak": [
+            "ゆきがくれ"
+        ],
+        "gluttony": [
+            "くいしんぼう"
+        ],
+        "anger-point": [
+            "いかりのつぼ"
+        ],
+        "unburden": [
+            "かるわざ"
+        ],
+        "heatproof": [
+            "たいねつ"
+        ],
+        "simple": [
+            "たんじゅん"
+        ],
+        "dry-skin": [
+            "かんそうはだ"
+        ],
+        "download": [
+            "ダウンロード"
+        ],
+        "iron-fist": [
+            "てつのこぶし"
+        ],
+        "poison-heal": [
+            "ポイズンヒール"
+        ],
+        "adaptability": [
+            "てきおうりょく"
+        ],
+        "skill-link": [
+            "スキルリンク"
+        ],
+        "hydration": [
+            "うるおいボディ"
+        ],
+        "solar-power": [
+            "サンパワー"
+        ],
+        "quick-feet": [
+            "はやあし"
+        ],
+        "sniper": [
+            "スナイパー"
+        ],
+        "magic-guard": [
+            "マジックガード"
+        ],
+        "no-guard": [
+            "ノーガード"
+        ],
+        "stall": [
+            "あとだし"
+        ],
+        "technician": [
+            "テクニシャン"
+        ],
+        "leaf-guard": [
+            "リーフガード"
+        ],
+        "klutz": [
+            "ぶきよう"
+        ],
+        "mold-breaker": [
+            "かたやぶり"
+        ],
+        "super-luck": [
+            "きょううん"
+        ],
+        "aftermath": [
+            "ゆうばく"
+        ],
+        "anticipation": [
+            "きけんよち"
+        ],
+        "forewarn": [
+            "よちむ"
+        ],
+        "unaware": [
+            "てんねん"
+        ],
+        "filter": [
+            "フィルター"
+        ],
+        "slow-start": [
+            "スロースタート"
+        ],
+        "scrappy": [
+            "きもったま"
+        ],
+        "storm-drain": [
+            "よびみず"
+        ],
+        "ice-body": [
+            "アイスボディ"
+        ],
+        "solid-rock": [
+            "ハードロック"
+        ],
+        "snow-warning": [
+            "ゆきふらし"
+        ],
+        "frisk": [
+            "おみとおし"
+        ],
+        "reckless": [
+            "すてみ"
+        ],
+        "pickpocket": [
+            "わるいてぐせ"
+        ],
+        "sheer-force": [
+            "ちからずく"
+        ],
+        "contrary": [
+            "あまのじゃく"
+        ],
+        "unnerve": [
+            "きんちょうかん"
+        ],
+        "defiant": [
+            "まけんき"
+        ],
+        "cursed-body": [
+            "のろわれボディ"
+        ],
+        "healer": [
+            "いやしのこころ"
+        ],
+        "friend-guard": [
+            "フレンドガード"
+        ],
+        "weak-armor": [
+            "くだけるよろい"
+        ],
+        "heavy-metal": [
+            "ヘヴィメタル"
+        ],
+        "light-metal": [
+            "ライトメタル"
+        ],
+        "multiscale": [
+            "マルチスケイル"
+        ],
+        "toxic-boost": [
+            "どくぼうそう"
+        ],
+        "harvest": [
+            "しゅうかく"
+        ],
+        "telepathy": [
+            "テレパシー"
+        ],
+        "moody": [
+            "ムラっけ"
+        ],
+        "overcoat": [
+            "ぼうじん"
+        ],
+        "poison-touch": [
+            "どくしゅ"
+        ],
+        "regenerator": [
+            "さいせいりょく"
+        ],
+        "big-pecks": [
+            "はとむね"
+        ],
+        "sand-rush": [
+            "すなかき"
+        ],
+        "analytic": [
+            "アナライズ"
+        ],
+        "illusion": [
+            "イリュージョン"
+        ],
+        "imposter": [
+            "かわりもの"
+        ],
+        "infiltrator": [
+            "すりぬけ"
+        ],
+        "mummy": [
+            "ミイラ"
+        ],
+        "moxie": [
+            "じしんかじょう"
+        ],
+        "justified": [
+            "せいぎのこころ"
+        ],
+        "rattled": [
+            "びびり"
+        ],
+        "magic-bounce": [
+            "マジックミラー"
+        ],
+        "sap-sipper": [
+            "そうしょく"
+        ],
+        "prankster": [
+            "いたずらごころ"
+        ],
+        "sand-force": [
+            "すなのちから"
+        ],
+        "aroma-veil": [
+            "アロマベール"
+        ],
+        "flower-veil": [
+            "フラワーベール"
+        ],
+        "cheek-pouch": [
+            "ほおぶくろ"
+        ],
+        "protean": [
+            "へんげんじざい"
+        ],
+        "fur-coat": [
+            "ファーコート"
+        ],
+        "magician": [
+            "マジシャン"
+        ],
+        "bulletproof": [
+            "ぼうだん"
+        ],
+        "competitive": [
+            "かちき"
+        ],
+        "strong-jaw": [
+            "がんじょうあご"
+        ],
+        "refrigerate": [
+            "フリーズスキン"
+        ],
+        "sweet-veil": [
+            "スイートベール"
+        ],
+        "stance-change": [
+            "バトルスイッチ"
+        ],
+        "gale-wings": [
+            "はやてのつばさ"
+        ],
+        "mega-launcher": [
+            "メガランチャー"
+        ],
+        "grass-pelt": [
+            "くさのけがわ"
+        ],
+        "symbiosis": [
+            "きょうせい"
+        ],
+        "tough-claws": [
+            "かたいツメ"
+        ],
+        "pixilate": [
+            "フェアリースキン"
+        ],
+        "gooey": [
+            "ぬめぬめ"
+        ],
+        "aerilate": [
+            "スカイスキン"
+        ],
+        "parental-bond": [
+            "おやこあい"
+        ],
+        "fairy-aura": [
+            "フェアリーオーラ"
+        ],
+        "stamina": [
+            "じきゅうりょく"
+        ],
+        "emergency-exit": [
+            "ききかいひ"
+        ],
+        "water-compaction": [
+            "みずがため"
+        ],
+        "merciless": [
+            "ひとでなし"
+        ],
+        "stakeout": [
+            "はりこみ"
+        ],
+        "water-bubble": [
+            "すいほう"
+        ],
+        "berserk": [
+            "ぎゃくじょう"
+        ],
+        "slush-rush": [
+            "ゆきかき"
+        ],
+        "long-reach": [
+            "えんかく"
+        ],
+        "liquid-voice": [
+            "うるおいボイス"
+        ],
+        "surge-surfer": [
+            "サーフテール"
+        ],
+        "disguise": [
+            "ばけのかわ"
+        ],
+        "battle-bond": [
+            "きずなへんげ"
+        ],
+        "corrosion": [
+            "ふしょく"
+        ],
+        "queenly-majesty": [
+            "じょおうのいげん"
+        ],
+        "innards-out": [
+            "とびだすなかみ"
+        ],
+        "fluffy": [
+            "もふもふ"
+        ],
+        "tangling-hair": [
+            "カーリーヘアー"
+        ],
+        "receiver": [
+            "レシーバー"
+        ],
+        "electric-surge": [
+            "エレキメイカー"
+        ],
+        "psychic-surge": [
+            "サイコメイカー"
+        ],
+        "grassy-surge": [
+            "グラスメイカー"
+        ],
+        "libero": [
+            "リベロ"
+        ],
+        "mirror-armor": [
+            "ミラーアーマー"
+        ],
+        "stalwart": [
+            "すじがねいり"
+        ],
+        "punk-rock": [
+            "パンクロック"
+        ],
+        "sand-spit": [
+            "すなはき"
+        ],
+        "ripen": [
+            "じゅくせい"
+        ],
+        "mimicry": [
+            "ぎたい"
+        ],
+        "screen-cleaner": [
+            "バリアフリー"
+        ],
+        "steely-spirit": [
+            "はがねのせいしん"
+        ],
+        "wandering-spirit": [
+            "さまようたましい"
+        ],
+        "hunger-switch": [
+            "はらぺこスイッチ"
+        ],
+        "quick-draw": [
+            "クイックドロウ"
+        ],
+        "unseen-fist": [
+            "ふかしのこぶし"
+        ],
+        "curious-medicine": [
+            "きみょうなくすり"
+        ],
+        "transistor": [
+            "トランジスタ"
+        ],
+        "dragons-maw": [
+            "りゅうのあぎと"
+        ],
+        "seed-sower": [
+            "こぼれダネ"
+        ],
+        "thermal-exchange": [
+            "ねつこうかん"
+        ],
+        "purifying-salt": [
+            "きよめのしお"
+        ],
+        "guard-dog": [
+            "ばんけん"
+        ],
+        "zero-to-hero": [
+            "マイティチェンジ"
+        ],
+        "commander": [
+            "しれいとう"
+        ],
+        "electromorphosis": [
+            "でんきにかえる"
+        ],
+        "good-as-gold": [
+            "おうごんのからだ"
+        ],
+        "opportunist": [
+            "びんじょう"
+        ],
+        "cud-chew": [
+            "はんすう"
+        ],
+        "sharpness": [
+            "きれあじ"
+        ],
+        "supreme-overlord": [
+            "そうだいしょう"
+        ],
+        "costar": [
+            "きょうえん"
+        ],
+        "toxic-debris": [
+            "どくげしょう"
+        ],
+        "armor-tail": [
+            "テイルアーマー"
+        ],
+        "earth-eater": [
+            "どしょく"
+        ],
+        "hospitality": [
+            "おもてなし"
+        ],
+        "supersweet-syrup": [
+            "かんろなミツ"
+        ],
+        "piercing-drill": [
+            "かんつうドリル"
+        ],
+        "dragonize": [
+            "ドラゴンスキン"
+        ],
+        "eelevate": [
+            "うなぎのぼり"
+        ],
+        "mega-sol": [
+            "メガソーラー"
+        ],
+        "fire-mane": [
+            "ほのおのたてがみ"
+        ],
+        "spicy-spray": [
+            "とびだすハバネロ"
+        ],
+        "aura-guard": [
+            "はどうのぼうご"
+        ],
+        "special-order": [
+            "とくじょう"
+        ]
+    },
+    "spa": {
+        "stench": [
+            "Hedor"
+        ],
+        "drizzle": [
+            "Llovizna"
+        ],
+        "speed-boost": [
+            "Impulso"
+        ],
+        "battle-armor": [
+            "Armadura Batalla"
+        ],
+        "sturdy": [
+            "Robustez"
+        ],
+        "damp": [
+            "Humedad"
+        ],
+        "limber": [
+            "Flexibilidad"
+        ],
+        "sand-veil": [
+            "Velo Arena",
+            "Velo de Arena"
+        ],
+        "static": [
+            "Electricidad Estática"
+        ],
+        "volt-absorb": [
+            "Absorbe Electricidad",
+            "Absorbevoltios"
+        ],
+        "water-absorb": [
+            "Absorbe Agua",
+            "Absorbeagua"
+        ],
+        "oblivious": [
+            "Despiste",
+            "Despistado"
+        ],
+        "cloud-nine": [
+            "Aclimatación"
+        ],
+        "compound-eyes": [
+            "Ojo Compuesto"
+        ],
+        "insomnia": [
+            "Insomnio"
+        ],
+        "color-change": [
+            "Cambio Color",
+            "Cambio de Color"
+        ],
+        "immunity": [
+            "Inmunidad"
+        ],
+        "flash-fire": [
+            "Absorbe Fuego",
+            "Absorbefuego"
+        ],
+        "shield-dust": [
+            "Polvo Escudo"
+        ],
+        "own-tempo": [
+            "Ritmo Propio"
+        ],
+        "suction-cups": [
+            "Ventosas"
+        ],
+        "intimidate": [
+            "Intimidación"
+        ],
+        "shadow-tag": [
+            "Sombra Trampa"
+        ],
+        "rough-skin": [
+            "Piel Tosca"
+        ],
+        "levitate": [
+            "Levitación"
+        ],
+        "effect-spore": [
+            "Efecto Espora"
+        ],
+        "synchronize": [
+            "Sincronía"
+        ],
+        "clear-body": [
+            "Cuerpo Puro"
+        ],
+        "natural-cure": [
+            "Cura Natural",
+            "Curación Natural"
+        ],
+        "lightning-rod": [
+            "Pararrayos"
+        ],
+        "swift-swim": [
+            "Nado Rápido"
+        ],
+        "chlorophyll": [
+            "Clorofila"
+        ],
+        "illuminate": [
+            "Iluminación"
+        ],
+        "trace": [
+            "Calco"
+        ],
+        "huge-power": [
+            "Potencia"
+        ],
+        "poison-point": [
+            "Punto Tóxico"
+        ],
+        "inner-focus": [
+            "Fuerza Mental"
+        ],
+        "magma-armor": [
+            "Escudo Magma",
+            "Escudo de Magma"
+        ],
+        "water-veil": [
+            "Velo Agua",
+            "Velo de Agua"
+        ],
+        "soundproof": [
+            "Insonorizar",
+            "Insonorización"
+        ],
+        "rain-dish": [
+            "Cura Lluvia",
+            "Curación Pluvial"
+        ],
+        "sand-stream": [
+            "Chorro Arena",
+            "Chorro de Arena"
+        ],
+        "pressure": [
+            "Presión"
+        ],
+        "thick-fat": [
+            "Sebo"
+        ],
+        "early-bird": [
+            "Madrugar",
+            "Madrugador"
+        ],
+        "flame-body": [
+            "Cuerpo Llama",
+            "Cuerpo de Fuego"
+        ],
+        "run-away": [
+            "Fuga"
+        ],
+        "keen-eye": [
+            "Vista Lince",
+            "Perspicacia"
+        ],
+        "hyper-cutter": [
+            "Corte Fuerte"
+        ],
+        "pickup": [
+            "Recogida",
+            "Recolección"
+        ],
+        "hustle": [
+            "Entusiasmo"
+        ],
+        "cute-charm": [
+            "Gran Encanto"
+        ],
+        "plus": [
+            "Más"
+        ],
+        "minus": [
+            "Menos"
+        ],
+        "forecast": [
+            "Predicción"
+        ],
+        "sticky-hold": [
+            "Viscosidad"
+        ],
+        "shed-skin": [
+            "Mudar"
+        ],
+        "guts": [
+            "Agallas"
+        ],
+        "marvel-scale": [
+            "Escama Especial"
+        ],
+        "liquid-ooze": [
+            "Viscosecreción",
+            "Toxisecreción"
+        ],
+        "overgrow": [
+            "Espesura"
+        ],
+        "blaze": [
+            "Mar Llamas",
+            "Mar de Llamas"
+        ],
+        "torrent": [
+            "Torrente"
+        ],
+        "swarm": [
+            "Enjambre"
+        ],
+        "rock-head": [
+            "Cabeza Roca"
+        ],
+        "drought": [
+            "Sequía"
+        ],
+        "vital-spirit": [
+            "Espíritu Vital"
+        ],
+        "white-smoke": [
+            "Humo Blanco"
+        ],
+        "pure-power": [
+            "Energía Pura"
+        ],
+        "shell-armor": [
+            "Caparazón"
+        ],
+        "tangled-feet": [
+            "Tumbos",
+            "Tambaleo"
+        ],
+        "motor-drive": [
+            "Electromotor"
+        ],
+        "rivalry": [
+            "Rivalidad"
+        ],
+        "steadfast": [
+            "Impasible"
+        ],
+        "snow-cloak": [
+            "Manto Níveo"
+        ],
+        "gluttony": [
+            "Gula"
+        ],
+        "anger-point": [
+            "Irascible"
+        ],
+        "unburden": [
+            "Liviano"
+        ],
+        "heatproof": [
+            "Ignífugo"
+        ],
+        "simple": [
+            "Simple"
+        ],
+        "dry-skin": [
+            "Piel Seca"
+        ],
+        "download": [
+            "Descarga"
+        ],
+        "iron-fist": [
+            "Puño Férreo"
+        ],
+        "poison-heal": [
+            "Antídoto"
+        ],
+        "adaptability": [
+            "Adaptable"
+        ],
+        "skill-link": [
+            "Encadenado"
+        ],
+        "hydration": [
+            "Hidratación"
+        ],
+        "solar-power": [
+            "Poder Solar"
+        ],
+        "quick-feet": [
+            "Pies Rápidos"
+        ],
+        "sniper": [
+            "Francotirador",
+            "Puntería"
+        ],
+        "magic-guard": [
+            "Muro Mágico"
+        ],
+        "no-guard": [
+            "Indefenso"
+        ],
+        "stall": [
+            "Rezagado"
+        ],
+        "technician": [
+            "Experto"
+        ],
+        "leaf-guard": [
+            "Defensa Hoja"
+        ],
+        "klutz": [
+            "Zoquete",
+            "Torpeza"
+        ],
+        "mold-breaker": [
+            "Rompemoldes"
+        ],
+        "super-luck": [
+            "Afortunado",
+            "Supersuerte"
+        ],
+        "aftermath": [
+            "Detonación",
+            "Secuela"
+        ],
+        "anticipation": [
+            "Anticipación"
+        ],
+        "forewarn": [
+            "Alerta"
+        ],
+        "unaware": [
+            "Ignorante",
+            "Ignorancia"
+        ],
+        "filter": [
+            "Filtro"
+        ],
+        "slow-start": [
+            "Inicio Lento"
+        ],
+        "scrappy": [
+            "Intrépido"
+        ],
+        "storm-drain": [
+            "Colector"
+        ],
+        "ice-body": [
+            "Gélido",
+            "Cuerpo de Hielo"
+        ],
+        "solid-rock": [
+            "Roca Sólida"
+        ],
+        "snow-warning": [
+            "Nevada"
+        ],
+        "frisk": [
+            "Cacheo",
+            "Inspección"
+        ],
+        "reckless": [
+            "Audaz"
+        ],
+        "pickpocket": [
+            "Hurto"
+        ],
+        "sheer-force": [
+            "Potencia Bruta"
+        ],
+        "contrary": [
+            "Respondón"
+        ],
+        "unnerve": [
+            "Nerviosismo"
+        ],
+        "defiant": [
+            "Competitivo"
+        ],
+        "cursed-body": [
+            "Cuerpo Maldito"
+        ],
+        "healer": [
+            "Alma Cura",
+            "Alma Sanadora"
+        ],
+        "friend-guard": [
+            "Compiescolta"
+        ],
+        "weak-armor": [
+            "Armadura Frágil"
+        ],
+        "heavy-metal": [
+            "Metal Pesado"
+        ],
+        "light-metal": [
+            "Metal Liviano"
+        ],
+        "multiscale": [
+            "Multiescamas"
+        ],
+        "toxic-boost": [
+            "Ímpetu Tóxico"
+        ],
+        "harvest": [
+            "Cosecha"
+        ],
+        "telepathy": [
+            "Telepatía"
+        ],
+        "moody": [
+            "Veleta",
+            "Temperamental"
+        ],
+        "overcoat": [
+            "Funda"
+        ],
+        "poison-touch": [
+            "Toque Tóxico",
+            "Contacto Tóxico"
+        ],
+        "regenerator": [
+            "Regeneración"
+        ],
+        "big-pecks": [
+            "Sacapecho"
+        ],
+        "sand-rush": [
+            "Ímpetu Arena"
+        ],
+        "analytic": [
+            "Cálculo Final"
+        ],
+        "illusion": [
+            "Ilusión"
+        ],
+        "imposter": [
+            "Impostor"
+        ],
+        "infiltrator": [
+            "Allanamiento"
+        ],
+        "mummy": [
+            "Momia"
+        ],
+        "moxie": [
+            "Autoestima"
+        ],
+        "justified": [
+            "Justiciero"
+        ],
+        "rattled": [
+            "Cobardía"
+        ],
+        "magic-bounce": [
+            "Espejo Mágico"
+        ],
+        "sap-sipper": [
+            "Herbívoro"
+        ],
+        "prankster": [
+            "Bromista",
+            "Timador"
+        ],
+        "sand-force": [
+            "Poder Arena",
+            "Poder Arenoso"
+        ],
+        "aroma-veil": [
+            "Velo Aroma",
+            "Velo Aromático"
+        ],
+        "flower-veil": [
+            "Velo Flor",
+            "Velo Florido"
+        ],
+        "cheek-pouch": [
+            "Carrillo",
+            "Mejillas"
+        ],
+        "protean": [
+            "Mutatipo"
+        ],
+        "fur-coat": [
+            "Pelaje Recio"
+        ],
+        "magician": [
+            "Prestidigitador"
+        ],
+        "bulletproof": [
+            "Antibalas"
+        ],
+        "competitive": [
+            "Tenacidad"
+        ],
+        "strong-jaw": [
+            "Mandíbula Fuerte"
+        ],
+        "refrigerate": [
+            "Piel Helada"
+        ],
+        "sweet-veil": [
+            "Velo Dulce"
+        ],
+        "stance-change": [
+            "Cambio Táctico"
+        ],
+        "gale-wings": [
+            "Alas Vendaval"
+        ],
+        "mega-launcher": [
+            "Megadisparador",
+            "Megalanzador"
+        ],
+        "grass-pelt": [
+            "Manto Frondoso"
+        ],
+        "symbiosis": [
+            "Simbiosis"
+        ],
+        "tough-claws": [
+            "Garra Dura"
+        ],
+        "pixilate": [
+            "Piel Feérica"
+        ],
+        "gooey": [
+            "Baba"
+        ],
+        "aerilate": [
+            "Piel Celeste"
+        ],
+        "parental-bond": [
+            "Amor Filial"
+        ],
+        "fairy-aura": [
+            "Aura Feérica"
+        ],
+        "stamina": [
+            "Firmeza"
+        ],
+        "emergency-exit": [
+            "Retirada"
+        ],
+        "water-compaction": [
+            "Hidrorrefuerzo"
+        ],
+        "merciless": [
+            "Ensañamiento"
+        ],
+        "stakeout": [
+            "Vigilante"
+        ],
+        "water-bubble": [
+            "Pompa",
+            "Acuaburbuja"
+        ],
+        "berserk": [
+            "Cólera",
+            "Ira"
+        ],
+        "slush-rush": [
+            "Quitanieves"
+        ],
+        "long-reach": [
+            "Remoto"
+        ],
+        "liquid-voice": [
+            "Voz Fluida"
+        ],
+        "surge-surfer": [
+            "Cola Surf"
+        ],
+        "disguise": [
+            "Disfraz"
+        ],
+        "battle-bond": [
+            "Fuerte Afecto"
+        ],
+        "corrosion": [
+            "Corrosión"
+        ],
+        "queenly-majesty": [
+            "Regia Presencia"
+        ],
+        "innards-out": [
+            "Revés"
+        ],
+        "fluffy": [
+            "Peluche",
+            "Mullido"
+        ],
+        "tangling-hair": [
+            "Rizos Rebeldes"
+        ],
+        "receiver": [
+            "Receptor"
+        ],
+        "electric-surge": [
+            "Electrogénesis"
+        ],
+        "psychic-surge": [
+            "Psicogénesis"
+        ],
+        "grassy-surge": [
+            "Herbogénesis"
+        ],
+        "libero": [
+            "Líbero"
+        ],
+        "mirror-armor": [
+            "Coraza Reflejo"
+        ],
+        "stalwart": [
+            "Acérrimo"
+        ],
+        "punk-rock": [
+            "Punk Rock"
+        ],
+        "sand-spit": [
+            "Expulsarena"
+        ],
+        "ripen": [
+            "Maduración"
+        ],
+        "mimicry": [
+            "Mimetismo"
+        ],
+        "screen-cleaner": [
+            "Antibarrera"
+        ],
+        "steely-spirit": [
+            "Alma Acerada"
+        ],
+        "wandering-spirit": [
+            "Alma Errante"
+        ],
+        "hunger-switch": [
+            "Mutapetito"
+        ],
+        "quick-draw": [
+            "Mano Rápida"
+        ],
+        "unseen-fist": [
+            "Puño Invisible"
+        ],
+        "curious-medicine": [
+            "Medicina Extraña"
+        ],
+        "transistor": [
+            "Transistor"
+        ],
+        "dragons-maw": [
+            "Mandíbula Dragón"
+        ],
+        "seed-sower": [
+            "Disemillar"
+        ],
+        "thermal-exchange": [
+            "Termoconversión"
+        ],
+        "purifying-salt": [
+            "Sal Purificadora"
+        ],
+        "guard-dog": [
+            "Perro Guardián"
+        ],
+        "zero-to-hero": [
+            "Cambio Heroico"
+        ],
+        "commander": [
+            "Comandar",
+            "Comandante"
+        ],
+        "electromorphosis": [
+            "Dinamo",
+            "Dínamo"
+        ],
+        "good-as-gold": [
+            "Cuerpo Áureo"
+        ],
+        "opportunist": [
+            "Oportunista"
+        ],
+        "cud-chew": [
+            "Rumia"
+        ],
+        "sharpness": [
+            "Cortante"
+        ],
+        "supreme-overlord": [
+            "General Supremo"
+        ],
+        "costar": [
+            "Unísono"
+        ],
+        "toxic-debris": [
+            "Capa Tóxica"
+        ],
+        "armor-tail": [
+            "Cola Armadura"
+        ],
+        "earth-eater": [
+            "Geofagia"
+        ],
+        "hospitality": [
+            "Hospitalidad"
+        ],
+        "supersweet-syrup": [
+            "Néctar Dulce"
+        ],
+        "piercing-drill": [
+            "Turbotaladro"
+        ],
+        "dragonize": [
+            "Piel Dragontina",
+            "Piel Dracónica"
+        ],
+        "eelevate": [
+            "Impulso Anguila"
+        ],
+        "mega-sol": [
+            "Megasolar"
+        ],
+        "fire-mane": [
+            "Crin de Fuego",
+            "Melena de Fuego"
+        ],
+        "spicy-spray": [
+            "Salpicante"
+        ],
+        "aura-guard": [
+            "Aura Protectora"
+        ],
+        "special-order": [
+            "Comanda Especial",
+            "Menú Especial"
+        ]
+    },
+    "fra": {
+        "stench": [
+            "Puanteur"
+        ],
+        "drizzle": [
+            "Crachin"
+        ],
+        "speed-boost": [
+            "Turbo"
+        ],
+        "battle-armor": [
+            "Armurbaston"
+        ],
+        "sturdy": [
+            "Fermeté"
+        ],
+        "damp": [
+            "Moiteur"
+        ],
+        "limber": [
+            "Échauffement"
+        ],
+        "sand-veil": [
+            "Voile Sable"
+        ],
+        "static": [
+            "Statik"
+        ],
+        "volt-absorb": [
+            "Absorbe-Volt"
+        ],
+        "water-absorb": [
+            "Absorbe-Eau"
+        ],
+        "oblivious": [
+            "Benêt"
+        ],
+        "cloud-nine": [
+            "Ciel Gris"
+        ],
+        "compound-eyes": [
+            "Œil Composé"
+        ],
+        "insomnia": [
+            "Insomnia"
+        ],
+        "color-change": [
+            "Homochromie"
+        ],
+        "immunity": [
+            "Vaccin"
+        ],
+        "flash-fire": [
+            "Torche"
+        ],
+        "shield-dust": [
+            "Écran Poudre"
+        ],
+        "own-tempo": [
+            "Tempo Perso"
+        ],
+        "suction-cups": [
+            "Ventouse"
+        ],
+        "intimidate": [
+            "Intimidation"
+        ],
+        "shadow-tag": [
+            "Marque Ombre"
+        ],
+        "rough-skin": [
+            "Peau Dure"
+        ],
+        "levitate": [
+            "Lévitation"
+        ],
+        "effect-spore": [
+            "Pose Spore"
+        ],
+        "synchronize": [
+            "Synchro"
+        ],
+        "clear-body": [
+            "Corps Sain"
+        ],
+        "natural-cure": [
+            "Médic Nature"
+        ],
+        "lightning-rod": [
+            "Paratonnerre"
+        ],
+        "swift-swim": [
+            "Glissade"
+        ],
+        "chlorophyll": [
+            "Chlorophylle"
+        ],
+        "illuminate": [
+            "Luminescence"
+        ],
+        "trace": [
+            "Calque"
+        ],
+        "huge-power": [
+            "Coloforce"
+        ],
+        "poison-point": [
+            "Point Poison"
+        ],
+        "inner-focus": [
+            "Attention"
+        ],
+        "magma-armor": [
+            "Armumagma"
+        ],
+        "water-veil": [
+            "Ignifu-Voile"
+        ],
+        "soundproof": [
+            "Anti-Bruit"
+        ],
+        "rain-dish": [
+            "Cuvette"
+        ],
+        "sand-stream": [
+            "Sable Volant"
+        ],
+        "pressure": [
+            "Pression"
+        ],
+        "thick-fat": [
+            "Isograisse"
+        ],
+        "early-bird": [
+            "Matinal"
+        ],
+        "flame-body": [
+            "Corps Ardent"
+        ],
+        "run-away": [
+            "Fuite"
+        ],
+        "keen-eye": [
+            "Regard Vif"
+        ],
+        "hyper-cutter": [
+            "Hyper Cutter"
+        ],
+        "pickup": [
+            "Ramassage"
+        ],
+        "hustle": [
+            "Agitation"
+        ],
+        "cute-charm": [
+            "Joli Sourire"
+        ],
+        "plus": [
+            "Plus"
+        ],
+        "minus": [
+            "Moins"
+        ],
+        "forecast": [
+            "Météo"
+        ],
+        "sticky-hold": [
+            "Glu"
+        ],
+        "shed-skin": [
+            "Mue"
+        ],
+        "guts": [
+            "Cran"
+        ],
+        "marvel-scale": [
+            "Écaille Spéciale"
+        ],
+        "liquid-ooze": [
+            "Suintement"
+        ],
+        "overgrow": [
+            "Engrais"
+        ],
+        "blaze": [
+            "Brasier"
+        ],
+        "torrent": [
+            "Torrent"
+        ],
+        "swarm": [
+            "Essaim"
+        ],
+        "rock-head": [
+            "Tête de Roc"
+        ],
+        "drought": [
+            "Sécheresse"
+        ],
+        "vital-spirit": [
+            "Esprit Vital"
+        ],
+        "white-smoke": [
+            "Écran Fumée"
+        ],
+        "pure-power": [
+            "Force Pure"
+        ],
+        "shell-armor": [
+            "Coque Armure"
+        ],
+        "tangled-feet": [
+            "Pieds Confus"
+        ],
+        "motor-drive": [
+            "Motorisé"
+        ],
+        "rivalry": [
+            "Rivalité"
+        ],
+        "steadfast": [
+            "Impassible"
+        ],
+        "snow-cloak": [
+            "Rideau Neige"
+        ],
+        "gluttony": [
+            "Gloutonnerie"
+        ],
+        "anger-point": [
+            "Colérique"
+        ],
+        "unburden": [
+            "Délestage"
+        ],
+        "heatproof": [
+            "Ignifugé"
+        ],
+        "simple": [
+            "Simple"
+        ],
+        "dry-skin": [
+            "Peau Sèche"
+        ],
+        "download": [
+            "Télécharge"
+        ],
+        "iron-fist": [
+            "Poing de Fer"
+        ],
+        "poison-heal": [
+            "Soin Poison"
+        ],
+        "adaptability": [
+            "Adaptabilité"
+        ],
+        "skill-link": [
+            "Multi-Coups"
+        ],
+        "hydration": [
+            "Hydratation"
+        ],
+        "solar-power": [
+            "Force Soleil"
+        ],
+        "quick-feet": [
+            "Pied Véloce"
+        ],
+        "sniper": [
+            "Sniper"
+        ],
+        "magic-guard": [
+            "Garde Magik"
+        ],
+        "no-guard": [
+            "Annule Garde"
+        ],
+        "stall": [
+            "Frein"
+        ],
+        "technician": [
+            "Technicien"
+        ],
+        "leaf-guard": [
+            "Feuille Garde"
+        ],
+        "klutz": [
+            "Maladresse"
+        ],
+        "mold-breaker": [
+            "Brise Moule"
+        ],
+        "super-luck": [
+            "Chanceux"
+        ],
+        "aftermath": [
+            "Boom Final"
+        ],
+        "anticipation": [
+            "Anticipation"
+        ],
+        "forewarn": [
+            "Prédiction"
+        ],
+        "unaware": [
+            "Inconscient"
+        ],
+        "filter": [
+            "Filtre"
+        ],
+        "slow-start": [
+            "Début Calme"
+        ],
+        "scrappy": [
+            "Querelleur"
+        ],
+        "storm-drain": [
+            "Lavabo"
+        ],
+        "ice-body": [
+            "Corps Gel"
+        ],
+        "solid-rock": [
+            "Solide Roc"
+        ],
+        "snow-warning": [
+            "Alerte Neige"
+        ],
+        "frisk": [
+            "Fouille"
+        ],
+        "reckless": [
+            "Téméraire"
+        ],
+        "pickpocket": [
+            "Pickpocket"
+        ],
+        "sheer-force": [
+            "Sans Limite"
+        ],
+        "contrary": [
+            "Contestation"
+        ],
+        "unnerve": [
+            "Tension"
+        ],
+        "defiant": [
+            "Acharné"
+        ],
+        "cursed-body": [
+            "Corps Maudit"
+        ],
+        "healer": [
+            "Cœur Soin"
+        ],
+        "friend-guard": [
+            "Garde-Ami"
+        ],
+        "weak-armor": [
+            "Armurouillée"
+        ],
+        "heavy-metal": [
+            "Heavy Metal"
+        ],
+        "light-metal": [
+            "Light Metal"
+        ],
+        "multiscale": [
+            "Multiécaille"
+        ],
+        "toxic-boost": [
+            "Rage Poison"
+        ],
+        "harvest": [
+            "Récolte"
+        ],
+        "telepathy": [
+            "Télépathe"
+        ],
+        "moody": [
+            "Lunatique"
+        ],
+        "overcoat": [
+            "Envelocape"
+        ],
+        "poison-touch": [
+            "Toxitouche"
+        ],
+        "regenerator": [
+            "Régé-Force"
+        ],
+        "big-pecks": [
+            "Cœur de Coq"
+        ],
+        "sand-rush": [
+            "Baigne Sable"
+        ],
+        "analytic": [
+            "Analyste"
+        ],
+        "illusion": [
+            "Illusion"
+        ],
+        "imposter": [
+            "Imposteur"
+        ],
+        "infiltrator": [
+            "Infiltration"
+        ],
+        "mummy": [
+            "Momie"
+        ],
+        "moxie": [
+            "Impudence"
+        ],
+        "justified": [
+            "Cœur Noble"
+        ],
+        "rattled": [
+            "Phobique"
+        ],
+        "magic-bounce": [
+            "Miroir Magik"
+        ],
+        "sap-sipper": [
+            "Herbivore"
+        ],
+        "prankster": [
+            "Farceur"
+        ],
+        "sand-force": [
+            "Force Sable"
+        ],
+        "aroma-veil": [
+            "Aroma-Voile"
+        ],
+        "flower-veil": [
+            "Flora-Voile"
+        ],
+        "cheek-pouch": [
+            "Bajoues"
+        ],
+        "protean": [
+            "Protéen"
+        ],
+        "fur-coat": [
+            "Toison Épaisse"
+        ],
+        "magician": [
+            "Magicien"
+        ],
+        "bulletproof": [
+            "Pare-Balles"
+        ],
+        "competitive": [
+            "Battant"
+        ],
+        "strong-jaw": [
+            "Prognathe"
+        ],
+        "refrigerate": [
+            "Peau Gelée"
+        ],
+        "sweet-veil": [
+            "Gluco-Voile"
+        ],
+        "stance-change": [
+            "Déclic Tactique"
+        ],
+        "gale-wings": [
+            "Ailes Bourrasque"
+        ],
+        "mega-launcher": [
+            "Méga Blaster"
+        ],
+        "grass-pelt": [
+            "Toison Herbue"
+        ],
+        "symbiosis": [
+            "Symbiose"
+        ],
+        "tough-claws": [
+            "Griffe Dure"
+        ],
+        "pixilate": [
+            "Peau Féérique"
+        ],
+        "gooey": [
+            "Poisseux"
+        ],
+        "aerilate": [
+            "Peau Céleste"
+        ],
+        "parental-bond": [
+            "Amour Filial"
+        ],
+        "fairy-aura": [
+            "Aura Féérique"
+        ],
+        "stamina": [
+            "Endurance"
+        ],
+        "emergency-exit": [
+            "Repli Tactique"
+        ],
+        "water-compaction": [
+            "Sable Humide"
+        ],
+        "merciless": [
+            "Cruauté"
+        ],
+        "stakeout": [
+            "Filature"
+        ],
+        "water-bubble": [
+            "Aquabulle"
+        ],
+        "berserk": [
+            "Folle Furie"
+        ],
+        "slush-rush": [
+            "Chasse-Neige"
+        ],
+        "long-reach": [
+            "Longue Portée"
+        ],
+        "liquid-voice": [
+            "Hydrata-Son"
+        ],
+        "surge-surfer": [
+            "Surf Caudal"
+        ],
+        "disguise": [
+            "Fantômasque"
+        ],
+        "battle-bond": [
+            "Synergie"
+        ],
+        "corrosion": [
+            "Corrosion"
+        ],
+        "queenly-majesty": [
+            "Prestance Royale"
+        ],
+        "innards-out": [
+            "Expuls’Organes"
+        ],
+        "fluffy": [
+            "Boule de Poils"
+        ],
+        "tangling-hair": [
+            "Mèche Rebelle"
+        ],
+        "receiver": [
+            "Receveur"
+        ],
+        "electric-surge": [
+            "Créa-Élec"
+        ],
+        "psychic-surge": [
+            "Créa-Psy"
+        ],
+        "grassy-surge": [
+            "Créa-Herbe"
+        ],
+        "libero": [
+            "Libéro"
+        ],
+        "mirror-armor": [
+            "Armure Miroir"
+        ],
+        "stalwart": [
+            "Nerfs d’Acier"
+        ],
+        "punk-rock": [
+            "Punk Rock"
+        ],
+        "sand-spit": [
+            "Expul’Sable"
+        ],
+        "ripen": [
+            "Mûrissement"
+        ],
+        "mimicry": [
+            "Mimétisme"
+        ],
+        "screen-cleaner": [
+            "Brise-Barrière"
+        ],
+        "steely-spirit": [
+            "Boost Acier"
+        ],
+        "wandering-spirit": [
+            "Âme Vagabonde"
+        ],
+        "hunger-switch": [
+            "Déclic Fringale"
+        ],
+        "quick-draw": [
+            "Tir Vif"
+        ],
+        "unseen-fist": [
+            "Poing Invisible"
+        ],
+        "curious-medicine": [
+            "Breuvage Suspect"
+        ],
+        "transistor": [
+            "Transistor"
+        ],
+        "dragons-maw": [
+            "Dent de Dragon"
+        ],
+        "seed-sower": [
+            "Semencier"
+        ],
+        "thermal-exchange": [
+            "Thermodynamique"
+        ],
+        "purifying-salt": [
+            "Sel Purificateur"
+        ],
+        "guard-dog": [
+            "Chien de Garde"
+        ],
+        "zero-to-hero": [
+            "Supermutation"
+        ],
+        "commander": [
+            "Commandant"
+        ],
+        "electromorphosis": [
+            "Grecharge"
+        ],
+        "good-as-gold": [
+            "Corps en Or"
+        ],
+        "opportunist": [
+            "Opportuniste"
+        ],
+        "cud-chew": [
+            "Ruminant"
+        ],
+        "sharpness": [
+            "Incisif"
+        ],
+        "supreme-overlord": [
+            "Général Suprême"
+        ],
+        "costar": [
+            "Collab"
+        ],
+        "toxic-debris": [
+            "Dépôt Toxique"
+        ],
+        "armor-tail": [
+            "Armure Caudale"
+        ],
+        "earth-eater": [
+            "Absorbe-Terre"
+        ],
+        "hospitality": [
+            "Aux Petits Soins"
+        ],
+        "supersweet-syrup": [
+            "Nectar Mielleux"
+        ],
+        "piercing-drill": [
+            "Transperceuse"
+        ],
+        "dragonize": [
+            "Peau Draconique"
+        ],
+        "eelevate": [
+            "Lévitaboost"
+        ],
+        "mega-sol": [
+            "Méga-Soleil"
+        ],
+        "fire-mane": [
+            "Crinière de Feu"
+        ],
+        "spicy-spray": [
+            "Habanéruption"
+        ],
+        "aura-guard": [
+            "Aura Protectrice"
+        ],
+        "special-order": [
+            "Saveur Spéciale"
+        ]
+    },
+    "deu": {
+        "stench": [
+            "Duftnote"
+        ],
+        "drizzle": [
+            "Niesel"
+        ],
+        "speed-boost": [
+            "Temposchub"
+        ],
+        "battle-armor": [
+            "Kampfpanzer"
+        ],
+        "sturdy": [
+            "Robustheit"
+        ],
+        "damp": [
+            "Feuchtigkeit"
+        ],
+        "limber": [
+            "Flexibilität"
+        ],
+        "sand-veil": [
+            "Sandschleier"
+        ],
+        "static": [
+            "Statik"
+        ],
+        "volt-absorb": [
+            "Voltabsorber"
+        ],
+        "water-absorb": [
+            "H2O-Absorber"
+        ],
+        "oblivious": [
+            "Dösigkeit"
+        ],
+        "cloud-nine": [
+            "Wolke Sieben"
+        ],
+        "compound-eyes": [
+            "Facettenauge"
+        ],
+        "insomnia": [
+            "Insomnia"
+        ],
+        "color-change": [
+            "Farbwechsel"
+        ],
+        "immunity": [
+            "Immunität"
+        ],
+        "flash-fire": [
+            "Feuerfänger"
+        ],
+        "shield-dust": [
+            "Puderabwehr"
+        ],
+        "own-tempo": [
+            "Gleichmut"
+        ],
+        "suction-cups": [
+            "Saugnapf"
+        ],
+        "intimidate": [
+            "Bedroher"
+        ],
+        "shadow-tag": [
+            "Wegsperre"
+        ],
+        "rough-skin": [
+            "Rauhaut"
+        ],
+        "levitate": [
+            "Schwebe"
+        ],
+        "effect-spore": [
+            "Sporenwirt"
+        ],
+        "synchronize": [
+            "Synchro"
+        ],
+        "clear-body": [
+            "Neutraltorso"
+        ],
+        "natural-cure": [
+            "Innere Kraft"
+        ],
+        "lightning-rod": [
+            "Blitzfänger"
+        ],
+        "swift-swim": [
+            "Wassertempo"
+        ],
+        "chlorophyll": [
+            "Chlorophyll"
+        ],
+        "illuminate": [
+            "Erleuchtung"
+        ],
+        "trace": [
+            "Erfassen"
+        ],
+        "huge-power": [
+            "Kraftkoloss"
+        ],
+        "poison-point": [
+            "Giftdorn"
+        ],
+        "inner-focus": [
+            "Konzentrator"
+        ],
+        "magma-armor": [
+            "Magmapanzer"
+        ],
+        "water-veil": [
+            "Aquahülle"
+        ],
+        "soundproof": [
+            "Lärmschutz"
+        ],
+        "rain-dish": [
+            "Regengenuss"
+        ],
+        "sand-stream": [
+            "Sandsturm"
+        ],
+        "pressure": [
+            "Erzwinger"
+        ],
+        "thick-fat": [
+            "Speckschicht"
+        ],
+        "early-bird": [
+            "Frühwecker"
+        ],
+        "flame-body": [
+            "Flammkörper"
+        ],
+        "run-away": [
+            "Angsthase"
+        ],
+        "keen-eye": [
+            "Adlerauge"
+        ],
+        "hyper-cutter": [
+            "Scherenmacht"
+        ],
+        "pickup": [
+            "Mitnahme"
+        ],
+        "hustle": [
+            "Übereifer"
+        ],
+        "cute-charm": [
+            "Charmebolzen"
+        ],
+        "plus": [
+            "Plus"
+        ],
+        "minus": [
+            "Minus"
+        ],
+        "forecast": [
+            "Prognose"
+        ],
+        "sticky-hold": [
+            "Klebekörper"
+        ],
+        "shed-skin": [
+            "Expidermis"
+        ],
+        "guts": [
+            "Adrenalin"
+        ],
+        "marvel-scale": [
+            "Notschutz"
+        ],
+        "liquid-ooze": [
+            "Kloakensoße"
+        ],
+        "overgrow": [
+            "Notdünger"
+        ],
+        "blaze": [
+            "Großbrand"
+        ],
+        "torrent": [
+            "Sturzbach"
+        ],
+        "swarm": [
+            "Hexaplaga"
+        ],
+        "rock-head": [
+            "Steinhaupt"
+        ],
+        "drought": [
+            "Dürre"
+        ],
+        "vital-spirit": [
+            "Munterkeit"
+        ],
+        "white-smoke": [
+            "Pulverrauch"
+        ],
+        "pure-power": [
+            "Mentalkraft"
+        ],
+        "shell-armor": [
+            "Panzerhaut"
+        ],
+        "tangled-feet": [
+            "Taumelschritt"
+        ],
+        "motor-drive": [
+            "Starthilfe"
+        ],
+        "rivalry": [
+            "Rivalität"
+        ],
+        "steadfast": [
+            "Felsenfest"
+        ],
+        "snow-cloak": [
+            "Schneemantel"
+        ],
+        "gluttony": [
+            "Völlerei"
+        ],
+        "anger-point": [
+            "Kurzschluss"
+        ],
+        "unburden": [
+            "Entlastung"
+        ],
+        "heatproof": [
+            "Hitzeschutz"
+        ],
+        "simple": [
+            "Wankelmut"
+        ],
+        "dry-skin": [
+            "Trockenheit"
+        ],
+        "download": [
+            "Download"
+        ],
+        "iron-fist": [
+            "Eisenfaust"
+        ],
+        "poison-heal": [
+            "Giftheilung"
+        ],
+        "adaptability": [
+            "Anpassung"
+        ],
+        "skill-link": [
+            "Wertelink"
+        ],
+        "hydration": [
+            "Hydration"
+        ],
+        "solar-power": [
+            "Solarkraft"
+        ],
+        "quick-feet": [
+            "Rasanz"
+        ],
+        "sniper": [
+            "Superschütze"
+        ],
+        "magic-guard": [
+            "Magieschild"
+        ],
+        "no-guard": [
+            "Schildlos"
+        ],
+        "stall": [
+            "Zeitspiel"
+        ],
+        "technician": [
+            "Techniker"
+        ],
+        "leaf-guard": [
+            "Floraschild"
+        ],
+        "klutz": [
+            "Tollpatsch"
+        ],
+        "mold-breaker": [
+            "Überbrückung"
+        ],
+        "super-luck": [
+            "Glückspilz"
+        ],
+        "aftermath": [
+            "Finalschlag"
+        ],
+        "anticipation": [
+            "Vorahnung"
+        ],
+        "forewarn": [
+            "Vorwarnung"
+        ],
+        "unaware": [
+            "Unkenntnis"
+        ],
+        "filter": [
+            "Filter"
+        ],
+        "slow-start": [
+            "Saumselig"
+        ],
+        "scrappy": [
+            "Rauflust"
+        ],
+        "storm-drain": [
+            "Sturmsog"
+        ],
+        "ice-body": [
+            "Eishaut"
+        ],
+        "solid-rock": [
+            "Felskern"
+        ],
+        "snow-warning": [
+            "Schneeschauer"
+        ],
+        "frisk": [
+            "Schnüffler"
+        ],
+        "reckless": [
+            "Achtlos"
+        ],
+        "pickpocket": [
+            "Langfinger"
+        ],
+        "sheer-force": [
+            "Rohe Gewalt"
+        ],
+        "contrary": [
+            "Umkehrung"
+        ],
+        "unnerve": [
+            "Anspannung"
+        ],
+        "defiant": [
+            "Siegeswille"
+        ],
+        "cursed-body": [
+            "Tastfluch"
+        ],
+        "healer": [
+            "Heilherz"
+        ],
+        "friend-guard": [
+            "Freundeshut"
+        ],
+        "weak-armor": [
+            "Bruchrüstung"
+        ],
+        "heavy-metal": [
+            "Schwermetall"
+        ],
+        "light-metal": [
+            "Leichtmetall"
+        ],
+        "multiscale": [
+            "Multischuppe"
+        ],
+        "toxic-boost": [
+            "Giftwahn"
+        ],
+        "harvest": [
+            "Reiche Ernte"
+        ],
+        "telepathy": [
+            "Telepathie"
+        ],
+        "moody": [
+            "Gefühlswippe"
+        ],
+        "overcoat": [
+            "Partikelschutz"
+        ],
+        "poison-touch": [
+            "Giftgriff"
+        ],
+        "regenerator": [
+            "Belebekraft"
+        ],
+        "big-pecks": [
+            "Brustbieter"
+        ],
+        "sand-rush": [
+            "Sandscharrer"
+        ],
+        "analytic": [
+            "Analyse"
+        ],
+        "illusion": [
+            "Trugbild"
+        ],
+        "imposter": [
+            "Doppelgänger"
+        ],
+        "infiltrator": [
+            "Schwebedurch"
+        ],
+        "mummy": [
+            "Mumie"
+        ],
+        "moxie": [
+            "Hochmut"
+        ],
+        "justified": [
+            "Redlichkeit"
+        ],
+        "rattled": [
+            "Hasenfuß"
+        ],
+        "magic-bounce": [
+            "Magiespiegel"
+        ],
+        "sap-sipper": [
+            "Vegetarier"
+        ],
+        "prankster": [
+            "Strolch"
+        ],
+        "sand-force": [
+            "Sandgewalt"
+        ],
+        "aroma-veil": [
+            "Dufthülle"
+        ],
+        "flower-veil": [
+            "Blütenhülle"
+        ],
+        "cheek-pouch": [
+            "Backentaschen"
+        ],
+        "protean": [
+            "Wandlungskunst"
+        ],
+        "fur-coat": [
+            "Fellkleid"
+        ],
+        "magician": [
+            "Zauberer"
+        ],
+        "bulletproof": [
+            "Kugelsicher"
+        ],
+        "competitive": [
+            "Unbeugsamkeit"
+        ],
+        "strong-jaw": [
+            "Titankiefer"
+        ],
+        "refrigerate": [
+            "Frostschicht"
+        ],
+        "sweet-veil": [
+            "Zuckerhülle"
+        ],
+        "stance-change": [
+            "Taktikwechsel"
+        ],
+        "gale-wings": [
+            "Orkanschwingen"
+        ],
+        "mega-launcher": [
+            "Megawumme"
+        ],
+        "grass-pelt": [
+            "Pflanzenpelz"
+        ],
+        "symbiosis": [
+            "Symbiose"
+        ],
+        "tough-claws": [
+            "Krallenwucht"
+        ],
+        "pixilate": [
+            "Feenschicht"
+        ],
+        "gooey": [
+            "Viskosität"
+        ],
+        "aerilate": [
+            "Zenithaut"
+        ],
+        "parental-bond": [
+            "Familienbande"
+        ],
+        "fairy-aura": [
+            "Feenaura"
+        ],
+        "stamina": [
+            "Zähigkeit"
+        ],
+        "emergency-exit": [
+            "Rückzug"
+        ],
+        "water-compaction": [
+            "Verklumpen"
+        ],
+        "merciless": [
+            "Quälerei"
+        ],
+        "stakeout": [
+            "Beschattung"
+        ],
+        "water-bubble": [
+            "Wasserblase"
+        ],
+        "berserk": [
+            "Wutausbruch"
+        ],
+        "slush-rush": [
+            "Schneescharrer"
+        ],
+        "long-reach": [
+            "Langstrecke"
+        ],
+        "liquid-voice": [
+            "Plätscherstimme"
+        ],
+        "surge-surfer": [
+            "Surf-Schweif"
+        ],
+        "disguise": [
+            "Kostümspuk"
+        ],
+        "battle-bond": [
+            "Freundschaftsakt"
+        ],
+        "corrosion": [
+            "Korrosion"
+        ],
+        "queenly-majesty": [
+            "Majestät"
+        ],
+        "innards-out": [
+            "Magenkrempler"
+        ],
+        "fluffy": [
+            "Flauschigkeit"
+        ],
+        "tangling-hair": [
+            "Lockenkopf"
+        ],
+        "receiver": [
+            "Receiver"
+        ],
+        "electric-surge": [
+            "Elektro-Erzeuger"
+        ],
+        "psychic-surge": [
+            "Psycho-Erzeuger"
+        ],
+        "grassy-surge": [
+            "Gras-Erzeuger"
+        ],
+        "libero": [
+            "Libero"
+        ],
+        "mirror-armor": [
+            "Spiegelrüstung"
+        ],
+        "stalwart": [
+            "Stahlrückgrat"
+        ],
+        "punk-rock": [
+            "Punk Rock"
+        ],
+        "sand-spit": [
+            "Sandspeier"
+        ],
+        "ripen": [
+            "Heranreifen"
+        ],
+        "mimicry": [
+            "Mimese"
+        ],
+        "screen-cleaner": [
+            "Hemmungslos"
+        ],
+        "steely-spirit": [
+            "Stählerner Wille"
+        ],
+        "wandering-spirit": [
+            "Rastlose Seele"
+        ],
+        "hunger-switch": [
+            "Heißhunger"
+        ],
+        "quick-draw": [
+            "Schnellschuss"
+        ],
+        "unseen-fist": [
+            "Verborgene Faust"
+        ],
+        "curious-medicine": [
+            "Kuriose Arznei"
+        ],
+        "transistor": [
+            "Transistor"
+        ],
+        "dragons-maw": [
+            "Drachenkiefer"
+        ],
+        "seed-sower": [
+            "Streusaat"
+        ],
+        "thermal-exchange": [
+            "Thermowandel"
+        ],
+        "purifying-salt": [
+            "Läutersalz"
+        ],
+        "guard-dog": [
+            "Wachhund"
+        ],
+        "zero-to-hero": [
+            "Superwechsel"
+        ],
+        "commander": [
+            "Kommandant"
+        ],
+        "electromorphosis": [
+            "Dynamo"
+        ],
+        "good-as-gold": [
+            "Goldkörper"
+        ],
+        "opportunist": [
+            "Profiteur"
+        ],
+        "cud-chew": [
+            "Wiederkäuer"
+        ],
+        "sharpness": [
+            "Scharfkantig"
+        ],
+        "supreme-overlord": [
+            "Feldherr"
+        ],
+        "costar": [
+            "Synchronauftritt"
+        ],
+        "toxic-debris": [
+            "Giftbelag"
+        ],
+        "armor-tail": [
+            "Schweifrüstung"
+        ],
+        "earth-eater": [
+            "Bodenschmaus"
+        ],
+        "hospitality": [
+            "Gastlichkeit"
+        ],
+        "supersweet-syrup": [
+            "Süßer Nektar"
+        ],
+        "piercing-drill": [
+            "Stichbohrer"
+        ],
+        "dragonize": [
+            "Drachenschicht"
+        ],
+        "eelevate": [
+            "Emporwindung"
+        ],
+        "mega-sol": [
+            "Mega-Solarladung"
+        ],
+        "fire-mane": [
+            "Flammenmähne"
+        ],
+        "spicy-spray": [
+            "Chilispritzer"
+        ],
+        "aura-guard": [
+            "Aura-Abwehr"
+        ],
+        "special-order": [
+            "Spezialqualität"
+        ]
+    },
+    "ita": {
+        "stench": [
+            "Tanfo"
+        ],
+        "drizzle": [
+            "Piovischio"
+        ],
+        "speed-boost": [
+            "Acceleratore"
+        ],
+        "battle-armor": [
+            "Lottascudo"
+        ],
+        "sturdy": [
+            "Vigore"
+        ],
+        "damp": [
+            "Umidità"
+        ],
+        "limber": [
+            "Scioltezza"
+        ],
+        "sand-veil": [
+            "Sabbiavelo"
+        ],
+        "static": [
+            "Statico"
+        ],
+        "volt-absorb": [
+            "Assorbivolt"
+        ],
+        "water-absorb": [
+            "Assorbacqua"
+        ],
+        "oblivious": [
+            "Indifferenza"
+        ],
+        "cloud-nine": [
+            "Antimeteo"
+        ],
+        "compound-eyes": [
+            "Insettocchi"
+        ],
+        "insomnia": [
+            "Insonnia"
+        ],
+        "color-change": [
+            "Cambiacolore"
+        ],
+        "immunity": [
+            "Immunità"
+        ],
+        "flash-fire": [
+            "Fuocardore"
+        ],
+        "shield-dust": [
+            "Polvoscudo"
+        ],
+        "own-tempo": [
+            "Mente Locale"
+        ],
+        "suction-cups": [
+            "Ventose"
+        ],
+        "intimidate": [
+            "Prepotenza"
+        ],
+        "shadow-tag": [
+            "Pedinombra"
+        ],
+        "rough-skin": [
+            "Cartavetro"
+        ],
+        "levitate": [
+            "Levitazione"
+        ],
+        "effect-spore": [
+            "Spargispora"
+        ],
+        "synchronize": [
+            "Sincronismo"
+        ],
+        "clear-body": [
+            "Corpochiaro"
+        ],
+        "natural-cure": [
+            "Alternacura"
+        ],
+        "lightning-rod": [
+            "Parafulmine"
+        ],
+        "swift-swim": [
+            "Nuotovelox"
+        ],
+        "chlorophyll": [
+            "Clorofilla"
+        ],
+        "illuminate": [
+            "Risplendi"
+        ],
+        "trace": [
+            "Traccia"
+        ],
+        "huge-power": [
+            "Macroforza"
+        ],
+        "poison-point": [
+            "Velenopunte"
+        ],
+        "inner-focus": [
+            "Forza Interiore"
+        ],
+        "magma-armor": [
+            "Magmascudo"
+        ],
+        "water-veil": [
+            "Idrovelo"
+        ],
+        "soundproof": [
+            "Antisuono"
+        ],
+        "rain-dish": [
+            "Copripioggia"
+        ],
+        "sand-stream": [
+            "Sabbiafiume"
+        ],
+        "pressure": [
+            "Pressione"
+        ],
+        "thick-fat": [
+            "Grassospesso"
+        ],
+        "early-bird": [
+            "Sveglialampo"
+        ],
+        "flame-body": [
+            "Corpodifuoco"
+        ],
+        "run-away": [
+            "Fugafacile"
+        ],
+        "keen-eye": [
+            "Sguardofermo"
+        ],
+        "hyper-cutter": [
+            "Ipertaglio"
+        ],
+        "pickup": [
+            "Raccolta"
+        ],
+        "hustle": [
+            "Tuttafretta"
+        ],
+        "cute-charm": [
+            "Incantevole"
+        ],
+        "plus": [
+            "Più"
+        ],
+        "minus": [
+            "Meno"
+        ],
+        "forecast": [
+            "Previsioni"
+        ],
+        "sticky-hold": [
+            "Antifurto"
+        ],
+        "shed-skin": [
+            "Muta"
+        ],
+        "guts": [
+            "Dentistretti"
+        ],
+        "marvel-scale": [
+            "Pelledura"
+        ],
+        "liquid-ooze": [
+            "Melma"
+        ],
+        "overgrow": [
+            "Erbaiuto"
+        ],
+        "blaze": [
+            "Aiutofuoco"
+        ],
+        "torrent": [
+            "Acquaiuto"
+        ],
+        "swarm": [
+            "Aiutinsetto"
+        ],
+        "rock-head": [
+            "Testadura"
+        ],
+        "drought": [
+            "Siccità"
+        ],
+        "vital-spirit": [
+            "Spiritovivo"
+        ],
+        "white-smoke": [
+            "Fumochiaro"
+        ],
+        "pure-power": [
+            "Forzapura"
+        ],
+        "shell-armor": [
+            "Guscioscudo"
+        ],
+        "tangled-feet": [
+            "Intricopiedi"
+        ],
+        "motor-drive": [
+            "Elettrorapid"
+        ],
+        "rivalry": [
+            "Antagonismo"
+        ],
+        "steadfast": [
+            "Cuordeciso"
+        ],
+        "snow-cloak": [
+            "Mantelneve"
+        ],
+        "gluttony": [
+            "Voracità"
+        ],
+        "anger-point": [
+            "Grancollera"
+        ],
+        "unburden": [
+            "Agiltecnica"
+        ],
+        "heatproof": [
+            "Antifuoco"
+        ],
+        "simple": [
+            "Disinvoltura"
+        ],
+        "dry-skin": [
+            "Pellearsa"
+        ],
+        "download": [
+            "Download"
+        ],
+        "iron-fist": [
+            "Ferropugno"
+        ],
+        "poison-heal": [
+            "Velencura"
+        ],
+        "adaptability": [
+            "Adattabilità"
+        ],
+        "skill-link": [
+            "Abillegame"
+        ],
+        "hydration": [
+            "Idratazione"
+        ],
+        "solar-power": [
+            "Solarpotere"
+        ],
+        "quick-feet": [
+            "Piedisvelti"
+        ],
+        "sniper": [
+            "Cecchino"
+        ],
+        "magic-guard": [
+            "Magicscudo"
+        ],
+        "no-guard": [
+            "Nullodifesa"
+        ],
+        "stall": [
+            "Rallentatore"
+        ],
+        "technician": [
+            "Tecnico"
+        ],
+        "leaf-guard": [
+            "Fogliamanto"
+        ],
+        "klutz": [
+            "Impaccio"
+        ],
+        "mold-breaker": [
+            "Rompiforma"
+        ],
+        "super-luck": [
+            "Supersorte"
+        ],
+        "aftermath": [
+            "Scoppio"
+        ],
+        "anticipation": [
+            "Presagio"
+        ],
+        "forewarn": [
+            "Premonizione"
+        ],
+        "unaware": [
+            "Imprudenza"
+        ],
+        "filter": [
+            "Filtro"
+        ],
+        "slow-start": [
+            "Lentoinizio"
+        ],
+        "scrappy": [
+            "Nervisaldi"
+        ],
+        "storm-drain": [
+            "Acquascolo"
+        ],
+        "ice-body": [
+            "Corpogelo"
+        ],
+        "solid-rock": [
+            "Solidroccia"
+        ],
+        "snow-warning": [
+            "Scendineve"
+        ],
+        "frisk": [
+            "Indagine"
+        ],
+        "reckless": [
+            "Temerarietà"
+        ],
+        "pickpocket": [
+            "Arraffalesto"
+        ],
+        "sheer-force": [
+            "Forzabruta"
+        ],
+        "contrary": [
+            "Inversione"
+        ],
+        "unnerve": [
+            "Agitazione"
+        ],
+        "defiant": [
+            "Agonismo"
+        ],
+        "cursed-body": [
+            "Corpofunesto"
+        ],
+        "healer": [
+            "Curacuore"
+        ],
+        "friend-guard": [
+            "Amicoscudo"
+        ],
+        "weak-armor": [
+            "Sottilguscio"
+        ],
+        "heavy-metal": [
+            "Metalpesante"
+        ],
+        "light-metal": [
+            "Metalleggero"
+        ],
+        "multiscale": [
+            "Multisquame"
+        ],
+        "toxic-boost": [
+            "Velenimpeto"
+        ],
+        "harvest": [
+            "Coglibacche"
+        ],
+        "telepathy": [
+            "Telepatia"
+        ],
+        "moody": [
+            "Altalena"
+        ],
+        "overcoat": [
+            "Copricapo"
+        ],
+        "poison-touch": [
+            "Velentocco"
+        ],
+        "regenerator": [
+            "Rigenergia"
+        ],
+        "big-pecks": [
+            "Pettinfuori"
+        ],
+        "sand-rush": [
+            "Remasabbia"
+        ],
+        "analytic": [
+            "Ponderazione"
+        ],
+        "illusion": [
+            "Illusione"
+        ],
+        "imposter": [
+            "Sosia"
+        ],
+        "infiltrator": [
+            "Intrapasso"
+        ],
+        "mummy": [
+            "Mummia"
+        ],
+        "moxie": [
+            "Arroganza"
+        ],
+        "justified": [
+            "Giustizia"
+        ],
+        "rattled": [
+            "Paura"
+        ],
+        "magic-bounce": [
+            "Magispecchio"
+        ],
+        "sap-sipper": [
+            "Mangiaerba"
+        ],
+        "prankster": [
+            "Burla"
+        ],
+        "sand-force": [
+            "Silicoforza"
+        ],
+        "aroma-veil": [
+            "Aromavelo"
+        ],
+        "flower-veil": [
+            "Fiorvelo"
+        ],
+        "cheek-pouch": [
+            "Guancegonfie"
+        ],
+        "protean": [
+            "Mutatipo"
+        ],
+        "fur-coat": [
+            "Foltopelo"
+        ],
+        "magician": [
+            "Prestigiatore"
+        ],
+        "bulletproof": [
+            "Antiproiettile"
+        ],
+        "competitive": [
+            "Tenacia"
+        ],
+        "strong-jaw": [
+            "Ferromascella"
+        ],
+        "refrigerate": [
+            "Pellegelo"
+        ],
+        "sweet-veil": [
+            "Dolcevelo"
+        ],
+        "stance-change": [
+            "Accendilotta"
+        ],
+        "gale-wings": [
+            "Aliraffica"
+        ],
+        "mega-launcher": [
+            "Megalancio"
+        ],
+        "grass-pelt": [
+            "Peloderba"
+        ],
+        "symbiosis": [
+            "Simbiosi"
+        ],
+        "tough-claws": [
+            "Unghiedure"
+        ],
+        "pixilate": [
+            "Pellefolletto"
+        ],
+        "gooey": [
+            "Viscosità"
+        ],
+        "aerilate": [
+            "Pellecielo"
+        ],
+        "parental-bond": [
+            "Amorefiliale"
+        ],
+        "fairy-aura": [
+            "Aurafolletto"
+        ],
+        "stamina": [
+            "Sopportazione"
+        ],
+        "emergency-exit": [
+            "Passoindietro"
+        ],
+        "water-compaction": [
+            "Idrorinforzo"
+        ],
+        "merciless": [
+            "Spietatezza"
+        ],
+        "stakeout": [
+            "Sorveglianza"
+        ],
+        "water-bubble": [
+            "Bolladacqua"
+        ],
+        "berserk": [
+            "Furore"
+        ],
+        "slush-rush": [
+            "Spalaneve"
+        ],
+        "long-reach": [
+            "Distacco"
+        ],
+        "liquid-voice": [
+            "Idrovoce"
+        ],
+        "surge-surfer": [
+            "Codasurf"
+        ],
+        "disguise": [
+            "Fantasmanto"
+        ],
+        "battle-bond": [
+            "Morfosintonia"
+        ],
+        "corrosion": [
+            "Corrosione"
+        ],
+        "queenly-majesty": [
+            "Regalità"
+        ],
+        "innards-out": [
+            "Espellinterno"
+        ],
+        "fluffy": [
+            "Morbidone"
+        ],
+        "tangling-hair": [
+            "Boccolidoro"
+        ],
+        "receiver": [
+            "Ricezione"
+        ],
+        "electric-surge": [
+            "Elettrogenesi"
+        ],
+        "psychic-surge": [
+            "Psicogenesi"
+        ],
+        "grassy-surge": [
+            "Erbogenesi"
+        ],
+        "libero": [
+            "Libero"
+        ],
+        "mirror-armor": [
+            "Blindospecchio"
+        ],
+        "stalwart": [
+            "Volontà di Ferro"
+        ],
+        "punk-rock": [
+            "Punk Rock"
+        ],
+        "sand-spit": [
+            "Sputasabbia"
+        ],
+        "ripen": [
+            "Maturazione"
+        ],
+        "mimicry": [
+            "Mimetismo"
+        ],
+        "screen-cleaner": [
+            "Annullabarriere"
+        ],
+        "steely-spirit": [
+            "Spiritoferreo"
+        ],
+        "wandering-spirit": [
+            "Anima Errante"
+        ],
+        "hunger-switch": [
+            "Pancialterna"
+        ],
+        "quick-draw": [
+            "Colpolesto"
+        ],
+        "unseen-fist": [
+            "Pugni Invisibili"
+        ],
+        "curious-medicine": [
+            "Stranofarmaco"
+        ],
+        "transistor": [
+            "Transistor"
+        ],
+        "dragons-maw": [
+            "Dragomascelle"
+        ],
+        "seed-sower": [
+            "Spargisemi"
+        ],
+        "thermal-exchange": [
+            "Termoscambio"
+        ],
+        "purifying-salt": [
+            "Sale Purificante"
+        ],
+        "guard-dog": [
+            "Cane da Guardia"
+        ],
+        "zero-to-hero": [
+            "Supercambio"
+        ],
+        "commander": [
+            "Torre di Comando"
+        ],
+        "electromorphosis": [
+            "Convertivolt"
+        ],
+        "good-as-gold": [
+            "Corpo Aureo"
+        ],
+        "opportunist": [
+            "Scrocco"
+        ],
+        "cud-chew": [
+            "Ruminante"
+        ],
+        "sharpness": [
+            "Affilama"
+        ],
+        "supreme-overlord": [
+            "Generale Supremo"
+        ],
+        "costar": [
+            "Coprotagonismo"
+        ],
+        "toxic-debris": [
+            "Mantossina"
+        ],
+        "armor-tail": [
+            "Codarmatura"
+        ],
+        "earth-eater": [
+            "Mangiaterra"
+        ],
+        "hospitality": [
+            "Ospitalità"
+        ],
+        "supersweet-syrup": [
+            "Sciroppo Sublime"
+        ],
+        "piercing-drill": [
+            "Punta Perforante"
+        ],
+        "dragonize": [
+            "Pelledrago"
+        ],
+        "eelevate": [
+            "Rapidascesa"
+        ],
+        "mega-sol": [
+            "Megasolar"
+        ],
+        "fire-mane": [
+            "Pirocriniera"
+        ],
+        "spicy-spray": [
+            "Spargipiccante"
+        ],
+        "aura-guard": [
+            "Ondascudo"
+        ],
+        "special-order": [
+            "Primascelta"
+        ]
+    },
+    "kor": {
+        "stench": [
+            "악취"
+        ],
+        "drizzle": [
+            "잔비"
+        ],
+        "speed-boost": [
+            "가속"
+        ],
+        "battle-armor": [
+            "전투무장"
+        ],
+        "sturdy": [
+            "옹골참"
+        ],
+        "damp": [
+            "습기"
+        ],
+        "limber": [
+            "유연"
+        ],
+        "sand-veil": [
+            "모래숨기"
+        ],
+        "static": [
+            "정전기"
+        ],
+        "volt-absorb": [
+            "축전"
+        ],
+        "water-absorb": [
+            "저수"
+        ],
+        "oblivious": [
+            "둔감"
+        ],
+        "cloud-nine": [
+            "날씨부정"
+        ],
+        "compound-eyes": [
+            "복안"
+        ],
+        "insomnia": [
+            "불면"
+        ],
+        "color-change": [
+            "변색"
+        ],
+        "immunity": [
+            "면역"
+        ],
+        "flash-fire": [
+            "타오르는불꽃"
+        ],
+        "shield-dust": [
+            "인분"
+        ],
+        "own-tempo": [
+            "마이페이스"
+        ],
+        "suction-cups": [
+            "흡반"
+        ],
+        "intimidate": [
+            "위협"
+        ],
+        "shadow-tag": [
+            "그림자밟기"
+        ],
+        "rough-skin": [
+            "까칠한피부"
+        ],
+        "levitate": [
+            "부유"
+        ],
+        "effect-spore": [
+            "포자"
+        ],
+        "synchronize": [
+            "싱크로"
+        ],
+        "clear-body": [
+            "클리어바디"
+        ],
+        "natural-cure": [
+            "자연회복"
+        ],
+        "lightning-rod": [
+            "피뢰침"
+        ],
+        "swift-swim": [
+            "쓱쓱"
+        ],
+        "chlorophyll": [
+            "엽록소"
+        ],
+        "illuminate": [
+            "발광"
+        ],
+        "trace": [
+            "트레이스"
+        ],
+        "huge-power": [
+            "천하장사"
+        ],
+        "poison-point": [
+            "독가시"
+        ],
+        "inner-focus": [
+            "정신력"
+        ],
+        "magma-armor": [
+            "마그마의무장"
+        ],
+        "water-veil": [
+            "수의베일"
+        ],
+        "soundproof": [
+            "방음"
+        ],
+        "rain-dish": [
+            "젖은접시"
+        ],
+        "sand-stream": [
+            "모래날림"
+        ],
+        "pressure": [
+            "프레셔"
+        ],
+        "thick-fat": [
+            "두꺼운지방"
+        ],
+        "early-bird": [
+            "일찍기상"
+        ],
+        "flame-body": [
+            "불꽃몸"
+        ],
+        "run-away": [
+            "도주"
+        ],
+        "keen-eye": [
+            "날카로운눈"
+        ],
+        "hyper-cutter": [
+            "괴력집게"
+        ],
+        "pickup": [
+            "픽업"
+        ],
+        "hustle": [
+            "의욕"
+        ],
+        "cute-charm": [
+            "헤롱헤롱바디"
+        ],
+        "plus": [
+            "플러스"
+        ],
+        "minus": [
+            "마이너스"
+        ],
+        "forecast": [
+            "기분파"
+        ],
+        "sticky-hold": [
+            "점착"
+        ],
+        "shed-skin": [
+            "탈피"
+        ],
+        "guts": [
+            "근성"
+        ],
+        "marvel-scale": [
+            "이상한비늘"
+        ],
+        "liquid-ooze": [
+            "해감액"
+        ],
+        "overgrow": [
+            "심록"
+        ],
+        "blaze": [
+            "맹화"
+        ],
+        "torrent": [
+            "급류"
+        ],
+        "swarm": [
+            "벌레의알림"
+        ],
+        "rock-head": [
+            "돌머리"
+        ],
+        "drought": [
+            "가뭄"
+        ],
+        "vital-spirit": [
+            "의기양양"
+        ],
+        "white-smoke": [
+            "하얀연기"
+        ],
+        "pure-power": [
+            "순수한힘"
+        ],
+        "shell-armor": [
+            "조가비갑옷"
+        ],
+        "tangled-feet": [
+            "갈지자걸음"
+        ],
+        "motor-drive": [
+            "전기엔진"
+        ],
+        "rivalry": [
+            "투쟁심"
+        ],
+        "steadfast": [
+            "불굴의마음"
+        ],
+        "snow-cloak": [
+            "눈숨기"
+        ],
+        "gluttony": [
+            "먹보"
+        ],
+        "anger-point": [
+            "분노의경혈"
+        ],
+        "unburden": [
+            "곡예"
+        ],
+        "heatproof": [
+            "내열"
+        ],
+        "simple": [
+            "단순"
+        ],
+        "dry-skin": [
+            "건조피부"
+        ],
+        "download": [
+            "다운로드"
+        ],
+        "iron-fist": [
+            "철주먹"
+        ],
+        "poison-heal": [
+            "포이즌힐"
+        ],
+        "adaptability": [
+            "적응력"
+        ],
+        "skill-link": [
+            "스킬링크"
+        ],
+        "hydration": [
+            "촉촉바디"
+        ],
+        "solar-power": [
+            "선파워"
+        ],
+        "quick-feet": [
+            "속보"
+        ],
+        "sniper": [
+            "스나이퍼"
+        ],
+        "magic-guard": [
+            "매직가드"
+        ],
+        "no-guard": [
+            "노가드"
+        ],
+        "stall": [
+            "시간벌기"
+        ],
+        "technician": [
+            "테크니션"
+        ],
+        "leaf-guard": [
+            "리프가드"
+        ],
+        "klutz": [
+            "서투름"
+        ],
+        "mold-breaker": [
+            "틀깨기"
+        ],
+        "super-luck": [
+            "대운"
+        ],
+        "aftermath": [
+            "유폭"
+        ],
+        "anticipation": [
+            "위험예지"
+        ],
+        "forewarn": [
+            "예지몽"
+        ],
+        "unaware": [
+            "천진"
+        ],
+        "filter": [
+            "필터"
+        ],
+        "slow-start": [
+            "슬로스타트"
+        ],
+        "scrappy": [
+            "배짱"
+        ],
+        "storm-drain": [
+            "마중물"
+        ],
+        "ice-body": [
+            "아이스바디"
+        ],
+        "solid-rock": [
+            "하드록"
+        ],
+        "snow-warning": [
+            "눈퍼뜨리기"
+        ],
+        "frisk": [
+            "통찰"
+        ],
+        "reckless": [
+            "이판사판"
+        ],
+        "pickpocket": [
+            "나쁜손버릇"
+        ],
+        "sheer-force": [
+            "우격다짐"
+        ],
+        "contrary": [
+            "심술꾸러기"
+        ],
+        "unnerve": [
+            "긴장감"
+        ],
+        "defiant": [
+            "오기"
+        ],
+        "cursed-body": [
+            "저주받은바디"
+        ],
+        "healer": [
+            "치유의마음"
+        ],
+        "friend-guard": [
+            "프렌드가드"
+        ],
+        "weak-armor": [
+            "깨어진갑옷"
+        ],
+        "heavy-metal": [
+            "헤비메탈"
+        ],
+        "light-metal": [
+            "라이트메탈"
+        ],
+        "multiscale": [
+            "멀티스케일"
+        ],
+        "toxic-boost": [
+            "독폭주"
+        ],
+        "harvest": [
+            "수확"
+        ],
+        "telepathy": [
+            "텔레파시"
+        ],
+        "moody": [
+            "변덕쟁이"
+        ],
+        "overcoat": [
+            "방진"
+        ],
+        "poison-touch": [
+            "독수"
+        ],
+        "regenerator": [
+            "재생력"
+        ],
+        "big-pecks": [
+            "부풀린가슴"
+        ],
+        "sand-rush": [
+            "모래헤치기"
+        ],
+        "analytic": [
+            "애널라이즈"
+        ],
+        "illusion": [
+            "일루전"
+        ],
+        "imposter": [
+            "괴짜"
+        ],
+        "infiltrator": [
+            "틈새포착"
+        ],
+        "mummy": [
+            "미라"
+        ],
+        "moxie": [
+            "자기과신"
+        ],
+        "justified": [
+            "정의의마음"
+        ],
+        "rattled": [
+            "주눅"
+        ],
+        "magic-bounce": [
+            "매직미러"
+        ],
+        "sap-sipper": [
+            "초식"
+        ],
+        "prankster": [
+            "짓궂은마음"
+        ],
+        "sand-force": [
+            "모래의힘"
+        ],
+        "aroma-veil": [
+            "아로마베일"
+        ],
+        "flower-veil": [
+            "플라워베일"
+        ],
+        "cheek-pouch": [
+            "볼주머니"
+        ],
+        "protean": [
+            "변환자재"
+        ],
+        "fur-coat": [
+            "퍼코트"
+        ],
+        "magician": [
+            "매지션"
+        ],
+        "bulletproof": [
+            "방탄"
+        ],
+        "competitive": [
+            "승기"
+        ],
+        "strong-jaw": [
+            "옹골찬턱"
+        ],
+        "refrigerate": [
+            "프리즈스킨"
+        ],
+        "sweet-veil": [
+            "스위트베일"
+        ],
+        "stance-change": [
+            "배틀스위치"
+        ],
+        "gale-wings": [
+            "질풍날개"
+        ],
+        "mega-launcher": [
+            "메가런처"
+        ],
+        "grass-pelt": [
+            "풀모피"
+        ],
+        "symbiosis": [
+            "공생"
+        ],
+        "tough-claws": [
+            "단단한발톱"
+        ],
+        "pixilate": [
+            "페어리스킨"
+        ],
+        "gooey": [
+            "미끈미끈"
+        ],
+        "aerilate": [
+            "스카이스킨"
+        ],
+        "parental-bond": [
+            "부자유친"
+        ],
+        "fairy-aura": [
+            "페어리오라"
+        ],
+        "stamina": [
+            "지구력"
+        ],
+        "emergency-exit": [
+            "위기회피"
+        ],
+        "water-compaction": [
+            "꾸덕꾸덕굳기"
+        ],
+        "merciless": [
+            "무도한행동"
+        ],
+        "stakeout": [
+            "잠복"
+        ],
+        "water-bubble": [
+            "수포"
+        ],
+        "berserk": [
+            "발끈"
+        ],
+        "slush-rush": [
+            "눈치우기"
+        ],
+        "long-reach": [
+            "원격"
+        ],
+        "liquid-voice": [
+            "촉촉보이스"
+        ],
+        "surge-surfer": [
+            "서핑테일"
+        ],
+        "disguise": [
+            "탈"
+        ],
+        "battle-bond": [
+            "유대변화"
+        ],
+        "corrosion": [
+            "부식"
+        ],
+        "queenly-majesty": [
+            "여왕의위엄"
+        ],
+        "innards-out": [
+            "내용물분출"
+        ],
+        "fluffy": [
+            "복슬복슬"
+        ],
+        "tangling-hair": [
+            "컬리헤어"
+        ],
+        "receiver": [
+            "리시버"
+        ],
+        "electric-surge": [
+            "일렉트릭메이커"
+        ],
+        "psychic-surge": [
+            "사이코메이커"
+        ],
+        "grassy-surge": [
+            "그래스메이커"
+        ],
+        "libero": [
+            "리베로"
+        ],
+        "mirror-armor": [
+            "미러아머"
+        ],
+        "stalwart": [
+            "굳건한신념"
+        ],
+        "punk-rock": [
+            "펑크록"
+        ],
+        "sand-spit": [
+            "모래뿜기"
+        ],
+        "ripen": [
+            "숙성"
+        ],
+        "mimicry": [
+            "의태"
+        ],
+        "screen-cleaner": [
+            "배리어프리"
+        ],
+        "steely-spirit": [
+            "강철정신"
+        ],
+        "wandering-spirit": [
+            "떠도는영혼"
+        ],
+        "hunger-switch": [
+            "꼬르륵스위치"
+        ],
+        "quick-draw": [
+            "퀵드로"
+        ],
+        "unseen-fist": [
+            "보이지않는주먹"
+        ],
+        "curious-medicine": [
+            "기묘한약"
+        ],
+        "transistor": [
+            "트랜지스터"
+        ],
+        "dragons-maw": [
+            "용의턱"
+        ],
+        "seed-sower": [
+            "넘치는씨"
+        ],
+        "thermal-exchange": [
+            "열교환"
+        ],
+        "purifying-salt": [
+            "정화의소금"
+        ],
+        "guard-dog": [
+            "파수견"
+        ],
+        "zero-to-hero": [
+            "마이티체인지"
+        ],
+        "commander": [
+            "사령탑"
+        ],
+        "electromorphosis": [
+            "전기로바꾸기"
+        ],
+        "good-as-gold": [
+            "황금몸"
+        ],
+        "opportunist": [
+            "편승"
+        ],
+        "cud-chew": [
+            "되새김질"
+        ],
+        "sharpness": [
+            "예리함"
+        ],
+        "supreme-overlord": [
+            "총대장"
+        ],
+        "costar": [
+            "협연"
+        ],
+        "toxic-debris": [
+            "독치장"
+        ],
+        "armor-tail": [
+            "테일아머"
+        ],
+        "earth-eater": [
+            "흙먹기"
+        ],
+        "hospitality": [
+            "대접"
+        ],
+        "supersweet-syrup": [
+            "감미로운꿀"
+        ],
+        "piercing-drill": [
+            "관통드릴"
+        ],
+        "dragonize": [
+            "드래곤스킨"
+        ],
+        "eelevate": [
+            "천정부지"
+        ],
+        "mega-sol": [
+            "메가솔라"
+        ],
+        "fire-mane": [
+            "불꽃의갈기"
+        ],
+        "spicy-spray": [
+            "하바네로분출"
+        ],
+        "aura-guard": [
+            "파동의방호"
+        ],
+        "special-order": [
+            "특상"
+        ]
+    },
+    "chi_sim": {
+        "stench": [
+            "恶臭"
+        ],
+        "drizzle": [
+            "降雨"
+        ],
+        "speed-boost": [
+            "加速"
+        ],
+        "battle-armor": [
+            "战斗盔甲"
+        ],
+        "sturdy": [
+            "结实"
+        ],
+        "damp": [
+            "湿气"
+        ],
+        "limber": [
+            "柔软"
+        ],
+        "sand-veil": [
+            "沙隐"
+        ],
+        "static": [
+            "静电"
+        ],
+        "volt-absorb": [
+            "蓄电"
+        ],
+        "water-absorb": [
+            "储水"
+        ],
+        "oblivious": [
+            "迟钝"
+        ],
+        "cloud-nine": [
+            "无关天气"
+        ],
+        "compound-eyes": [
+            "复眼"
+        ],
+        "insomnia": [
+            "不眠"
+        ],
+        "color-change": [
+            "变色"
+        ],
+        "immunity": [
+            "免疫"
+        ],
+        "flash-fire": [
+            "引火"
+        ],
+        "shield-dust": [
+            "鳞粉"
+        ],
+        "own-tempo": [
+            "我行我素"
+        ],
+        "suction-cups": [
+            "吸盘"
+        ],
+        "intimidate": [
+            "威吓"
+        ],
+        "shadow-tag": [
+            "踩影"
+        ],
+        "rough-skin": [
+            "粗糙皮肤"
+        ],
+        "levitate": [
+            "飘浮"
+        ],
+        "effect-spore": [
+            "孢子"
+        ],
+        "synchronize": [
+            "同步"
+        ],
+        "clear-body": [
+            "恒净之躯"
+        ],
+        "natural-cure": [
+            "自然回复"
+        ],
+        "lightning-rod": [
+            "避雷针"
+        ],
+        "swift-swim": [
+            "悠游自如"
+        ],
+        "chlorophyll": [
+            "叶绿素"
+        ],
+        "illuminate": [
+            "发光"
+        ],
+        "trace": [
+            "复制"
+        ],
+        "huge-power": [
+            "大力士"
+        ],
+        "poison-point": [
+            "毒刺"
+        ],
+        "inner-focus": [
+            "精神力"
+        ],
+        "magma-armor": [
+            "熔岩铠甲"
+        ],
+        "water-veil": [
+            "水幕"
+        ],
+        "soundproof": [
+            "隔音"
+        ],
+        "rain-dish": [
+            "雨盘"
+        ],
+        "sand-stream": [
+            "扬沙"
+        ],
+        "pressure": [
+            "压迫感"
+        ],
+        "thick-fat": [
+            "厚脂肪"
+        ],
+        "early-bird": [
+            "早起"
+        ],
+        "flame-body": [
+            "火焰之躯"
+        ],
+        "run-away": [
+            "逃跑"
+        ],
+        "keen-eye": [
+            "锐利目光"
+        ],
+        "hyper-cutter": [
+            "怪力钳"
+        ],
+        "pickup": [
+            "捡拾"
+        ],
+        "hustle": [
+            "活力"
+        ],
+        "cute-charm": [
+            "迷人之躯"
+        ],
+        "plus": [
+            "正电"
+        ],
+        "minus": [
+            "负电"
+        ],
+        "forecast": [
+            "阴晴不定"
+        ],
+        "sticky-hold": [
+            "黏着"
+        ],
+        "shed-skin": [
+            "蜕皮"
+        ],
+        "guts": [
+            "毅力"
+        ],
+        "marvel-scale": [
+            "神奇鳞片"
+        ],
+        "liquid-ooze": [
+            "污泥浆"
+        ],
+        "overgrow": [
+            "茂盛"
+        ],
+        "blaze": [
+            "猛火"
+        ],
+        "torrent": [
+            "激流"
+        ],
+        "swarm": [
+            "虫之预感"
+        ],
+        "rock-head": [
+            "坚硬脑袋"
+        ],
+        "drought": [
+            "日照"
+        ],
+        "vital-spirit": [
+            "干劲"
+        ],
+        "white-smoke": [
+            "白色烟雾"
+        ],
+        "pure-power": [
+            "瑜伽之力"
+        ],
+        "shell-armor": [
+            "硬壳盔甲"
+        ],
+        "tangled-feet": [
+            "蹒跚"
+        ],
+        "motor-drive": [
+            "电气引擎"
+        ],
+        "rivalry": [
+            "斗争心"
+        ],
+        "steadfast": [
+            "不屈之心"
+        ],
+        "snow-cloak": [
+            "雪隐"
+        ],
+        "gluttony": [
+            "贪吃鬼"
+        ],
+        "anger-point": [
+            "愤怒穴位"
+        ],
+        "unburden": [
+            "轻装"
+        ],
+        "heatproof": [
+            "耐热"
+        ],
+        "simple": [
+            "单纯"
+        ],
+        "dry-skin": [
+            "干燥皮肤"
+        ],
+        "download": [
+            "下载"
+        ],
+        "iron-fist": [
+            "铁拳"
+        ],
+        "poison-heal": [
+            "毒疗"
+        ],
+        "adaptability": [
+            "适应力"
+        ],
+        "skill-link": [
+            "连续攻击"
+        ],
+        "hydration": [
+            "湿润之躯"
+        ],
+        "solar-power": [
+            "太阳之力"
+        ],
+        "quick-feet": [
+            "飞毛腿"
+        ],
+        "sniper": [
+            "狙击手"
+        ],
+        "magic-guard": [
+            "魔法防守"
+        ],
+        "no-guard": [
+            "无防守"
+        ],
+        "stall": [
+            "慢出"
+        ],
+        "technician": [
+            "技术高手"
+        ],
+        "leaf-guard": [
+            "叶子防守"
+        ],
+        "klutz": [
+            "笨拙"
+        ],
+        "mold-breaker": [
+            "破格"
+        ],
+        "super-luck": [
+            "超幸运"
+        ],
+        "aftermath": [
+            "诱爆"
+        ],
+        "anticipation": [
+            "危险预知"
+        ],
+        "forewarn": [
+            "预知梦"
+        ],
+        "unaware": [
+            "纯朴"
+        ],
+        "filter": [
+            "过滤"
+        ],
+        "slow-start": [
+            "慢启动"
+        ],
+        "scrappy": [
+            "胆量"
+        ],
+        "storm-drain": [
+            "引水"
+        ],
+        "ice-body": [
+            "冰冻之躯"
+        ],
+        "solid-rock": [
+            "坚硬岩石"
+        ],
+        "snow-warning": [
+            "降雪"
+        ],
+        "frisk": [
+            "察觉"
+        ],
+        "reckless": [
+            "舍身"
+        ],
+        "pickpocket": [
+            "顺手牵羊"
+        ],
+        "sheer-force": [
+            "强行"
+        ],
+        "contrary": [
+            "唱反调"
+        ],
+        "unnerve": [
+            "紧张感"
+        ],
+        "defiant": [
+            "不服输"
+        ],
+        "cursed-body": [
+            "咒术之躯"
+        ],
+        "healer": [
+            "治愈之心"
+        ],
+        "friend-guard": [
+            "友情防守"
+        ],
+        "weak-armor": [
+            "碎裂铠甲"
+        ],
+        "heavy-metal": [
+            "重金属"
+        ],
+        "light-metal": [
+            "轻金属"
+        ],
+        "multiscale": [
+            "多重鳞片"
+        ],
+        "toxic-boost": [
+            "中毒激升"
+        ],
+        "harvest": [
+            "收获"
+        ],
+        "telepathy": [
+            "心灵感应"
+        ],
+        "moody": [
+            "心情不定"
+        ],
+        "overcoat": [
+            "防尘"
+        ],
+        "poison-touch": [
+            "毒手"
+        ],
+        "regenerator": [
+            "再生力"
+        ],
+        "big-pecks": [
+            "健壮胸肌"
+        ],
+        "sand-rush": [
+            "拨沙"
+        ],
+        "analytic": [
+            "分析"
+        ],
+        "illusion": [
+            "幻觉"
+        ],
+        "imposter": [
+            "变身者"
+        ],
+        "infiltrator": [
+            "穿透"
+        ],
+        "mummy": [
+            "木乃伊"
+        ],
+        "moxie": [
+            "自信过度"
+        ],
+        "justified": [
+            "正义之心"
+        ],
+        "rattled": [
+            "胆怯"
+        ],
+        "magic-bounce": [
+            "魔法镜"
+        ],
+        "sap-sipper": [
+            "食草"
+        ],
+        "prankster": [
+            "恶作剧之心"
+        ],
+        "sand-force": [
+            "沙之力"
+        ],
+        "aroma-veil": [
+            "芳香幕"
+        ],
+        "flower-veil": [
+            "花幕"
+        ],
+        "cheek-pouch": [
+            "颊囊"
+        ],
+        "protean": [
+            "变幻自如"
+        ],
+        "fur-coat": [
+            "毛皮大衣"
+        ],
+        "magician": [
+            "魔术师"
+        ],
+        "bulletproof": [
+            "防弹"
+        ],
+        "competitive": [
+            "好胜"
+        ],
+        "strong-jaw": [
+            "强壮之颚"
+        ],
+        "refrigerate": [
+            "冰冻皮肤"
+        ],
+        "sweet-veil": [
+            "甜幕"
+        ],
+        "stance-change": [
+            "战斗切换"
+        ],
+        "gale-wings": [
+            "疾风之翼"
+        ],
+        "mega-launcher": [
+            "超级发射器"
+        ],
+        "grass-pelt": [
+            "草之毛皮"
+        ],
+        "symbiosis": [
+            "共生"
+        ],
+        "tough-claws": [
+            "硬爪"
+        ],
+        "pixilate": [
+            "妖精皮肤"
+        ],
+        "gooey": [
+            "黏滑"
+        ],
+        "aerilate": [
+            "飞行皮肤"
+        ],
+        "parental-bond": [
+            "亲子爱"
+        ],
+        "fairy-aura": [
+            "妖精气场"
+        ],
+        "stamina": [
+            "持久力"
+        ],
+        "emergency-exit": [
+            "危险回避"
+        ],
+        "water-compaction": [
+            "遇水凝固"
+        ],
+        "merciless": [
+            "不仁不义"
+        ],
+        "stakeout": [
+            "蹲守"
+        ],
+        "water-bubble": [
+            "水泡"
+        ],
+        "berserk": [
+            "怒火冲天"
+        ],
+        "slush-rush": [
+            "拨雪"
+        ],
+        "long-reach": [
+            "远隔"
+        ],
+        "liquid-voice": [
+            "湿润之声"
+        ],
+        "surge-surfer": [
+            "冲浪之尾"
+        ],
+        "disguise": [
+            "画皮"
+        ],
+        "battle-bond": [
+            "牵绊变身"
+        ],
+        "corrosion": [
+            "腐蚀"
+        ],
+        "queenly-majesty": [
+            "女王的威严"
+        ],
+        "innards-out": [
+            "飞出的内在物"
+        ],
+        "fluffy": [
+            "毛茸茸"
+        ],
+        "tangling-hair": [
+            "卷发"
+        ],
+        "receiver": [
+            "接球手"
+        ],
+        "electric-surge": [
+            "电气制造者"
+        ],
+        "psychic-surge": [
+            "精神制造者"
+        ],
+        "grassy-surge": [
+            "青草制造者"
+        ],
+        "libero": [
+            "自由者"
+        ],
+        "mirror-armor": [
+            "镜甲"
+        ],
+        "stalwart": [
+            "坚毅"
+        ],
+        "punk-rock": [
+            "庞克摇滚"
+        ],
+        "sand-spit": [
+            "吐沙"
+        ],
+        "ripen": [
+            "熟成"
+        ],
+        "mimicry": [
+            "拟态"
+        ],
+        "screen-cleaner": [
+            "除障"
+        ],
+        "steely-spirit": [
+            "钢之意志"
+        ],
+        "wandering-spirit": [
+            "游魂"
+        ],
+        "hunger-switch": [
+            "饱了又饿"
+        ],
+        "quick-draw": [
+            "速击"
+        ],
+        "unseen-fist": [
+            "无形拳"
+        ],
+        "curious-medicine": [
+            "怪药"
+        ],
+        "transistor": [
+            "电晶体"
+        ],
+        "dragons-maw": [
+            "龙颚"
+        ],
+        "seed-sower": [
+            "掉出种子"
+        ],
+        "thermal-exchange": [
+            "热交换"
+        ],
+        "purifying-salt": [
+            "洁净之盐"
+        ],
+        "guard-dog": [
+            "看门犬"
+        ],
+        "zero-to-hero": [
+            "全能变身"
+        ],
+        "commander": [
+            "发号施令"
+        ],
+        "electromorphosis": [
+            "电力转换"
+        ],
+        "good-as-gold": [
+            "黄金之躯"
+        ],
+        "opportunist": [
+            "跟风"
+        ],
+        "cud-chew": [
+            "反刍"
+        ],
+        "sharpness": [
+            "锋锐"
+        ],
+        "supreme-overlord": [
+            "大将"
+        ],
+        "costar": [
+            "同台共演"
+        ],
+        "toxic-debris": [
+            "毒满地"
+        ],
+        "armor-tail": [
+            "尾甲"
+        ],
+        "earth-eater": [
+            "食土"
+        ],
+        "hospitality": [
+            "款待"
+        ],
+        "supersweet-syrup": [
+            "甘露之蜜"
+        ],
+        "piercing-drill": [
+            "贯穿钻"
+        ],
+        "dragonize": [
+            "龙皮肤"
+        ],
+        "eelevate": [
+            "鳗鳗高升"
+        ],
+        "mega-sol": [
+            "超级日光"
+        ],
+        "fire-mane": [
+            "火焰鬃毛"
+        ],
+        "spicy-spray": [
+            "辣椒喷发"
+        ],
+        "aura-guard": [
+            "波导防护"
+        ],
+        "special-order": [
+            "特级"
+        ]
+    },
+    "chi_tra": {
+        "stench": [
+            "惡臭"
+        ],
+        "drizzle": [
+            "降雨"
+        ],
+        "speed-boost": [
+            "加速"
+        ],
+        "battle-armor": [
+            "戰鬥盔甲"
+        ],
+        "sturdy": [
+            "結實"
+        ],
+        "damp": [
+            "濕氣"
+        ],
+        "limber": [
+            "柔軟"
+        ],
+        "sand-veil": [
+            "沙隱"
+        ],
+        "static": [
+            "靜電"
+        ],
+        "volt-absorb": [
+            "蓄電"
+        ],
+        "water-absorb": [
+            "儲水"
+        ],
+        "oblivious": [
+            "遲鈍"
+        ],
+        "cloud-nine": [
+            "無關天氣"
+        ],
+        "compound-eyes": [
+            "複眼"
+        ],
+        "insomnia": [
+            "不眠"
+        ],
+        "color-change": [
+            "變色"
+        ],
+        "immunity": [
+            "免疫"
+        ],
+        "flash-fire": [
+            "引火"
+        ],
+        "shield-dust": [
+            "鱗粉"
+        ],
+        "own-tempo": [
+            "我行我素"
+        ],
+        "suction-cups": [
+            "吸盤"
+        ],
+        "intimidate": [
+            "威嚇"
+        ],
+        "shadow-tag": [
+            "踩影"
+        ],
+        "rough-skin": [
+            "粗糙皮膚"
+        ],
+        "levitate": [
+            "飄浮"
+        ],
+        "effect-spore": [
+            "孢子"
+        ],
+        "synchronize": [
+            "同步"
+        ],
+        "clear-body": [
+            "恆淨之軀"
+        ],
+        "natural-cure": [
+            "自然回復"
+        ],
+        "lightning-rod": [
+            "避雷針"
+        ],
+        "swift-swim": [
+            "悠游自如"
+        ],
+        "chlorophyll": [
+            "葉綠素"
+        ],
+        "illuminate": [
+            "發光"
+        ],
+        "trace": [
+            "複製"
+        ],
+        "huge-power": [
+            "大力士"
+        ],
+        "poison-point": [
+            "毒刺"
+        ],
+        "inner-focus": [
+            "精神力"
+        ],
+        "magma-armor": [
+            "熔岩鎧甲"
+        ],
+        "water-veil": [
+            "水幕"
+        ],
+        "soundproof": [
+            "隔音"
+        ],
+        "rain-dish": [
+            "雨盤"
+        ],
+        "sand-stream": [
+            "揚沙"
+        ],
+        "pressure": [
+            "壓迫感"
+        ],
+        "thick-fat": [
+            "厚脂肪"
+        ],
+        "early-bird": [
+            "早起"
+        ],
+        "flame-body": [
+            "火焰之軀"
+        ],
+        "run-away": [
+            "逃跑"
+        ],
+        "keen-eye": [
+            "銳利目光"
+        ],
+        "hyper-cutter": [
+            "怪力鉗"
+        ],
+        "pickup": [
+            "撿拾"
+        ],
+        "hustle": [
+            "活力"
+        ],
+        "cute-charm": [
+            "迷人之軀"
+        ],
+        "plus": [
+            "正電"
+        ],
+        "minus": [
+            "負電"
+        ],
+        "forecast": [
+            "陰晴不定"
+        ],
+        "sticky-hold": [
+            "黏著"
+        ],
+        "shed-skin": [
+            "蛻皮"
+        ],
+        "guts": [
+            "毅力"
+        ],
+        "marvel-scale": [
+            "神奇鱗片"
+        ],
+        "liquid-ooze": [
+            "污泥漿"
+        ],
+        "overgrow": [
+            "茂盛"
+        ],
+        "blaze": [
+            "猛火"
+        ],
+        "torrent": [
+            "激流"
+        ],
+        "swarm": [
+            "蟲之預感"
+        ],
+        "rock-head": [
+            "堅硬腦袋"
+        ],
+        "drought": [
+            "日照"
+        ],
+        "vital-spirit": [
+            "幹勁"
+        ],
+        "white-smoke": [
+            "白色煙霧"
+        ],
+        "pure-power": [
+            "瑜伽之力"
+        ],
+        "shell-armor": [
+            "硬殼盔甲"
+        ],
+        "tangled-feet": [
+            "蹣跚"
+        ],
+        "motor-drive": [
+            "電氣引擎"
+        ],
+        "rivalry": [
+            "鬥爭心"
+        ],
+        "steadfast": [
+            "不屈之心"
+        ],
+        "snow-cloak": [
+            "雪隱"
+        ],
+        "gluttony": [
+            "貪吃鬼"
+        ],
+        "anger-point": [
+            "憤怒穴位"
+        ],
+        "unburden": [
+            "輕裝"
+        ],
+        "heatproof": [
+            "耐熱"
+        ],
+        "simple": [
+            "單純"
+        ],
+        "dry-skin": [
+            "乾燥皮膚"
+        ],
+        "download": [
+            "下載"
+        ],
+        "iron-fist": [
+            "鐵拳"
+        ],
+        "poison-heal": [
+            "毒療"
+        ],
+        "adaptability": [
+            "適應力"
+        ],
+        "skill-link": [
+            "連續攻擊"
+        ],
+        "hydration": [
+            "濕潤之軀"
+        ],
+        "solar-power": [
+            "太陽之力"
+        ],
+        "quick-feet": [
+            "飛毛腿"
+        ],
+        "sniper": [
+            "狙擊手"
+        ],
+        "magic-guard": [
+            "魔法防守"
+        ],
+        "no-guard": [
+            "無防守"
+        ],
+        "stall": [
+            "慢出"
+        ],
+        "technician": [
+            "技術高手"
+        ],
+        "leaf-guard": [
+            "葉子防守"
+        ],
+        "klutz": [
+            "笨拙"
+        ],
+        "mold-breaker": [
+            "破格"
+        ],
+        "super-luck": [
+            "超幸運"
+        ],
+        "aftermath": [
+            "引爆"
+        ],
+        "anticipation": [
+            "危險預知"
+        ],
+        "forewarn": [
+            "預知夢"
+        ],
+        "unaware": [
+            "純樸"
+        ],
+        "filter": [
+            "過濾"
+        ],
+        "slow-start": [
+            "慢啟動"
+        ],
+        "scrappy": [
+            "膽量"
+        ],
+        "storm-drain": [
+            "引水"
+        ],
+        "ice-body": [
+            "冰凍之軀"
+        ],
+        "solid-rock": [
+            "堅硬岩石"
+        ],
+        "snow-warning": [
+            "降雪"
+        ],
+        "frisk": [
+            "察覺"
+        ],
+        "reckless": [
+            "捨身"
+        ],
+        "pickpocket": [
+            "順手牽羊"
+        ],
+        "sheer-force": [
+            "強行"
+        ],
+        "contrary": [
+            "唱反調"
+        ],
+        "unnerve": [
+            "緊張感"
+        ],
+        "defiant": [
+            "不服輸"
+        ],
+        "cursed-body": [
+            "詛咒之軀"
+        ],
+        "healer": [
+            "治癒之心"
+        ],
+        "friend-guard": [
+            "友情防守"
+        ],
+        "weak-armor": [
+            "碎裂鎧甲"
+        ],
+        "heavy-metal": [
+            "重金屬"
+        ],
+        "light-metal": [
+            "輕金屬"
+        ],
+        "multiscale": [
+            "多重鱗片"
+        ],
+        "toxic-boost": [
+            "中毒激升"
+        ],
+        "harvest": [
+            "收穫"
+        ],
+        "telepathy": [
+            "心靈感應"
+        ],
+        "moody": [
+            "心情不定"
+        ],
+        "overcoat": [
+            "防塵"
+        ],
+        "poison-touch": [
+            "毒手"
+        ],
+        "regenerator": [
+            "再生力"
+        ],
+        "big-pecks": [
+            "健壯胸肌"
+        ],
+        "sand-rush": [
+            "撥沙"
+        ],
+        "analytic": [
+            "分析"
+        ],
+        "illusion": [
+            "幻覺"
+        ],
+        "imposter": [
+            "變身者"
+        ],
+        "infiltrator": [
+            "穿透"
+        ],
+        "mummy": [
+            "木乃伊"
+        ],
+        "moxie": [
+            "自信過度"
+        ],
+        "justified": [
+            "正義之心"
+        ],
+        "rattled": [
+            "膽怯"
+        ],
+        "magic-bounce": [
+            "魔法鏡"
+        ],
+        "sap-sipper": [
+            "食草"
+        ],
+        "prankster": [
+            "惡作劇之心"
+        ],
+        "sand-force": [
+            "沙之力"
+        ],
+        "aroma-veil": [
+            "芳香幕"
+        ],
+        "flower-veil": [
+            "花幕"
+        ],
+        "cheek-pouch": [
+            "頰囊"
+        ],
+        "protean": [
+            "變幻自如"
+        ],
+        "fur-coat": [
+            "毛皮大衣"
+        ],
+        "magician": [
+            "魔術師"
+        ],
+        "bulletproof": [
+            "防彈"
+        ],
+        "competitive": [
+            "好勝"
+        ],
+        "strong-jaw": [
+            "強壯之顎"
+        ],
+        "refrigerate": [
+            "冰凍皮膚"
+        ],
+        "sweet-veil": [
+            "甜幕"
+        ],
+        "stance-change": [
+            "戰鬥切換"
+        ],
+        "gale-wings": [
+            "疾風之翼"
+        ],
+        "mega-launcher": [
+            "超級發射器"
+        ],
+        "grass-pelt": [
+            "草之毛皮"
+        ],
+        "symbiosis": [
+            "共生"
+        ],
+        "tough-claws": [
+            "硬爪"
+        ],
+        "pixilate": [
+            "妖精皮膚"
+        ],
+        "gooey": [
+            "黏滑"
+        ],
+        "aerilate": [
+            "飛行皮膚"
+        ],
+        "parental-bond": [
+            "親子愛"
+        ],
+        "fairy-aura": [
+            "妖精氣場"
+        ],
+        "stamina": [
+            "持久力"
+        ],
+        "emergency-exit": [
+            "危險迴避"
+        ],
+        "water-compaction": [
+            "遇水凝固"
+        ],
+        "merciless": [
+            "不仁不義"
+        ],
+        "stakeout": [
+            "監視"
+        ],
+        "water-bubble": [
+            "水泡"
+        ],
+        "berserk": [
+            "怒火沖天"
+        ],
+        "slush-rush": [
+            "撥雪"
+        ],
+        "long-reach": [
+            "遠隔"
+        ],
+        "liquid-voice": [
+            "濕潤之聲"
+        ],
+        "surge-surfer": [
+            "衝浪之尾"
+        ],
+        "disguise": [
+            "畫皮"
+        ],
+        "battle-bond": [
+            "牽絆變身"
+        ],
+        "corrosion": [
+            "腐蝕"
+        ],
+        "queenly-majesty": [
+            "女王的威嚴"
+        ],
+        "innards-out": [
+            "飛出的內在物"
+        ],
+        "fluffy": [
+            "毛茸茸"
+        ],
+        "tangling-hair": [
+            "捲髮"
+        ],
+        "receiver": [
+            "接球手"
+        ],
+        "electric-surge": [
+            "電氣製造者"
+        ],
+        "psychic-surge": [
+            "精神製造者"
+        ],
+        "grassy-surge": [
+            "青草製造者"
+        ],
+        "libero": [
+            "自由者"
+        ],
+        "mirror-armor": [
+            "鏡甲"
+        ],
+        "stalwart": [
+            "堅毅"
+        ],
+        "punk-rock": [
+            "龐克搖滾"
+        ],
+        "sand-spit": [
+            "吐沙"
+        ],
+        "ripen": [
+            "熟成"
+        ],
+        "mimicry": [
+            "擬態"
+        ],
+        "screen-cleaner": [
+            "除障"
+        ],
+        "steely-spirit": [
+            "鋼之意志"
+        ],
+        "wandering-spirit": [
+            "遊魂"
+        ],
+        "hunger-switch": [
+            "飽了又餓"
+        ],
+        "quick-draw": [
+            "速擊"
+        ],
+        "unseen-fist": [
+            "無形拳"
+        ],
+        "curious-medicine": [
+            "怪藥"
+        ],
+        "transistor": [
+            "電晶體"
+        ],
+        "dragons-maw": [
+            "龍顎"
+        ],
+        "seed-sower": [
+            "掉出種子"
+        ],
+        "thermal-exchange": [
+            "熱交換"
+        ],
+        "purifying-salt": [
+            "潔淨之鹽"
+        ],
+        "guard-dog": [
+            "看門犬"
+        ],
+        "zero-to-hero": [
+            "全能變身"
+        ],
+        "commander": [
+            "發號施令"
+        ],
+        "electromorphosis": [
+            "電力轉換"
+        ],
+        "good-as-gold": [
+            "黃金之軀"
+        ],
+        "opportunist": [
+            "跟風"
+        ],
+        "cud-chew": [
+            "反芻"
+        ],
+        "sharpness": [
+            "鋒銳"
+        ],
+        "supreme-overlord": [
+            "大將"
+        ],
+        "costar": [
+            "同台共演"
+        ],
+        "toxic-debris": [
+            "毒滿地"
+        ],
+        "armor-tail": [
+            "尾甲"
+        ],
+        "earth-eater": [
+            "食土"
+        ],
+        "hospitality": [
+            "款待"
+        ],
+        "supersweet-syrup": [
+            "甘露之蜜"
+        ],
+        "piercing-drill": [
+            "貫穿鑽"
+        ],
+        "dragonize": [
+            "龍皮膚"
+        ],
+        "eelevate": [
+            "鰻鰻高升"
+        ],
+        "mega-sol": [
+            "超級日光"
+        ],
+        "fire-mane": [
+            "火焰鬃毛"
+        ],
+        "spicy-spray": [
+            "辣椒噴發"
+        ],
+        "aura-guard": [
+            "波導防護"
+        ],
+        "special-order": [
+            "特級"
+        ]
+    }
+}

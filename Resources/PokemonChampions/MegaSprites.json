@@ -1,0 +1,702 @@
+{
+    "spriteWidth": 64,
+    "spriteHeight": 64,
+    "spriteLocations": {
+        "venusaur-mega": {
+            "top": 0,
+            "left": 0
+        },
+        "venusaur-mega-shiny": {
+            "top": 0,
+            "left": 64
+        },
+        "charizard-mega-x": {
+            "top": 0,
+            "left": 128
+        },
+        "charizard-mega-x-shiny": {
+            "top": 0,
+            "left": 192
+        },
+        "charizard-mega-y": {
+            "top": 0,
+            "left": 256
+        },
+        "charizard-mega-y-shiny": {
+            "top": 0,
+            "left": 320
+        },
+        "blastoise-mega": {
+            "top": 0,
+            "left": 384
+        },
+        "blastoise-mega-shiny": {
+            "top": 0,
+            "left": 448
+        },
+        "beedrill-mega": {
+            "top": 0,
+            "left": 512
+        },
+        "beedrill-mega-shiny": {
+            "top": 0,
+            "left": 576
+        },
+        "pidgeot-mega": {
+            "top": 0,
+            "left": 640
+        },
+        "pidgeot-mega-shiny": {
+            "top": 0,
+            "left": 704
+        },
+        "raichu-mega-x": {
+            "top": 0,
+            "left": 768
+        },
+        "raichu-mega-x-shiny": {
+            "top": 0,
+            "left": 832
+        },
+        "raichu-mega-y": {
+            "top": 64,
+            "left": 0
+        },
+        "raichu-mega-y-shiny": {
+            "top": 64,
+            "left": 64
+        },
+        "clefable-mega": {
+            "top": 64,
+            "left": 128
+        },
+        "clefable-mega-shiny": {
+            "top": 64,
+            "left": 192
+        },
+        "alakazam-mega": {
+            "top": 64,
+            "left": 256
+        },
+        "alakazam-mega-shiny": {
+            "top": 64,
+            "left": 320
+        },
+        "victreebel-mega": {
+            "top": 64,
+            "left": 384
+        },
+        "victreebel-mega-shiny": {
+            "top": 64,
+            "left": 448
+        },
+        "slowbro-mega": {
+            "top": 64,
+            "left": 512
+        },
+        "slowbro-mega-shiny": {
+            "top": 64,
+            "left": 576
+        },
+        "gengar-mega": {
+            "top": 64,
+            "left": 640
+        },
+        "gengar-mega-shiny": {
+            "top": 64,
+            "left": 704
+        },
+        "kangaskhan-mega": {
+            "top": 64,
+            "left": 768
+        },
+        "kangaskhan-mega-shiny": {
+            "top": 64,
+            "left": 832
+        },
+        "starmie-mega": {
+            "top": 128,
+            "left": 0
+        },
+        "starmie-mega-shiny": {
+            "top": 128,
+            "left": 64
+        },
+        "pinsir-mega": {
+            "top": 128,
+            "left": 128
+        },
+        "pinsir-mega-shiny": {
+            "top": 128,
+            "left": 192
+        },
+        "gyarados-mega": {
+            "top": 128,
+            "left": 256
+        },
+        "gyarados-mega-shiny": {
+            "top": 128,
+            "left": 320
+        },
+        "aerodactyl-mega": {
+            "top": 128,
+            "left": 384
+        },
+        "aerodactyl-mega-shiny": {
+            "top": 128,
+            "left": 448
+        },
+        "dragonite-mega": {
+            "top": 128,
+            "left": 512
+        },
+        "dragonite-mega-shiny": {
+            "top": 128,
+            "left": 576
+        },
+        "meganium-mega": {
+            "top": 128,
+            "left": 640
+        },
+        "meganium-mega-shiny": {
+            "top": 128,
+            "left": 704
+        },
+        "feraligatr-mega": {
+            "top": 128,
+            "left": 768
+        },
+        "feraligatr-mega-shiny": {
+            "top": 128,
+            "left": 832
+        },
+        "ampharos-mega": {
+            "top": 192,
+            "left": 0
+        },
+        "ampharos-mega-shiny": {
+            "top": 192,
+            "left": 64
+        },
+        "steelix-mega": {
+            "top": 192,
+            "left": 128
+        },
+        "steelix-mega-shiny": {
+            "top": 192,
+            "left": 192
+        },
+        "scizor-mega": {
+            "top": 192,
+            "left": 256
+        },
+        "scizor-mega-shiny": {
+            "top": 192,
+            "left": 320
+        },
+        "heracross-mega": {
+            "top": 192,
+            "left": 384
+        },
+        "heracross-mega-shiny": {
+            "top": 192,
+            "left": 448
+        },
+        "skarmory-mega": {
+            "top": 192,
+            "left": 512
+        },
+        "skarmory-mega-shiny": {
+            "top": 192,
+            "left": 576
+        },
+        "houndoom-mega": {
+            "top": 192,
+            "left": 640
+        },
+        "houndoom-mega-shiny": {
+            "top": 192,
+            "left": 704
+        },
+        "tyranitar-mega": {
+            "top": 192,
+            "left": 768
+        },
+        "tyranitar-mega-shiny": {
+            "top": 192,
+            "left": 832
+        },
+        "sceptile-mega": {
+            "top": 256,
+            "left": 0
+        },
+        "sceptile-mega-shiny": {
+            "top": 256,
+            "left": 64
+        },
+        "blaziken-mega": {
+            "top": 256,
+            "left": 128
+        },
+        "blaziken-mega-shiny": {
+            "top": 256,
+            "left": 192
+        },
+        "swampert-mega": {
+            "top": 256,
+            "left": 256
+        },
+        "swampert-mega-shiny": {
+            "top": 256,
+            "left": 320
+        },
+        "gardevoir-mega": {
+            "top": 256,
+            "left": 384
+        },
+        "gardevoir-mega-shiny": {
+            "top": 256,
+            "left": 448
+        },
+        "sableye-mega": {
+            "top": 256,
+            "left": 512
+        },
+        "sableye-mega-shiny": {
+            "top": 256,
+            "left": 576
+        },
+        "mawile-mega": {
+            "top": 256,
+            "left": 640
+        },
+        "mawile-mega-shiny": {
+            "top": 256,
+            "left": 704
+        },
+        "aggron-mega": {
+            "top": 256,
+            "left": 768
+        },
+        "aggron-mega-shiny": {
+            "top": 256,
+            "left": 832
+        },
+        "medicham-mega": {
+            "top": 320,
+            "left": 0
+        },
+        "medicham-mega-shiny": {
+            "top": 320,
+            "left": 64
+        },
+        "manectric-mega": {
+            "top": 320,
+            "left": 128
+        },
+        "manectric-mega-shiny": {
+            "top": 320,
+            "left": 192
+        },
+        "sharpedo-mega": {
+            "top": 320,
+            "left": 256
+        },
+        "sharpedo-mega-shiny": {
+            "top": 320,
+            "left": 320
+        },
+        "camerupt-mega": {
+            "top": 320,
+            "left": 384
+        },
+        "camerupt-mega-shiny": {
+            "top": 320,
+            "left": 448
+        },
+        "altaria-mega": {
+            "top": 320,
+            "left": 512
+        },
+        "altaria-mega-shiny": {
+            "top": 320,
+            "left": 576
+        },
+        "banette-mega": {
+            "top": 320,
+            "left": 640
+        },
+        "banette-mega-shiny": {
+            "top": 320,
+            "left": 704
+        },
+        "chimecho-mega": {
+            "top": 320,
+            "left": 768
+        },
+        "chimecho-mega-shiny": {
+            "top": 320,
+            "left": 832
+        },
+        "absol-mega": {
+            "top": 384,
+            "left": 0
+        },
+        "absol-mega-shiny": {
+            "top": 384,
+            "left": 64
+        },
+        "absol-mega-z": {
+            "top": 384,
+            "left": 128
+        },
+        "absol-mega-z-shiny": {
+            "top": 384,
+            "left": 192
+        },
+        "glalie-mega": {
+            "top": 384,
+            "left": 256
+        },
+        "glalie-mega-shiny": {
+            "top": 384,
+            "left": 320
+        },
+        "salamence-mega": {
+            "top": 384,
+            "left": 384
+        },
+        "salamence-mega-shiny": {
+            "top": 384,
+            "left": 448
+        },
+        "metagross-mega": {
+            "top": 384,
+            "left": 512
+        },
+        "metagross-mega-shiny": {
+            "top": 384,
+            "left": 576
+        },
+        "latias-mega": {
+            "top": 384,
+            "left": 640
+        },
+        "latias-mega-shiny": {
+            "top": 384,
+            "left": 704
+        },
+        "latios-mega": {
+            "top": 384,
+            "left": 768
+        },
+        "latios-mega-shiny": {
+            "top": 384,
+            "left": 832
+        },
+        "staraptor-mega": {
+            "top": 448,
+            "left": 0
+        },
+        "staraptor-mega-shiny": {
+            "top": 448,
+            "left": 64
+        },
+        "lopunny-mega": {
+            "top": 448,
+            "left": 128
+        },
+        "lopunny-mega-shiny": {
+            "top": 448,
+            "left": 192
+        },
+        "garchomp-mega": {
+            "top": 448,
+            "left": 256
+        },
+        "garchomp-mega-shiny": {
+            "top": 448,
+            "left": 320
+        },
+        "garchomp-mega-z": {
+            "top": 448,
+            "left": 384
+        },
+        "garchomp-mega-z-shiny": {
+            "top": 448,
+            "left": 448
+        },
+        "lucario-mega": {
+            "top": 448,
+            "left": 512
+        },
+        "lucario-mega-shiny": {
+            "top": 448,
+            "left": 576
+        },
+        "lucario-mega-z": {
+            "top": 448,
+            "left": 640
+        },
+        "lucario-mega-z-shiny": {
+            "top": 448,
+            "left": 704
+        },
+        "abomasnow-mega": {
+            "top": 448,
+            "left": 768
+        },
+        "abomasnow-mega-shiny": {
+            "top": 448,
+            "left": 832
+        },
+        "gallade-mega": {
+            "top": 512,
+            "left": 0
+        },
+        "gallade-mega-shiny": {
+            "top": 512,
+            "left": 64
+        },
+        "froslass-mega": {
+            "top": 512,
+            "left": 128
+        },
+        "froslass-mega-shiny": {
+            "top": 512,
+            "left": 192
+        },
+        "heatran-mega": {
+            "top": 512,
+            "left": 256
+        },
+        "heatran-mega-shiny": {
+            "top": 512,
+            "left": 320
+        },
+        "emboar-mega": {
+            "top": 512,
+            "left": 384
+        },
+        "emboar-mega-shiny": {
+            "top": 512,
+            "left": 448
+        },
+        "excadrill-mega": {
+            "top": 512,
+            "left": 512
+        },
+        "excadrill-mega-shiny": {
+            "top": 512,
+            "left": 576
+        },
+        "audino-mega": {
+            "top": 512,
+            "left": 640
+        },
+        "audino-mega-shiny": {
+            "top": 512,
+            "left": 704
+        },
+        "scolipede-mega": {
+            "top": 512,
+            "left": 768
+        },
+        "scolipede-mega-shiny": {
+            "top": 512,
+            "left": 832
+        },
+        "scrafty-mega": {
+            "top": 576,
+            "left": 0
+        },
+        "scrafty-mega-shiny": {
+            "top": 576,
+            "left": 64
+        },
+        "eelektross-mega": {
+            "top": 576,
+            "left": 128
+        },
+        "eelektross-mega-shiny": {
+            "top": 576,
+            "left": 192
+        },
+        "chandelure-mega": {
+            "top": 576,
+            "left": 256
+        },
+        "chandelure-mega-shiny": {
+            "top": 576,
+            "left": 320
+        },
+        "golurk-mega": {
+            "top": 576,
+            "left": 384
+        },
+        "golurk-mega-shiny": {
+            "top": 576,
+            "left": 448
+        },
+        "chesnaught-mega": {
+            "top": 576,
+            "left": 512
+        },
+        "chesnaught-mega-shiny": {
+            "top": 576,
+            "left": 576
+        },
+        "delphox-mega": {
+            "top": 576,
+            "left": 640
+        },
+        "delphox-mega-shiny": {
+            "top": 576,
+            "left": 704
+        },
+        "greninja-mega": {
+            "top": 576,
+            "left": 768
+        },
+        "greninja-mega-shiny": {
+            "top": 576,
+            "left": 832
+        },
+        "pyroar-mega": {
+            "top": 640,
+            "left": 0
+        },
+        "pyroar-mega-shiny": {
+            "top": 640,
+            "left": 64
+        },
+        "floette-eternal-flower-mega": {
+            "top": 640,
+            "left": 128
+        },
+        "floette-eternal-flower-mega-shiny": {
+            "top": 640,
+            "left": 192
+        },
+        "meowstic-mega": {
+            "top": 640,
+            "left": 256
+        },
+        "meowstic-mega-shiny": {
+            "top": 640,
+            "left": 320
+        },
+        "malamar-mega": {
+            "top": 640,
+            "left": 384
+        },
+        "malamar-mega-shiny": {
+            "top": 640,
+            "left": 448
+        },
+        "barbaracle-mega": {
+            "top": 640,
+            "left": 512
+        },
+        "barbaracle-mega-shiny": {
+            "top": 640,
+            "left": 576
+        },
+        "dragalge-mega": {
+            "top": 640,
+            "left": 640
+        },
+        "dragalge-mega-shiny": {
+            "top": 640,
+            "left": 704
+        },
+        "hawlucha-mega": {
+            "top": 640,
+            "left": 768
+        },
+        "hawlucha-mega-shiny": {
+            "top": 640,
+            "left": 832
+        },
+        "crabominable-mega": {
+            "top": 704,
+            "left": 0
+        },
+        "crabominable-mega-shiny": {
+            "top": 704,
+            "left": 64
+        },
+        "golisopod-mega": {
+            "top": 704,
+            "left": 128
+        },
+        "golisopod-mega-shiny": {
+            "top": 704,
+            "left": 192
+        },
+        "drampa-mega": {
+            "top": 704,
+            "left": 256
+        },
+        "drampa-mega-shiny": {
+            "top": 704,
+            "left": 320
+        },
+        "falinks-mega": {
+            "top": 704,
+            "left": 384
+        },
+        "falinks-mega-shiny": {
+            "top": 704,
+            "left": 448
+        },
+        "scovillain-mega": {
+            "top": 704,
+            "left": 512
+        },
+        "scovillain-mega-shiny": {
+            "top": 704,
+            "left": 576
+        },
+        "glimmora-mega": {
+            "top": 704,
+            "left": 640
+        },
+        "glimmora-mega-shiny": {
+            "top": 704,
+            "left": 704
+        },
+        "tatsugiri-curly-mega": {
+            "top": 704,
+            "left": 768
+        },
+        "tatsugiri-curly-mega-shiny": {
+            "top": 704,
+            "left": 832
+        },
+        "tatsugiri-droopy-mega": {
+            "top": 768,
+            "left": 0
+        },
+        "tatsugiri-droopy-mega-shiny": {
+            "top": 768,
+            "left": 64
+        },
+        "tatsugiri-stretchy-mega": {
+            "top": 768,
+            "left": 128
+        },
+        "tatsugiri-stretchy-mega-shiny": {
+            "top": 768,
+            "left": 192
+        },
+        "baxcalibur-mega": {
+            "top": 768,
+            "left": 256
+        },
+        "baxcalibur-mega-shiny": {
+            "top": 768,
+            "left": 320
+        }
+    }
+}
