@@ -1,0 +1,7890 @@
+{
+    "bulbasaur": {
+        "baseStats": [
+            45,
+            49,
+            49,
+            65,
+            65,
+            45
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Chlorophyll"
+        ]
+    },
+    "ivysaur": {
+        "baseStats": [
+            60,
+            62,
+            63,
+            80,
+            80,
+            60
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Chlorophyll"
+        ]
+    },
+    "venusaur": {
+        "baseStats": [
+            80,
+            82,
+            83,
+            100,
+            100,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Chlorophyll"
+        ]
+    },
+    "charmander": {
+        "baseStats": [
+            39,
+            52,
+            43,
+            60,
+            50,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Solar Power"
+        ]
+    },
+    "charmeleon": {
+        "baseStats": [
+            58,
+            64,
+            58,
+            80,
+            65,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Solar Power"
+        ]
+    },
+    "charizard": {
+        "baseStats": [
+            78,
+            84,
+            78,
+            109,
+            85,
+            100
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Solar Power"
+        ]
+    },
+    "squirtle": {
+        "baseStats": [
+            44,
+            48,
+            65,
+            50,
+            64,
+            43
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Rain Dish"
+        ]
+    },
+    "wartortle": {
+        "baseStats": [
+            59,
+            63,
+            80,
+            65,
+            80,
+            58
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Rain Dish"
+        ]
+    },
+    "blastoise": {
+        "baseStats": [
+            79,
+            83,
+            100,
+            85,
+            105,
+            78
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Rain Dish"
+        ]
+    },
+    "caterpie": {
+        "baseStats": [
+            45,
+            30,
+            35,
+            20,
+            20,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shield Dust",
+            "Shield Dust",
+            "Run Away"
+        ]
+    },
+    "metapod": {
+        "baseStats": [
+            50,
+            20,
+            55,
+            25,
+            25,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Shed Skin"
+        ]
+    },
+    "butterfree": {
+        "baseStats": [
+            60,
+            45,
+            50,
+            90,
+            80,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Compound Eyes",
+            "Compound Eyes",
+            "Tinted Lens"
+        ]
+    },
+    "weedle": {
+        "baseStats": [
+            40,
+            35,
+            30,
+            20,
+            20,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shield Dust",
+            "Shield Dust",
+            "Run Away"
+        ]
+    },
+    "kakuna": {
+        "baseStats": [
+            45,
+            25,
+            50,
+            25,
+            25,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Shed Skin"
+        ]
+    },
+    "beedrill": {
+        "baseStats": [
+            65,
+            90,
+            40,
+            45,
+            80,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Swarm",
+            "Sniper"
+        ]
+    },
+    "pidgey": {
+        "baseStats": [
+            40,
+            45,
+            40,
+            35,
+            35,
+            56
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Tangled Feet",
+            "Big Pecks"
+        ]
+    },
+    "pidgeotto": {
+        "baseStats": [
+            63,
+            60,
+            55,
+            50,
+            50,
+            71
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Tangled Feet",
+            "Big Pecks"
+        ]
+    },
+    "pidgeot": {
+        "baseStats": [
+            83,
+            80,
+            75,
+            70,
+            70,
+            101
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Tangled Feet",
+            "Big Pecks"
+        ]
+    },
+    "rattata": {
+        "baseStats": [
+            30,
+            56,
+            35,
+            25,
+            35,
+            72
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Guts",
+            "Hustle"
+        ]
+    },
+    "raticate": {
+        "baseStats": [
+            55,
+            81,
+            60,
+            50,
+            70,
+            97
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Guts",
+            "Hustle"
+        ]
+    },
+    "spearow": {
+        "baseStats": [
+            40,
+            60,
+            30,
+            31,
+            31,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Keen Eye",
+            "Sniper"
+        ]
+    },
+    "fearow": {
+        "baseStats": [
+            65,
+            90,
+            65,
+            61,
+            61,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Keen Eye",
+            "Sniper"
+        ]
+    },
+    "ekans": {
+        "baseStats": [
+            35,
+            60,
+            44,
+            40,
+            54,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Shed Skin",
+            "Unnerve"
+        ]
+    },
+    "arbok": {
+        "baseStats": [
+            60,
+            95,
+            69,
+            65,
+            79,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Shed Skin",
+            "Unnerve"
+        ]
+    },
+    "pikachu": {
+        "baseStats": [
+            35,
+            55,
+            40,
+            50,
+            50,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Lightning Rod"
+        ]
+    },
+    "raichu": {
+        "baseStats": [
+            60,
+            90,
+            55,
+            90,
+            80,
+            110
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Lightning Rod"
+        ]
+    },
+    "sandshrew": {
+        "baseStats": [
+            50,
+            75,
+            85,
+            20,
+            30,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Sand Rush"
+        ]
+    },
+    "sandslash": {
+        "baseStats": [
+            75,
+            100,
+            110,
+            45,
+            55,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Sand Rush"
+        ]
+    },
+    "nidoran-f": {
+        "baseStats": [
+            55,
+            47,
+            52,
+            40,
+            40,
+            41
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Hustle"
+        ]
+    },
+    "nidorina": {
+        "baseStats": [
+            70,
+            62,
+            67,
+            55,
+            55,
+            56
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Hustle"
+        ]
+    },
+    "nidoqueen": {
+        "baseStats": [
+            90,
+            92,
+            87,
+            75,
+            85,
+            76
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Sheer Force"
+        ]
+    },
+    "nidoran-m": {
+        "baseStats": [
+            46,
+            57,
+            40,
+            40,
+            40,
+            50
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Hustle"
+        ]
+    },
+    "nidorino": {
+        "baseStats": [
+            61,
+            72,
+            57,
+            55,
+            55,
+            65
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Hustle"
+        ]
+    },
+    "nidoking": {
+        "baseStats": [
+            81,
+            102,
+            77,
+            85,
+            75,
+            85
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Poison Point",
+            "Rivalry",
+            "Sheer Force"
+        ]
+    },
+    "clefairy": {
+        "baseStats": [
+            70,
+            45,
+            48,
+            60,
+            65,
+            35
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Magic Guard",
+            "Friend Guard"
+        ]
+    },
+    "clefable": {
+        "baseStats": [
+            95,
+            70,
+            73,
+            95,
+            90,
+            60
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Magic Guard",
+            "Unaware"
+        ]
+    },
+    "vulpix": {
+        "baseStats": [
+            38,
+            41,
+            40,
+            50,
+            65,
+            65
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Flash Fire",
+            "Flash Fire",
+            "Drought"
+        ]
+    },
+    "ninetales": {
+        "baseStats": [
+            73,
+            76,
+            75,
+            81,
+            100,
+            100
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Flash Fire",
+            "Flash Fire",
+            "Drought"
+        ]
+    },
+    "jigglypuff": {
+        "baseStats": [
+            115,
+            45,
+            20,
+            45,
+            25,
+            20
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Competitive",
+            "Friend Guard"
+        ]
+    },
+    "wigglytuff": {
+        "baseStats": [
+            140,
+            70,
+            45,
+            85,
+            50,
+            45
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Competitive",
+            "Frisk"
+        ]
+    },
+    "zubat": {
+        "baseStats": [
+            40,
+            45,
+            35,
+            30,
+            40,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Inner Focus",
+            "Infiltrator"
+        ]
+    },
+    "golbat": {
+        "baseStats": [
+            75,
+            80,
+            70,
+            65,
+            75,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Inner Focus",
+            "Infiltrator"
+        ]
+    },
+    "oddish": {
+        "baseStats": [
+            45,
+            50,
+            55,
+            75,
+            65,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Run Away"
+        ]
+    },
+    "gloom": {
+        "baseStats": [
+            60,
+            65,
+            70,
+            85,
+            75,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Stench"
+        ]
+    },
+    "vileplume": {
+        "baseStats": [
+            75,
+            80,
+            85,
+            110,
+            90,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Effect Spore"
+        ]
+    },
+    "paras": {
+        "baseStats": [
+            35,
+            70,
+            55,
+            45,
+            55,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Effect Spore",
+            "Dry Skin",
+            "Damp"
+        ]
+    },
+    "parasect": {
+        "baseStats": [
+            60,
+            95,
+            80,
+            60,
+            80,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Effect Spore",
+            "Dry Skin",
+            "Damp"
+        ]
+    },
+    "venonat": {
+        "baseStats": [
+            60,
+            55,
+            50,
+            40,
+            55,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Compound Eyes",
+            "Tinted Lens",
+            "Run Away"
+        ]
+    },
+    "venomoth": {
+        "baseStats": [
+            70,
+            65,
+            60,
+            90,
+            75,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shield Dust",
+            "Tinted Lens",
+            "Wonder Skin"
+        ]
+    },
+    "diglett": {
+        "baseStats": [
+            10,
+            55,
+            25,
+            35,
+            45,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Arena Trap",
+            "Sand Force"
+        ]
+    },
+    "dugtrio": {
+        "baseStats": [
+            35,
+            100,
+            50,
+            50,
+            70,
+            120
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Arena Trap",
+            "Sand Force"
+        ]
+    },
+    "meowth": {
+        "baseStats": [
+            40,
+            45,
+            35,
+            40,
+            40,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pickup",
+            "Technician",
+            "Unnerve"
+        ]
+    },
+    "persian": {
+        "baseStats": [
+            65,
+            70,
+            60,
+            65,
+            65,
+            115
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Limber",
+            "Technician",
+            "Unnerve"
+        ]
+    },
+    "psyduck": {
+        "baseStats": [
+            50,
+            52,
+            48,
+            65,
+            50,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Damp",
+            "Cloud Nine",
+            "Swift Swim"
+        ]
+    },
+    "golduck": {
+        "baseStats": [
+            80,
+            82,
+            78,
+            95,
+            80,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Damp",
+            "Cloud Nine",
+            "Swift Swim"
+        ]
+    },
+    "mankey": {
+        "baseStats": [
+            40,
+            80,
+            35,
+            35,
+            45,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Vital Spirit",
+            "Anger Point",
+            "Defiant"
+        ]
+    },
+    "primeape": {
+        "baseStats": [
+            65,
+            105,
+            60,
+            60,
+            70,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Vital Spirit",
+            "Anger Point",
+            "Defiant"
+        ]
+    },
+    "growlithe": {
+        "baseStats": [
+            55,
+            70,
+            45,
+            70,
+            50,
+            60
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Intimidate",
+            "Flash Fire",
+            "Justified"
+        ]
+    },
+    "arcanine": {
+        "baseStats": [
+            90,
+            110,
+            80,
+            100,
+            80,
+            95
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Intimidate",
+            "Flash Fire",
+            "Justified"
+        ]
+    },
+    "poliwag": {
+        "baseStats": [
+            40,
+            50,
+            40,
+            40,
+            40,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Absorb",
+            "Damp",
+            "Swift Swim"
+        ]
+    },
+    "poliwhirl": {
+        "baseStats": [
+            65,
+            65,
+            65,
+            50,
+            50,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Absorb",
+            "Damp",
+            "Swift Swim"
+        ]
+    },
+    "poliwrath": {
+        "baseStats": [
+            90,
+            95,
+            95,
+            70,
+            90,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Absorb",
+            "Damp",
+            "Swift Swim"
+        ]
+    },
+    "abra": {
+        "baseStats": [
+            25,
+            20,
+            15,
+            105,
+            55,
+            90
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Synchronize",
+            "Inner Focus",
+            "Magic Guard"
+        ]
+    },
+    "kadabra": {
+        "baseStats": [
+            40,
+            35,
+            30,
+            120,
+            70,
+            105
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Synchronize",
+            "Inner Focus",
+            "Magic Guard"
+        ]
+    },
+    "alakazam": {
+        "baseStats": [
+            55,
+            50,
+            45,
+            135,
+            95,
+            120
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Synchronize",
+            "Inner Focus",
+            "Magic Guard"
+        ]
+    },
+    "machop": {
+        "baseStats": [
+            70,
+            80,
+            50,
+            35,
+            35,
+            35
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Guts",
+            "No Guard",
+            "Steadfast"
+        ]
+    },
+    "machoke": {
+        "baseStats": [
+            80,
+            100,
+            70,
+            50,
+            60,
+            45
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Guts",
+            "No Guard",
+            "Steadfast"
+        ]
+    },
+    "machamp": {
+        "baseStats": [
+            90,
+            130,
+            80,
+            65,
+            85,
+            55
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Guts",
+            "No Guard",
+            "Steadfast"
+        ]
+    },
+    "bellsprout": {
+        "baseStats": [
+            50,
+            75,
+            35,
+            70,
+            30,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Gluttony"
+        ]
+    },
+    "weepinbell": {
+        "baseStats": [
+            65,
+            90,
+            50,
+            85,
+            45,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Gluttony"
+        ]
+    },
+    "victreebel": {
+        "baseStats": [
+            80,
+            105,
+            65,
+            100,
+            70,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Gluttony"
+        ]
+    },
+    "tentacool": {
+        "baseStats": [
+            40,
+            40,
+            35,
+            50,
+            100,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Clear Body",
+            "Liquid Ooze",
+            "Rain Dish"
+        ]
+    },
+    "tentacruel": {
+        "baseStats": [
+            80,
+            70,
+            65,
+            80,
+            120,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Clear Body",
+            "Liquid Ooze",
+            "Rain Dish"
+        ]
+    },
+    "geodude": {
+        "baseStats": [
+            40,
+            80,
+            100,
+            30,
+            30,
+            20
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Sturdy",
+            "Sand Veil"
+        ]
+    },
+    "graveler": {
+        "baseStats": [
+            55,
+            95,
+            115,
+            45,
+            45,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Sturdy",
+            "Sand Veil"
+        ]
+    },
+    "golem": {
+        "baseStats": [
+            80,
+            120,
+            130,
+            55,
+            65,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Sturdy",
+            "Sand Veil"
+        ]
+    },
+    "ponyta": {
+        "baseStats": [
+            50,
+            85,
+            55,
+            65,
+            65,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Flash Fire",
+            "Flame Body"
+        ]
+    },
+    "rapidash": {
+        "baseStats": [
+            65,
+            100,
+            70,
+            80,
+            80,
+            105
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Flash Fire",
+            "Flame Body"
+        ]
+    },
+    "slowpoke": {
+        "baseStats": [
+            90,
+            65,
+            65,
+            40,
+            40,
+            15
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Own Tempo",
+            "Regenerator"
+        ]
+    },
+    "slowbro": {
+        "baseStats": [
+            95,
+            75,
+            110,
+            100,
+            80,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Own Tempo",
+            "Regenerator"
+        ]
+    },
+    "magnemite": {
+        "baseStats": [
+            25,
+            35,
+            70,
+            95,
+            55,
+            45
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+        ]
+    },
+    "magneton": {
+        "baseStats": [
+            50,
+            60,
+            95,
+            120,
+            70,
+            70
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+        ]
+    },
+    "farfetch-d": {
+        "baseStats": [
+            52,
+            90,
+            55,
+            58,
+            62,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Inner Focus",
+            "Defiant"
+        ]
+    },
+    "doduo": {
+        "baseStats": [
+            35,
+            85,
+            45,
+            35,
+            35,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Early Bird",
+            "Tangled Feet"
+        ]
+    },
+    "dodrio": {
+        "baseStats": [
+            60,
+            110,
+            70,
+            60,
+            60,
+            110
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Early Bird",
+            "Tangled Feet"
+        ]
+    },
+    "seel": {
+        "baseStats": [
+            65,
+            45,
+            55,
+            45,
+            70,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Hydration",
+            "Ice Body"
+        ]
+    },
+    "dewgong": {
+        "baseStats": [
+            90,
+            70,
+            80,
+            70,
+            95,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Hydration",
+            "Ice Body"
+        ]
+    },
+    "grimer": {
+        "baseStats": [
+            80,
+            80,
+            50,
+            40,
+            50,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Stench",
+            "Sticky Hold",
+            "Poison Touch"
+        ]
+    },
+    "muk": {
+        "baseStats": [
+            105,
+            105,
+            75,
+            65,
+            100,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Stench",
+            "Sticky Hold",
+            "Poison Touch"
+        ]
+    },
+    "shellder": {
+        "baseStats": [
+            30,
+            65,
+            100,
+            45,
+            25,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shell Armor",
+            "Skill Link",
+            "Overcoat"
+        ]
+    },
+    "cloyster": {
+        "baseStats": [
+            50,
+            95,
+            180,
+            85,
+            45,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shell Armor",
+            "Skill Link",
+            "Overcoat"
+        ]
+    },
+    "gastly": {
+        "baseStats": [
+            30,
+            35,
+            30,
+            100,
+            35,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "haunter": {
+        "baseStats": [
+            45,
+            50,
+            45,
+            115,
+            55,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "gengar": {
+        "baseStats": [
+            60,
+            65,
+            60,
+            130,
+            75,
+            110
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Cursed Body",
+            "Cursed Body",
+            "Cursed Body"
+        ]
+    },
+    "onix": {
+        "baseStats": [
+            35,
+            45,
+            160,
+            30,
+            45,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Sturdy",
+            "Weak Armor"
+        ]
+    },
+    "drowzee": {
+        "baseStats": [
+            60,
+            48,
+            45,
+            43,
+            90,
+            42
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Forewarn",
+            "Inner Focus"
+        ]
+    },
+    "hypno": {
+        "baseStats": [
+            85,
+            73,
+            70,
+            73,
+            115,
+            67
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Forewarn",
+            "Inner Focus"
+        ]
+    },
+    "krabby": {
+        "baseStats": [
+            30,
+            105,
+            90,
+            25,
+            25,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Shell Armor",
+            "Sheer Force"
+        ]
+    },
+    "kingler": {
+        "baseStats": [
+            55,
+            130,
+            115,
+            50,
+            50,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Shell Armor",
+            "Sheer Force"
+        ]
+    },
+    "voltorb": {
+        "baseStats": [
+            40,
+            30,
+            50,
+            55,
+            55,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Soundproof",
+            "Static",
+            "Aftermath"
+        ]
+    },
+    "electrode": {
+        "baseStats": [
+            60,
+            50,
+            70,
+            80,
+            80,
+            150
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Soundproof",
+            "Static",
+            "Aftermath"
+        ]
+    },
+    "exeggcute": {
+        "baseStats": [
+            60,
+            40,
+            80,
+            60,
+            45,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Harvest"
+        ]
+    },
+    "exeggutor": {
+        "baseStats": [
+            95,
+            95,
+            85,
+            125,
+            75,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Harvest"
+        ]
+    },
+    "cubone": {
+        "baseStats": [
+            50,
+            50,
+            95,
+            40,
+            50,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Lightning Rod",
+            "Battle Armor"
+        ]
+    },
+    "marowak": {
+        "baseStats": [
+            60,
+            80,
+            110,
+            50,
+            80,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Lightning Rod",
+            "Battle Armor"
+        ]
+    },
+    "hitmonlee": {
+        "baseStats": [
+            50,
+            120,
+            53,
+            35,
+            110,
+            87
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Limber",
+            "Reckless",
+            "Unburden"
+        ]
+    },
+    "hitmonchan": {
+        "baseStats": [
+            50,
+            105,
+            79,
+            35,
+            110,
+            76
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Keen Eye",
+            "Iron Fist",
+            "Inner Focus"
+        ]
+    },
+    "lickitung": {
+        "baseStats": [
+            90,
+            55,
+            75,
+            60,
+            75,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Own Tempo",
+            "Oblivious",
+            "Cloud Nine"
+        ]
+    },
+    "koffing": {
+        "baseStats": [
+            40,
+            65,
+            95,
+            60,
+            45,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Neutralizing Gas",
+            "Stench"
+        ]
+    },
+    "weezing": {
+        "baseStats": [
+            65,
+            90,
+            120,
+            85,
+            70,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Neutralizing Gas",
+            "Stench"
+        ]
+    },
+    "rhyhorn": {
+        "baseStats": [
+            80,
+            85,
+            95,
+            30,
+            30,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Lightning Rod",
+            "Rock Head",
+            "Reckless"
+        ]
+    },
+    "rhydon": {
+        "baseStats": [
+            105,
+            130,
+            120,
+            45,
+            45,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Lightning Rod",
+            "Rock Head",
+            "Reckless"
+        ]
+    },
+    "chansey": {
+        "baseStats": [
+            250,
+            5,
+            5,
+            35,
+            105,
+            50
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Natural Cure",
+            "Serene Grace",
+            "Healer"
+        ]
+    },
+    "tangela": {
+        "baseStats": [
+            65,
+            55,
+            115,
+            100,
+            40,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Leaf Guard",
+            "Regenerator"
+        ]
+    },
+    "kangaskhan": {
+        "baseStats": [
+            105,
+            95,
+            80,
+            40,
+            80,
+            90
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Early Bird",
+            "Scrappy",
+            "Inner Focus"
+        ]
+    },
+    "horsea": {
+        "baseStats": [
+            30,
+            40,
+            70,
+            70,
+            25,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Sniper",
+            "Damp"
+        ]
+    },
+    "seadra": {
+        "baseStats": [
+            55,
+            65,
+            95,
+            95,
+            45,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Poison Point",
+            "Sniper",
+            "Damp"
+        ]
+    },
+    "goldeen": {
+        "baseStats": [
+            45,
+            67,
+            60,
+            35,
+            50,
+            63
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Water Veil",
+            "Lightning Rod"
+        ]
+    },
+    "seaking": {
+        "baseStats": [
+            80,
+            92,
+            65,
+            65,
+            80,
+            68
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Water Veil",
+            "Lightning Rod"
+        ]
+    },
+    "staryu": {
+        "baseStats": [
+            30,
+            45,
+            55,
+            70,
+            55,
+            85
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Illuminate",
+            "Natural Cure",
+            "Analytic"
+        ]
+    },
+    "starmie": {
+        "baseStats": [
+            60,
+            75,
+            85,
+            100,
+            85,
+            115
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Illuminate",
+            "Natural Cure",
+            "Analytic"
+        ]
+    },
+    "mr-mime": {
+        "baseStats": [
+            40,
+            45,
+            65,
+            100,
+            120,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Soundproof",
+            "Filter",
+            "Technician"
+        ]
+    },
+    "scyther": {
+        "baseStats": [
+            70,
+            110,
+            80,
+            55,
+            80,
+            105
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Technician",
+            "Steadfast"
+        ]
+    },
+    "jynx": {
+        "baseStats": [
+            65,
+            50,
+            35,
+            115,
+            95,
+            95
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Oblivious",
+            "Forewarn",
+            "Dry Skin"
+        ]
+    },
+    "electabuzz": {
+        "baseStats": [
+            65,
+            83,
+            57,
+            95,
+            85,
+            105
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Static",
+            "Static",
+            "Vital Spirit"
+        ]
+    },
+    "magmar": {
+        "baseStats": [
+            65,
+            95,
+            57,
+            100,
+            85,
+            93
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Flame Body",
+            "Flame Body",
+            "Vital Spirit"
+        ]
+    },
+    "pinsir": {
+        "baseStats": [
+            65,
+            125,
+            100,
+            55,
+            70,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Mold Breaker",
+            "Moxie"
+        ]
+    },
+    "tauros": {
+        "baseStats": [
+            75,
+            100,
+            95,
+            40,
+            70,
+            110
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Intimidate",
+            "Anger Point",
+            "Sheer Force"
+        ]
+    },
+    "magikarp": {
+        "baseStats": [
+            20,
+            10,
+            55,
+            15,
+            20,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Rattled"
+        ]
+    },
+    "gyarados": {
+        "baseStats": [
+            95,
+            125,
+            79,
+            60,
+            100,
+            81
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Intimidate",
+            "Moxie"
+        ]
+    },
+    "lapras": {
+        "baseStats": [
+            130,
+            85,
+            80,
+            85,
+            95,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Absorb",
+            "Shell Armor",
+            "Hydration"
+        ]
+    },
+    "ditto": {
+        "baseStats": [
+            48,
+            48,
+            48,
+            48,
+            48,
+            48
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Limber",
+            "Limber",
+            "Imposter"
+        ]
+    },
+    "eevee": {
+        "baseStats": [
+            55,
+            55,
+            50,
+            45,
+            65,
+            55
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Run Away",
+            "Adaptability",
+            "Anticipation"
+        ]
+    },
+    "vaporeon": {
+        "baseStats": [
+            130,
+            65,
+            60,
+            110,
+            95,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Water Absorb",
+            "Water Absorb",
+            "Hydration"
+        ]
+    },
+    "jolteon": {
+        "baseStats": [
+            65,
+            65,
+            60,
+            110,
+            95,
+            130
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Volt Absorb",
+            "Volt Absorb",
+            "Quick Feet"
+        ]
+    },
+    "flareon": {
+        "baseStats": [
+            65,
+            130,
+            60,
+            95,
+            110,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Flash Fire",
+            "Flash Fire",
+            "Guts"
+        ]
+    },
+    "porygon": {
+        "baseStats": [
+            65,
+            60,
+            70,
+            85,
+            75,
+            40
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Trace",
+            "Download",
+            "Analytic"
+        ]
+    },
+    "omanyte": {
+        "baseStats": [
+            35,
+            40,
+            100,
+            90,
+            55,
+            35
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Swift Swim",
+            "Shell Armor",
+            "Weak Armor"
+        ]
+    },
+    "omastar": {
+        "baseStats": [
+            70,
+            60,
+            125,
+            115,
+            70,
+            55
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Swift Swim",
+            "Shell Armor",
+            "Weak Armor"
+        ]
+    },
+    "kabuto": {
+        "baseStats": [
+            30,
+            80,
+            90,
+            55,
+            45,
+            55
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Swift Swim",
+            "Battle Armor",
+            "Weak Armor"
+        ]
+    },
+    "kabutops": {
+        "baseStats": [
+            60,
+            115,
+            105,
+            65,
+            70,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Swift Swim",
+            "Battle Armor",
+            "Weak Armor"
+        ]
+    },
+    "aerodactyl": {
+        "baseStats": [
+            80,
+            105,
+            65,
+            60,
+            75,
+            130
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Rock Head",
+            "Pressure",
+            "Unnerve"
+        ]
+    },
+    "snorlax": {
+        "baseStats": [
+            160,
+            110,
+            65,
+            65,
+            110,
+            30
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Immunity",
+            "Thick Fat",
+            "Gluttony"
+        ]
+    },
+    "articuno": {
+        "baseStats": [
+            90,
+            85,
+            100,
+            95,
+            125,
+            85
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Snow Cloak"
+        ]
+    },
+    "zapdos": {
+        "baseStats": [
+            90,
+            90,
+            85,
+            125,
+            90,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Static"
+        ]
+    },
+    "moltres": {
+        "baseStats": [
+            90,
+            100,
+            90,
+            125,
+            85,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Flame Body"
+        ]
+    },
+    "dratini": {
+        "baseStats": [
+            41,
+            64,
+            45,
+            50,
+            50,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Marvel Scale"
+        ]
+    },
+    "dragonair": {
+        "baseStats": [
+            61,
+            84,
+            65,
+            70,
+            70,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Marvel Scale"
+        ]
+    },
+    "dragonite": {
+        "baseStats": [
+            91,
+            134,
+            95,
+            100,
+            100,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Inner Focus",
+            "Multiscale"
+        ]
+    },
+    "mewtwo": {
+        "baseStats": [
+            106,
+            110,
+            90,
+            154,
+            90,
+            130
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Unnerve"
+        ]
+    },
+    "mew": {
+        "baseStats": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Synchronize",
+            "Synchronize",
+            "Synchronize"
+        ]
+    },
+    "chikorita": {
+        "baseStats": [
+            45,
+            49,
+            65,
+            49,
+            65,
+            45
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Leaf Guard"
+        ]
+    },
+    "bayleef": {
+        "baseStats": [
+            60,
+            62,
+            80,
+            63,
+            80,
+            60
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Leaf Guard"
+        ]
+    },
+    "meganium": {
+        "baseStats": [
+            80,
+            82,
+            100,
+            83,
+            100,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Leaf Guard"
+        ]
+    },
+    "cyndaquil": {
+        "baseStats": [
+            39,
+            52,
+            43,
+            60,
+            50,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Flash Fire"
+        ]
+    },
+    "quilava": {
+        "baseStats": [
+            58,
+            64,
+            58,
+            80,
+            65,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Flash Fire"
+        ]
+    },
+    "typhlosion": {
+        "baseStats": [
+            78,
+            84,
+            78,
+            109,
+            85,
+            100
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Flash Fire"
+        ]
+    },
+    "totodile": {
+        "baseStats": [
+            50,
+            65,
+            64,
+            44,
+            48,
+            43
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Sheer Force"
+        ]
+    },
+    "croconaw": {
+        "baseStats": [
+            65,
+            80,
+            80,
+            59,
+            63,
+            58
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Sheer Force"
+        ]
+    },
+    "feraligatr": {
+        "baseStats": [
+            85,
+            105,
+            100,
+            79,
+            83,
+            78
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Sheer Force"
+        ]
+    },
+    "sentret": {
+        "baseStats": [
+            35,
+            46,
+            34,
+            35,
+            45,
+            20
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Keen Eye",
+            "Frisk"
+        ]
+    },
+    "furret": {
+        "baseStats": [
+            85,
+            76,
+            64,
+            45,
+            55,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Keen Eye",
+            "Frisk"
+        ]
+    },
+    "hoothoot": {
+        "baseStats": [
+            60,
+            30,
+            30,
+            36,
+            56,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Keen Eye",
+            "Tinted Lens"
+        ]
+    },
+    "noctowl": {
+        "baseStats": [
+            100,
+            50,
+            50,
+            86,
+            96,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Keen Eye",
+            "Tinted Lens"
+        ]
+    },
+    "ledyba": {
+        "baseStats": [
+            40,
+            20,
+            30,
+            40,
+            80,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Early Bird",
+            "Rattled"
+        ]
+    },
+    "ledian": {
+        "baseStats": [
+            55,
+            35,
+            50,
+            55,
+            110,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Early Bird",
+            "Iron Fist"
+        ]
+    },
+    "spinarak": {
+        "baseStats": [
+            40,
+            60,
+            40,
+            40,
+            40,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Insomnia",
+            "Sniper"
+        ]
+    },
+    "ariados": {
+        "baseStats": [
+            70,
+            90,
+            70,
+            60,
+            70,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Insomnia",
+            "Sniper"
+        ]
+    },
+    "crobat": {
+        "baseStats": [
+            85,
+            90,
+            80,
+            70,
+            80,
+            130
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Inner Focus",
+            "Infiltrator"
+        ]
+    },
+    "chinchou": {
+        "baseStats": [
+            75,
+            38,
+            38,
+            56,
+            56,
+            67
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Volt Absorb",
+            "Illuminate",
+            "Water Absorb"
+        ]
+    },
+    "lanturn": {
+        "baseStats": [
+            125,
+            58,
+            58,
+            76,
+            76,
+            67
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Volt Absorb",
+            "Illuminate",
+            "Water Absorb"
+        ]
+    },
+    "pichu": {
+        "baseStats": [
+            20,
+            40,
+            15,
+            35,
+            35,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Lightning Rod"
+        ]
+    },
+    "cleffa": {
+        "baseStats": [
+            50,
+            25,
+            28,
+            45,
+            55,
+            15
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Magic Guard",
+            "Friend Guard"
+        ]
+    },
+    "igglybuff": {
+        "baseStats": [
+            90,
+            30,
+            15,
+            40,
+            20,
+            15
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Competitive",
+            "Friend Guard"
+        ]
+    },
+    "togepi": {
+        "baseStats": [
+            35,
+            20,
+            65,
+            40,
+            65,
+            20
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Hustle",
+            "Serene Grace",
+            "Super Luck"
+        ]
+    },
+    "togetic": {
+        "baseStats": [
+            55,
+            40,
+            85,
+            80,
+            105,
+            40
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Hustle",
+            "Serene Grace",
+            "Super Luck"
+        ]
+    },
+    "natu": {
+        "baseStats": [
+            40,
+            50,
+            45,
+            70,
+            45,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Synchronize",
+            "Early Bird",
+            "Magic Bounce"
+        ]
+    },
+    "xatu": {
+        "baseStats": [
+            65,
+            75,
+            70,
+            95,
+            70,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Synchronize",
+            "Early Bird",
+            "Magic Bounce"
+        ]
+    },
+    "mareep": {
+        "baseStats": [
+            55,
+            40,
+            40,
+            65,
+            45,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Plus"
+        ]
+    },
+    "flaaffy": {
+        "baseStats": [
+            70,
+            55,
+            55,
+            80,
+            60,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Plus"
+        ]
+    },
+    "ampharos": {
+        "baseStats": [
+            90,
+            75,
+            85,
+            115,
+            90,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Static",
+            "Plus"
+        ]
+    },
+    "bellossom": {
+        "baseStats": [
+            75,
+            80,
+            95,
+            90,
+            100,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Healer"
+        ]
+    },
+    "marill": {
+        "baseStats": [
+            70,
+            20,
+            50,
+            20,
+            50,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Huge Power",
+            "Sap Sipper"
+        ]
+    },
+    "azumarill": {
+        "baseStats": [
+            100,
+            50,
+            80,
+            60,
+            80,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Huge Power",
+            "Sap Sipper"
+        ]
+    },
+    "sudowoodo": {
+        "baseStats": [
+            70,
+            100,
+            115,
+            30,
+            65,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Rock Head",
+            "Rattled"
+        ]
+    },
+    "politoed": {
+        "baseStats": [
+            90,
+            75,
+            75,
+            90,
+            100,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Absorb",
+            "Damp",
+            "Drizzle"
+        ]
+    },
+    "hoppip": {
+        "baseStats": [
+            35,
+            35,
+            40,
+            35,
+            55,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Leaf Guard",
+            "Infiltrator"
+        ]
+    },
+    "skiploom": {
+        "baseStats": [
+            55,
+            45,
+            50,
+            45,
+            65,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Leaf Guard",
+            "Infiltrator"
+        ]
+    },
+    "jumpluff": {
+        "baseStats": [
+            75,
+            55,
+            70,
+            55,
+            95,
+            110
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Leaf Guard",
+            "Infiltrator"
+        ]
+    },
+    "aipom": {
+        "baseStats": [
+            55,
+            70,
+            55,
+            40,
+            55,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Pickup",
+            "Skill Link"
+        ]
+    },
+    "sunkern": {
+        "baseStats": [
+            30,
+            30,
+            30,
+            30,
+            30,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Solar Power",
+            "Early Bird"
+        ]
+    },
+    "sunflora": {
+        "baseStats": [
+            75,
+            75,
+            55,
+            105,
+            85,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Solar Power",
+            "Early Bird"
+        ]
+    },
+    "yanma": {
+        "baseStats": [
+            65,
+            65,
+            45,
+            75,
+            45,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Speed Boost",
+            "Compound Eyes",
+            "Frisk"
+        ]
+    },
+    "wooper": {
+        "baseStats": [
+            55,
+            45,
+            45,
+            25,
+            25,
+            15
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Damp",
+            "Water Absorb",
+            "Unaware"
+        ]
+    },
+    "quagsire": {
+        "baseStats": [
+            95,
+            85,
+            85,
+            65,
+            65,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Damp",
+            "Water Absorb",
+            "Unaware"
+        ]
+    },
+    "espeon": {
+        "baseStats": [
+            65,
+            65,
+            60,
+            130,
+            95,
+            110
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Synchronize",
+            "Synchronize",
+            "Magic Bounce"
+        ]
+    },
+    "umbreon": {
+        "baseStats": [
+            95,
+            65,
+            110,
+            60,
+            130,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Synchronize",
+            "Synchronize",
+            "Inner Focus"
+        ]
+    },
+    "murkrow": {
+        "baseStats": [
+            60,
+            85,
+            42,
+            85,
+            42,
+            91
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Super Luck",
+            "Prankster"
+        ]
+    },
+    "slowking": {
+        "baseStats": [
+            95,
+            75,
+            80,
+            100,
+            110,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Own Tempo",
+            "Regenerator"
+        ]
+    },
+    "misdreavus": {
+        "baseStats": [
+            60,
+            60,
+            60,
+            85,
+            85,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "unown": {
+        "baseStats": [
+            48,
+            72,
+            48,
+            72,
+            48,
+            48
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "wobbuffet": {
+        "baseStats": [
+            190,
+            33,
+            58,
+            33,
+            58,
+            33
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shadow Tag",
+            "Shadow Tag",
+            "Telepathy"
+        ]
+    },
+    "girafarig": {
+        "baseStats": [
+            70,
+            80,
+            65,
+            90,
+            65,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Early Bird",
+            "Sap Sipper"
+        ]
+    },
+    "pineco": {
+        "baseStats": [
+            50,
+            65,
+            90,
+            35,
+            35,
+            15
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Sturdy",
+            "Overcoat"
+        ]
+    },
+    "forretress": {
+        "baseStats": [
+            75,
+            90,
+            140,
+            60,
+            60,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Sturdy",
+            "Overcoat"
+        ]
+    },
+    "dunsparce": {
+        "baseStats": [
+            100,
+            70,
+            70,
+            65,
+            65,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Serene Grace",
+            "Run Away",
+            "Rattled"
+        ]
+    },
+    "gligar": {
+        "baseStats": [
+            65,
+            75,
+            105,
+            35,
+            65,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Sand Veil",
+            "Immunity"
+        ]
+    },
+    "steelix": {
+        "baseStats": [
+            75,
+            85,
+            200,
+            55,
+            65,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Sturdy",
+            "Sheer Force"
+        ]
+    },
+    "snubbull": {
+        "baseStats": [
+            60,
+            80,
+            50,
+            40,
+            40,
+            30
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Intimidate",
+            "Run Away",
+            "Rattled"
+        ]
+    },
+    "granbull": {
+        "baseStats": [
+            90,
+            120,
+            75,
+            60,
+            60,
+            45
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Intimidate",
+            "Quick Feet",
+            "Rattled"
+        ]
+    },
+    "qwilfish": {
+        "baseStats": [
+            65,
+            95,
+            85,
+            55,
+            55,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Poison Point",
+            "Swift Swim",
+            "Intimidate"
+        ]
+    },
+    "scizor": {
+        "baseStats": [
+            70,
+            130,
+            100,
+            55,
+            80,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Technician",
+            "Light Metal"
+        ]
+    },
+    "shuckle": {
+        "baseStats": [
+            20,
+            10,
+            230,
+            10,
+            230,
+            5
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Gluttony",
+            "Contrary"
+        ]
+    },
+    "heracross": {
+        "baseStats": [
+            80,
+            125,
+            75,
+            40,
+            95,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Guts",
+            "Moxie"
+        ]
+    },
+    "sneasel": {
+        "baseStats": [
+            55,
+            95,
+            55,
+            35,
+            75,
+            115
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Keen Eye",
+            "Pickpocket"
+        ]
+    },
+    "teddiursa": {
+        "baseStats": [
+            60,
+            80,
+            50,
+            50,
+            50,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pickup",
+            "Quick Feet",
+            "Honey Gather"
+        ]
+    },
+    "ursaring": {
+        "baseStats": [
+            90,
+            130,
+            75,
+            75,
+            75,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Guts",
+            "Quick Feet",
+            "Unnerve"
+        ]
+    },
+    "slugma": {
+        "baseStats": [
+            40,
+            40,
+            40,
+            70,
+            40,
+            20
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Magma Armor",
+            "Flame Body",
+            "Weak Armor"
+        ]
+    },
+    "magcargo": {
+        "baseStats": [
+            60,
+            50,
+            120,
+            90,
+            80,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Magma Armor",
+            "Flame Body",
+            "Weak Armor"
+        ]
+    },
+    "swinub": {
+        "baseStats": [
+            50,
+            50,
+            40,
+            30,
+            30,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Snow Cloak",
+            "Thick Fat"
+        ]
+    },
+    "piloswine": {
+        "baseStats": [
+            100,
+            100,
+            80,
+            60,
+            60,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Snow Cloak",
+            "Thick Fat"
+        ]
+    },
+    "corsola": {
+        "baseStats": [
+            65,
+            55,
+            95,
+            65,
+            95,
+            35
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Hustle",
+            "Natural Cure",
+            "Regenerator"
+        ]
+    },
+    "remoraid": {
+        "baseStats": [
+            35,
+            65,
+            35,
+            65,
+            35,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hustle",
+            "Sniper",
+            "Moody"
+        ]
+    },
+    "octillery": {
+        "baseStats": [
+            75,
+            105,
+            75,
+            105,
+            75,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Suction Cups",
+            "Sniper",
+            "Moody"
+        ]
+    },
+    "delibird": {
+        "baseStats": [
+            45,
+            55,
+            45,
+            65,
+            45,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Vital Spirit",
+            "Hustle",
+            "Insomnia"
+        ]
+    },
+    "mantine": {
+        "baseStats": [
+            85,
+            40,
+            70,
+            80,
+            140,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Water Absorb",
+            "Water Veil"
+        ]
+    },
+    "skarmory": {
+        "baseStats": [
+            65,
+            80,
+            140,
+            40,
+            70,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Sturdy",
+            "Weak Armor"
+        ]
+    },
+    "houndour": {
+        "baseStats": [
+            45,
+            60,
+            30,
+            80,
+            50,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Early Bird",
+            "Flash Fire",
+            "Unnerve"
+        ]
+    },
+    "houndoom": {
+        "baseStats": [
+            75,
+            90,
+            50,
+            110,
+            80,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Early Bird",
+            "Flash Fire",
+            "Unnerve"
+        ]
+    },
+    "kingdra": {
+        "baseStats": [
+            75,
+            95,
+            95,
+            95,
+            95,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Sniper",
+            "Damp"
+        ]
+    },
+    "phanpy": {
+        "baseStats": [
+            90,
+            60,
+            60,
+            40,
+            40,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pickup",
+            "Pickup",
+            "Sand Veil"
+        ]
+    },
+    "donphan": {
+        "baseStats": [
+            90,
+            120,
+            120,
+            60,
+            60,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Sturdy",
+            "Sand Veil"
+        ]
+    },
+    "porygon2": {
+        "baseStats": [
+            85,
+            80,
+            90,
+            105,
+            95,
+            60
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Trace",
+            "Download",
+            "Analytic"
+        ]
+    },
+    "stantler": {
+        "baseStats": [
+            73,
+            95,
+            62,
+            85,
+            65,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Frisk",
+            "Sap Sipper"
+        ]
+    },
+    "smeargle": {
+        "baseStats": [
+            55,
+            20,
+            35,
+            20,
+            45,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Own Tempo",
+            "Technician",
+            "Moody"
+        ]
+    },
+    "tyrogue": {
+        "baseStats": [
+            35,
+            35,
+            35,
+            35,
+            35,
+            35
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Guts",
+            "Steadfast",
+            "Vital Spirit"
+        ]
+    },
+    "hitmontop": {
+        "baseStats": [
+            50,
+            95,
+            95,
+            35,
+            110,
+            70
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Intimidate",
+            "Technician",
+            "Steadfast"
+        ]
+    },
+    "smoochum": {
+        "baseStats": [
+            45,
+            30,
+            15,
+            85,
+            65,
+            65
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Oblivious",
+            "Forewarn",
+            "Hydration"
+        ]
+    },
+    "elekid": {
+        "baseStats": [
+            45,
+            63,
+            37,
+            65,
+            55,
+            95
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Static",
+            "Static",
+            "Vital Spirit"
+        ]
+    },
+    "magby": {
+        "baseStats": [
+            45,
+            75,
+            37,
+            70,
+            55,
+            83
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Flame Body",
+            "Flame Body",
+            "Vital Spirit"
+        ]
+    },
+    "miltank": {
+        "baseStats": [
+            95,
+            80,
+            105,
+            40,
+            70,
+            100
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Thick Fat",
+            "Scrappy",
+            "Sap Sipper"
+        ]
+    },
+    "blissey": {
+        "baseStats": [
+            255,
+            10,
+            10,
+            75,
+            135,
+            55
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Natural Cure",
+            "Serene Grace",
+            "Healer"
+        ]
+    },
+    "raikou": {
+        "baseStats": [
+            90,
+            85,
+            75,
+            115,
+            100,
+            115
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Inner Focus"
+        ]
+    },
+    "entei": {
+        "baseStats": [
+            115,
+            115,
+            85,
+            90,
+            75,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Inner Focus"
+        ]
+    },
+    "suicune": {
+        "baseStats": [
+            100,
+            75,
+            115,
+            90,
+            115,
+            85
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Inner Focus"
+        ]
+    },
+    "larvitar": {
+        "baseStats": [
+            50,
+            64,
+            50,
+            45,
+            50,
+            41
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Guts",
+            "Guts",
+            "Sand Veil"
+        ]
+    },
+    "pupitar": {
+        "baseStats": [
+            70,
+            84,
+            70,
+            65,
+            70,
+            51
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Shed Skin"
+        ]
+    },
+    "tyranitar": {
+        "baseStats": [
+            100,
+            134,
+            110,
+            95,
+            100,
+            61
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Stream",
+            "Sand Stream",
+            "Unnerve"
+        ]
+    },
+    "lugia": {
+        "baseStats": [
+            106,
+            90,
+            130,
+            90,
+            154,
+            110
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Multiscale"
+        ]
+    },
+    "ho-oh": {
+        "baseStats": [
+            106,
+            130,
+            90,
+            110,
+            154,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Regenerator"
+        ]
+    },
+    "celebi": {
+        "baseStats": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Natural Cure",
+            "Natural Cure",
+            "Natural Cure"
+        ]
+    },
+    "treecko": {
+        "baseStats": [
+            40,
+            45,
+            35,
+            65,
+            55,
+            70
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Unburden"
+        ]
+    },
+    "grovyle": {
+        "baseStats": [
+            50,
+            65,
+            45,
+            85,
+            65,
+            95
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Unburden"
+        ]
+    },
+    "sceptile": {
+        "baseStats": [
+            70,
+            85,
+            65,
+            105,
+            85,
+            120
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Unburden"
+        ]
+    },
+    "torchic": {
+        "baseStats": [
+            45,
+            60,
+            40,
+            70,
+            50,
+            45
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Speed Boost"
+        ]
+    },
+    "combusken": {
+        "baseStats": [
+            60,
+            85,
+            60,
+            85,
+            60,
+            55
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Speed Boost"
+        ]
+    },
+    "blaziken": {
+        "baseStats": [
+            80,
+            120,
+            70,
+            110,
+            70,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Speed Boost"
+        ]
+    },
+    "mudkip": {
+        "baseStats": [
+            50,
+            70,
+            50,
+            50,
+            50,
+            40
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Damp"
+        ]
+    },
+    "marshtomp": {
+        "baseStats": [
+            70,
+            85,
+            70,
+            60,
+            70,
+            50
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Damp"
+        ]
+    },
+    "swampert": {
+        "baseStats": [
+            100,
+            110,
+            90,
+            85,
+            90,
+            60
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Damp"
+        ]
+    },
+    "poochyena": {
+        "baseStats": [
+            35,
+            55,
+            35,
+            30,
+            30,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Quick Feet",
+            "Rattled"
+        ]
+    },
+    "mightyena": {
+        "baseStats": [
+            70,
+            90,
+            70,
+            60,
+            60,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Quick Feet",
+            "Moxie"
+        ]
+    },
+    "zigzagoon": {
+        "baseStats": [
+            38,
+            30,
+            41,
+            30,
+            41,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pickup",
+            "Gluttony",
+            "Quick Feet"
+        ]
+    },
+    "linoone": {
+        "baseStats": [
+            78,
+            70,
+            61,
+            50,
+            61,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pickup",
+            "Gluttony",
+            "Quick Feet"
+        ]
+    },
+    "wurmple": {
+        "baseStats": [
+            45,
+            45,
+            35,
+            20,
+            30,
+            20
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shield Dust",
+            "Shield Dust",
+            "Run Away"
+        ]
+    },
+    "silcoon": {
+        "baseStats": [
+            50,
+            35,
+            55,
+            25,
+            25,
+            15
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Shed Skin"
+        ]
+    },
+    "beautifly": {
+        "baseStats": [
+            60,
+            70,
+            50,
+            100,
+            50,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Swarm",
+            "Rivalry"
+        ]
+    },
+    "cascoon": {
+        "baseStats": [
+            50,
+            35,
+            55,
+            25,
+            25,
+            15
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Shed Skin"
+        ]
+    },
+    "dustox": {
+        "baseStats": [
+            60,
+            50,
+            70,
+            50,
+            90,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shield Dust",
+            "Shield Dust",
+            "Compound Eyes"
+        ]
+    },
+    "lotad": {
+        "baseStats": [
+            40,
+            30,
+            30,
+            40,
+            50,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Rain Dish",
+            "Own Tempo"
+        ]
+    },
+    "lombre": {
+        "baseStats": [
+            60,
+            50,
+            50,
+            60,
+            70,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Rain Dish",
+            "Own Tempo"
+        ]
+    },
+    "ludicolo": {
+        "baseStats": [
+            80,
+            70,
+            70,
+            90,
+            100,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Rain Dish",
+            "Own Tempo"
+        ]
+    },
+    "seedot": {
+        "baseStats": [
+            40,
+            40,
+            50,
+            30,
+            30,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Early Bird",
+            "Pickpocket"
+        ]
+    },
+    "nuzleaf": {
+        "baseStats": [
+            70,
+            70,
+            40,
+            60,
+            40,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Early Bird",
+            "Pickpocket"
+        ]
+    },
+    "shiftry": {
+        "baseStats": [
+            90,
+            100,
+            60,
+            90,
+            60,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Early Bird",
+            "Pickpocket"
+        ]
+    },
+    "taillow": {
+        "baseStats": [
+            40,
+            55,
+            30,
+            30,
+            30,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Guts",
+            "Guts",
+            "Scrappy"
+        ]
+    },
+    "swellow": {
+        "baseStats": [
+            60,
+            85,
+            60,
+            75,
+            50,
+            125
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Guts",
+            "Guts",
+            "Scrappy"
+        ]
+    },
+    "wingull": {
+        "baseStats": [
+            40,
+            30,
+            30,
+            55,
+            30,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Hydration",
+            "Rain Dish"
+        ]
+    },
+    "pelipper": {
+        "baseStats": [
+            60,
+            50,
+            100,
+            95,
+            70,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Drizzle",
+            "Rain Dish"
+        ]
+    },
+    "ralts": {
+        "baseStats": [
+            28,
+            25,
+            25,
+            45,
+            35,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Synchronize",
+            "Trace",
+            "Telepathy"
+        ]
+    },
+    "kirlia": {
+        "baseStats": [
+            38,
+            35,
+            35,
+            65,
+            55,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Synchronize",
+            "Trace",
+            "Telepathy"
+        ]
+    },
+    "gardevoir": {
+        "baseStats": [
+            68,
+            65,
+            65,
+            125,
+            115,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Synchronize",
+            "Trace",
+            "Telepathy"
+        ]
+    },
+    "surskit": {
+        "baseStats": [
+            40,
+            30,
+            32,
+            50,
+            52,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Rain Dish"
+        ]
+    },
+    "masquerain": {
+        "baseStats": [
+            70,
+            60,
+            62,
+            100,
+            82,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Intimidate",
+            "Unnerve"
+        ]
+    },
+    "shroomish": {
+        "baseStats": [
+            60,
+            40,
+            60,
+            40,
+            60,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Effect Spore",
+            "Poison Heal",
+            "Quick Feet"
+        ]
+    },
+    "breloom": {
+        "baseStats": [
+            60,
+            130,
+            80,
+            60,
+            60,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Effect Spore",
+            "Poison Heal",
+            "Technician"
+        ]
+    },
+    "slakoth": {
+        "baseStats": [
+            60,
+            60,
+            60,
+            35,
+            35,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Truant",
+            "Truant",
+            "Truant"
+        ]
+    },
+    "vigoroth": {
+        "baseStats": [
+            80,
+            80,
+            80,
+            55,
+            55,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Vital Spirit",
+            "Vital Spirit",
+            "Vital Spirit"
+        ]
+    },
+    "slaking": {
+        "baseStats": [
+            150,
+            160,
+            100,
+            95,
+            65,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Truant",
+            "Truant",
+            "Truant"
+        ]
+    },
+    "nincada": {
+        "baseStats": [
+            31,
+            45,
+            90,
+            30,
+            30,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Compound Eyes",
+            "Compound Eyes",
+            "Run Away"
+        ]
+    },
+    "ninjask": {
+        "baseStats": [
+            61,
+            90,
+            45,
+            50,
+            50,
+            160
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Speed Boost",
+            "Speed Boost",
+            "Infiltrator"
+        ]
+    },
+    "shedinja": {
+        "baseStats": [
+            1,
+            90,
+            45,
+            30,
+            30,
+            40
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Wonder Guard",
+            "Wonder Guard",
+            "Wonder Guard"
+        ]
+    },
+    "whismur": {
+        "baseStats": [
+            64,
+            51,
+            23,
+            51,
+            23,
+            28
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Soundproof",
+            "Soundproof",
+            "Rattled"
+        ]
+    },
+    "loudred": {
+        "baseStats": [
+            84,
+            71,
+            43,
+            71,
+            43,
+            48
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Soundproof",
+            "Soundproof",
+            "Scrappy"
+        ]
+    },
+    "exploud": {
+        "baseStats": [
+            104,
+            91,
+            63,
+            91,
+            73,
+            68
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Soundproof",
+            "Soundproof",
+            "Scrappy"
+        ]
+    },
+    "makuhita": {
+        "baseStats": [
+            72,
+            60,
+            30,
+            20,
+            30,
+            25
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Thick Fat",
+            "Guts",
+            "Sheer Force"
+        ]
+    },
+    "hariyama": {
+        "baseStats": [
+            144,
+            120,
+            60,
+            40,
+            60,
+            50
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Thick Fat",
+            "Guts",
+            "Sheer Force"
+        ]
+    },
+    "azurill": {
+        "baseStats": [
+            50,
+            20,
+            40,
+            20,
+            40,
+            20
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Thick Fat",
+            "Huge Power",
+            "Sap Sipper"
+        ]
+    },
+    "nosepass": {
+        "baseStats": [
+            30,
+            45,
+            135,
+            45,
+            90,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Magnet Pull",
+            "Sand Force"
+        ]
+    },
+    "skitty": {
+        "baseStats": [
+            50,
+            45,
+            45,
+            35,
+            35,
+            50
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Normalize",
+            "Wonder Skin"
+        ]
+    },
+    "delcatty": {
+        "baseStats": [
+            70,
+            65,
+            65,
+            55,
+            55,
+            90
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Cute Charm",
+            "Normalize",
+            "Wonder Skin"
+        ]
+    },
+    "sableye": {
+        "baseStats": [
+            50,
+            75,
+            75,
+            65,
+            65,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Stall",
+            "Prankster"
+        ]
+    },
+    "mawile": {
+        "baseStats": [
+            50,
+            85,
+            85,
+            55,
+            55,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Intimidate",
+            "Sheer Force"
+        ]
+    },
+    "aron": {
+        "baseStats": [
+            50,
+            70,
+            100,
+            40,
+            40,
+            30
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Rock Head",
+            "Heavy Metal"
+        ]
+    },
+    "lairon": {
+        "baseStats": [
+            60,
+            90,
+            140,
+            50,
+            50,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Rock Head",
+            "Heavy Metal"
+        ]
+    },
+    "aggron": {
+        "baseStats": [
+            70,
+            110,
+            180,
+            60,
+            60,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Rock Head",
+            "Heavy Metal"
+        ]
+    },
+    "meditite": {
+        "baseStats": [
+            30,
+            40,
+            55,
+            40,
+            55,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pure Power",
+            "Pure Power",
+            "Telepathy"
+        ]
+    },
+    "medicham": {
+        "baseStats": [
+            60,
+            60,
+            75,
+            60,
+            75,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pure Power",
+            "Pure Power",
+            "Telepathy"
+        ]
+    },
+    "electrike": {
+        "baseStats": [
+            40,
+            45,
+            40,
+            65,
+            40,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Lightning Rod",
+            "Minus"
+        ]
+    },
+    "manectric": {
+        "baseStats": [
+            70,
+            75,
+            60,
+            105,
+            60,
+            105
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Static",
+            "Lightning Rod",
+            "Minus"
+        ]
+    },
+    "plusle": {
+        "baseStats": [
+            60,
+            50,
+            40,
+            85,
+            75,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Plus",
+            "Plus",
+            "Lightning Rod"
+        ]
+    },
+    "minun": {
+        "baseStats": [
+            60,
+            40,
+            50,
+            75,
+            85,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Minus",
+            "Minus",
+            "Volt Absorb"
+        ]
+    },
+    "volbeat": {
+        "baseStats": [
+            65,
+            73,
+            75,
+            47,
+            85,
+            85
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Illuminate",
+            "Swarm",
+            "Prankster"
+        ]
+    },
+    "illumise": {
+        "baseStats": [
+            65,
+            47,
+            75,
+            73,
+            85,
+            85
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Oblivious",
+            "Tinted Lens",
+            "Prankster"
+        ]
+    },
+    "roselia": {
+        "baseStats": [
+            50,
+            60,
+            45,
+            100,
+            80,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Natural Cure",
+            "Poison Point",
+            "Leaf Guard"
+        ]
+    },
+    "gulpin": {
+        "baseStats": [
+            70,
+            43,
+            53,
+            43,
+            53,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Liquid Ooze",
+            "Sticky Hold",
+            "Gluttony"
+        ]
+    },
+    "swalot": {
+        "baseStats": [
+            100,
+            73,
+            83,
+            73,
+            83,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Liquid Ooze",
+            "Sticky Hold",
+            "Gluttony"
+        ]
+    },
+    "carvanha": {
+        "baseStats": [
+            45,
+            90,
+            20,
+            65,
+            20,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rough Skin",
+            "Rough Skin",
+            "Speed Boost"
+        ]
+    },
+    "sharpedo": {
+        "baseStats": [
+            70,
+            120,
+            40,
+            95,
+            40,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rough Skin",
+            "Rough Skin",
+            "Speed Boost"
+        ]
+    },
+    "wailmer": {
+        "baseStats": [
+            130,
+            70,
+            35,
+            70,
+            35,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Veil",
+            "Oblivious",
+            "Pressure"
+        ]
+    },
+    "wailord": {
+        "baseStats": [
+            170,
+            90,
+            45,
+            90,
+            45,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Water Veil",
+            "Oblivious",
+            "Pressure"
+        ]
+    },
+    "numel": {
+        "baseStats": [
+            60,
+            60,
+            40,
+            65,
+            45,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Simple",
+            "Own Tempo"
+        ]
+    },
+    "camerupt": {
+        "baseStats": [
+            70,
+            100,
+            70,
+            105,
+            75,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Magma Armor",
+            "Solid Rock",
+            "Anger Point"
+        ]
+    },
+    "torkoal": {
+        "baseStats": [
+            70,
+            85,
+            140,
+            85,
+            70,
+            20
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "White Smoke",
+            "Drought",
+            "Shell Armor"
+        ]
+    },
+    "spoink": {
+        "baseStats": [
+            60,
+            25,
+            35,
+            70,
+            80,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Own Tempo",
+            "Gluttony"
+        ]
+    },
+    "grumpig": {
+        "baseStats": [
+            80,
+            45,
+            65,
+            90,
+            110,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Own Tempo",
+            "Gluttony"
+        ]
+    },
+    "spinda": {
+        "baseStats": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Own Tempo",
+            "Tangled Feet",
+            "Contrary"
+        ]
+    },
+    "trapinch": {
+        "baseStats": [
+            45,
+            100,
+            45,
+            45,
+            45,
+            10
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Arena Trap",
+            "Sheer Force"
+        ]
+    },
+    "vibrava": {
+        "baseStats": [
+            50,
+            70,
+            50,
+            50,
+            50,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "flygon": {
+        "baseStats": [
+            80,
+            100,
+            80,
+            80,
+            80,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "cacnea": {
+        "baseStats": [
+            50,
+            85,
+            40,
+            85,
+            40,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Water Absorb"
+        ]
+    },
+    "cacturne": {
+        "baseStats": [
+            70,
+            115,
+            60,
+            115,
+            60,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Water Absorb"
+        ]
+    },
+    "swablu": {
+        "baseStats": [
+            45,
+            40,
+            60,
+            40,
+            75,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Natural Cure",
+            "Natural Cure",
+            "Cloud Nine"
+        ]
+    },
+    "altaria": {
+        "baseStats": [
+            75,
+            70,
+            90,
+            70,
+            105,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Natural Cure",
+            "Natural Cure",
+            "Cloud Nine"
+        ]
+    },
+    "zangoose": {
+        "baseStats": [
+            73,
+            115,
+            60,
+            60,
+            60,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Immunity",
+            "Immunity",
+            "Toxic Boost"
+        ]
+    },
+    "seviper": {
+        "baseStats": [
+            73,
+            100,
+            60,
+            100,
+            60,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Infiltrator"
+        ]
+    },
+    "lunatone": {
+        "baseStats": [
+            90,
+            55,
+            65,
+            95,
+            85,
+            70
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "solrock": {
+        "baseStats": [
+            90,
+            95,
+            85,
+            55,
+            65,
+            70
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "barboach": {
+        "baseStats": [
+            50,
+            48,
+            43,
+            46,
+            41,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Anticipation",
+            "Hydration"
+        ]
+    },
+    "whiscash": {
+        "baseStats": [
+            110,
+            78,
+            73,
+            76,
+            71,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Anticipation",
+            "Hydration"
+        ]
+    },
+    "corphish": {
+        "baseStats": [
+            43,
+            80,
+            65,
+            50,
+            35,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Shell Armor",
+            "Adaptability"
+        ]
+    },
+    "crawdaunt": {
+        "baseStats": [
+            63,
+            120,
+            85,
+            90,
+            55,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Shell Armor",
+            "Adaptability"
+        ]
+    },
+    "baltoy": {
+        "baseStats": [
+            40,
+            40,
+            55,
+            40,
+            70,
+            55
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "claydol": {
+        "baseStats": [
+            60,
+            70,
+            105,
+            70,
+            120,
+            75
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "lileep": {
+        "baseStats": [
+            66,
+            41,
+            77,
+            61,
+            87,
+            23
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Suction Cups",
+            "Suction Cups",
+            "Storm Drain"
+        ]
+    },
+    "cradily": {
+        "baseStats": [
+            86,
+            81,
+            97,
+            81,
+            107,
+            43
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Suction Cups",
+            "Suction Cups",
+            "Storm Drain"
+        ]
+    },
+    "anorith": {
+        "baseStats": [
+            45,
+            95,
+            50,
+            40,
+            50,
+            75
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Battle Armor",
+            "Battle Armor",
+            "Swift Swim"
+        ]
+    },
+    "armaldo": {
+        "baseStats": [
+            75,
+            125,
+            100,
+            70,
+            80,
+            45
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Battle Armor",
+            "Battle Armor",
+            "Swift Swim"
+        ]
+    },
+    "feebas": {
+        "baseStats": [
+            20,
+            15,
+            20,
+            10,
+            55,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Oblivious",
+            "Adaptability"
+        ]
+    },
+    "milotic": {
+        "baseStats": [
+            95,
+            60,
+            79,
+            100,
+            125,
+            81
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Marvel Scale",
+            "Competitive",
+            "Cute Charm"
+        ]
+    },
+    "castform": {
+        "baseStats": [
+            70,
+            70,
+            70,
+            70,
+            70,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Forecast",
+            "Forecast",
+            "Forecast"
+        ]
+    },
+    "kecleon": {
+        "baseStats": [
+            60,
+            90,
+            70,
+            60,
+            120,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Color Change",
+            "Color Change",
+            "Protean"
+        ]
+    },
+    "shuppet": {
+        "baseStats": [
+            44,
+            75,
+            35,
+            63,
+            33,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Frisk",
+            "Cursed Body"
+        ]
+    },
+    "banette": {
+        "baseStats": [
+            64,
+            115,
+            65,
+            83,
+            63,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Frisk",
+            "Cursed Body"
+        ]
+    },
+    "duskull": {
+        "baseStats": [
+            20,
+            40,
+            90,
+            30,
+            90,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Frisk"
+        ]
+    },
+    "dusclops": {
+        "baseStats": [
+            40,
+            70,
+            130,
+            60,
+            130,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Frisk"
+        ]
+    },
+    "tropius": {
+        "baseStats": [
+            99,
+            68,
+            83,
+            72,
+            87,
+            51
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Solar Power",
+            "Harvest"
+        ]
+    },
+    "chimecho": {
+        "baseStats": [
+            75,
+            50,
+            80,
+            95,
+            90,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "absol": {
+        "baseStats": [
+            65,
+            130,
+            60,
+            75,
+            60,
+            75
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pressure",
+            "Super Luck",
+            "Justified"
+        ]
+    },
+    "wynaut": {
+        "baseStats": [
+            95,
+            23,
+            48,
+            23,
+            48,
+            23
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shadow Tag",
+            "Shadow Tag",
+            "Telepathy"
+        ]
+    },
+    "snorunt": {
+        "baseStats": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Ice Body",
+            "Moody"
+        ]
+    },
+    "glalie": {
+        "baseStats": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Inner Focus",
+            "Ice Body",
+            "Moody"
+        ]
+    },
+    "spheal": {
+        "baseStats": [
+            70,
+            40,
+            50,
+            55,
+            50,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Ice Body",
+            "Oblivious"
+        ]
+    },
+    "sealeo": {
+        "baseStats": [
+            90,
+            60,
+            70,
+            75,
+            70,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Ice Body",
+            "Oblivious"
+        ]
+    },
+    "walrein": {
+        "baseStats": [
+            110,
+            80,
+            90,
+            95,
+            90,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Thick Fat",
+            "Ice Body",
+            "Oblivious"
+        ]
+    },
+    "clamperl": {
+        "baseStats": [
+            35,
+            64,
+            85,
+            74,
+            55,
+            32
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shell Armor",
+            "Shell Armor",
+            "Rattled"
+        ]
+    },
+    "huntail": {
+        "baseStats": [
+            55,
+            104,
+            105,
+            94,
+            75,
+            52
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Water Veil"
+        ]
+    },
+    "gorebyss": {
+        "baseStats": [
+            55,
+            84,
+            105,
+            114,
+            75,
+            52
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Hydration"
+        ]
+    },
+    "relicanth": {
+        "baseStats": [
+            100,
+            90,
+            130,
+            45,
+            65,
+            55
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Swift Swim",
+            "Rock Head",
+            "Sturdy"
+        ]
+    },
+    "luvdisc": {
+        "baseStats": [
+            43,
+            30,
+            55,
+            40,
+            65,
+            97
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Hydration"
+        ]
+    },
+    "bagon": {
+        "baseStats": [
+            45,
+            75,
+            60,
+            40,
+            30,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Rock Head",
+            "Sheer Force"
+        ]
+    },
+    "shelgon": {
+        "baseStats": [
+            65,
+            95,
+            100,
+            60,
+            50,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rock Head",
+            "Rock Head",
+            "Overcoat"
+        ]
+    },
+    "salamence": {
+        "baseStats": [
+            95,
+            135,
+            80,
+            110,
+            80,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Intimidate",
+            "Moxie"
+        ]
+    },
+    "beldum": {
+        "baseStats": [
+            40,
+            55,
+            80,
+            35,
+            60,
+            30
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Light Metal"
+        ]
+    },
+    "metang": {
+        "baseStats": [
+            60,
+            75,
+            100,
+            55,
+            80,
+            50
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Light Metal"
+        ]
+    },
+    "metagross": {
+        "baseStats": [
+            80,
+            135,
+            130,
+            95,
+            90,
+            70
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Light Metal"
+        ]
+    },
+    "regirock": {
+        "baseStats": [
+            80,
+            100,
+            200,
+            50,
+            100,
+            50
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Sturdy"
+        ]
+    },
+    "regice": {
+        "baseStats": [
+            80,
+            50,
+            100,
+            100,
+            200,
+            50
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Ice Body"
+        ]
+    },
+    "registeel": {
+        "baseStats": [
+            80,
+            75,
+            150,
+            75,
+            150,
+            50
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Clear Body",
+            "Clear Body",
+            "Light Metal"
+        ]
+    },
+    "latias": {
+        "baseStats": [
+            80,
+            80,
+            90,
+            110,
+            130,
+            110
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "latios": {
+        "baseStats": [
+            80,
+            90,
+            80,
+            130,
+            110,
+            110
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "kyogre": {
+        "baseStats": [
+            100,
+            100,
+            90,
+            150,
+            140,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Drizzle",
+            "Drizzle",
+            "Drizzle"
+        ]
+    },
+    "groudon": {
+        "baseStats": [
+            100,
+            150,
+            140,
+            100,
+            90,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Drought",
+            "Drought",
+            "Drought"
+        ]
+    },
+    "rayquaza": {
+        "baseStats": [
+            105,
+            150,
+            90,
+            150,
+            90,
+            95
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Air Lock",
+            "Air Lock",
+            "Air Lock"
+        ]
+    },
+    "jirachi": {
+        "baseStats": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Serene Grace",
+            "Serene Grace",
+            "Serene Grace"
+        ]
+    },
+    "deoxys": {
+        "baseStats": [
+            50,
+            150,
+            50,
+            150,
+            50,
+            150
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Pressure"
+        ]
+    },
+    "turtwig": {
+        "baseStats": [
+            55,
+            68,
+            64,
+            45,
+            55,
+            31
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Shell Armor"
+        ]
+    },
+    "grotle": {
+        "baseStats": [
+            75,
+            89,
+            85,
+            55,
+            65,
+            36
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Shell Armor"
+        ]
+    },
+    "torterra": {
+        "baseStats": [
+            95,
+            109,
+            105,
+            75,
+            85,
+            56
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Overgrow",
+            "Overgrow",
+            "Shell Armor"
+        ]
+    },
+    "chimchar": {
+        "baseStats": [
+            44,
+            58,
+            44,
+            58,
+            44,
+            61
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Iron Fist"
+        ]
+    },
+    "monferno": {
+        "baseStats": [
+            64,
+            78,
+            52,
+            78,
+            52,
+            81
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Iron Fist"
+        ]
+    },
+    "infernape": {
+        "baseStats": [
+            76,
+            104,
+            71,
+            104,
+            71,
+            108
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Blaze",
+            "Blaze",
+            "Iron Fist"
+        ]
+    },
+    "piplup": {
+        "baseStats": [
+            53,
+            51,
+            53,
+            61,
+            56,
+            40
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Defiant"
+        ]
+    },
+    "prinplup": {
+        "baseStats": [
+            64,
+            66,
+            68,
+            81,
+            76,
+            50
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Defiant"
+        ]
+    },
+    "empoleon": {
+        "baseStats": [
+            84,
+            86,
+            88,
+            111,
+            101,
+            60
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Torrent",
+            "Torrent",
+            "Defiant"
+        ]
+    },
+    "starly": {
+        "baseStats": [
+            40,
+            55,
+            30,
+            30,
+            30,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Keen Eye",
+            "Reckless"
+        ]
+    },
+    "staravia": {
+        "baseStats": [
+            55,
+            75,
+            50,
+            40,
+            40,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Intimidate",
+            "Reckless"
+        ]
+    },
+    "staraptor": {
+        "baseStats": [
+            85,
+            120,
+            70,
+            50,
+            60,
+            100
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Intimidate",
+            "Intimidate",
+            "Reckless"
+        ]
+    },
+    "bidoof": {
+        "baseStats": [
+            59,
+            45,
+            40,
+            35,
+            40,
+            31
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Simple",
+            "Unaware",
+            "Moody"
+        ]
+    },
+    "bibarel": {
+        "baseStats": [
+            79,
+            85,
+            60,
+            55,
+            60,
+            71
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Simple",
+            "Unaware",
+            "Moody"
+        ]
+    },
+    "kricketot": {
+        "baseStats": [
+            37,
+            25,
+            41,
+            25,
+            41,
+            25
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Run Away"
+        ]
+    },
+    "kricketune": {
+        "baseStats": [
+            77,
+            85,
+            51,
+            55,
+            51,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swarm",
+            "Swarm",
+            "Technician"
+        ]
+    },
+    "shinx": {
+        "baseStats": [
+            45,
+            65,
+            34,
+            40,
+            34,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rivalry",
+            "Intimidate",
+            "Guts"
+        ]
+    },
+    "luxio": {
+        "baseStats": [
+            60,
+            85,
+            49,
+            60,
+            49,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rivalry",
+            "Intimidate",
+            "Guts"
+        ]
+    },
+    "luxray": {
+        "baseStats": [
+            80,
+            120,
+            79,
+            95,
+            79,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Rivalry",
+            "Intimidate",
+            "Guts"
+        ]
+    },
+    "budew": {
+        "baseStats": [
+            40,
+            30,
+            35,
+            50,
+            70,
+            55
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Natural Cure",
+            "Poison Point",
+            "Leaf Guard"
+        ]
+    },
+    "roserade": {
+        "baseStats": [
+            60,
+            70,
+            65,
+            125,
+            105,
+            90
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Natural Cure",
+            "Poison Point",
+            "Technician"
+        ]
+    },
+    "cranidos": {
+        "baseStats": [
+            67,
+            125,
+            40,
+            30,
+            30,
+            58
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Mold Breaker",
+            "Mold Breaker",
+            "Sheer Force"
+        ]
+    },
+    "rampardos": {
+        "baseStats": [
+            97,
+            165,
+            60,
+            65,
+            50,
+            58
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Mold Breaker",
+            "Mold Breaker",
+            "Sheer Force"
+        ]
+    },
+    "shieldon": {
+        "baseStats": [
+            30,
+            42,
+            118,
+            42,
+            88,
+            30
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Sturdy",
+            "Sturdy",
+            "Soundproof"
+        ]
+    },
+    "bastiodon": {
+        "baseStats": [
+            60,
+            52,
+            168,
+            47,
+            138,
+            30
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Sturdy",
+            "Sturdy",
+            "Soundproof"
+        ]
+    },
+    "burmy": {
+        "baseStats": [
+            40,
+            29,
+            45,
+            29,
+            45,
+            36
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Shed Skin",
+            "Shed Skin",
+            "Overcoat"
+        ]
+    },
+    "wormadam": {
+        "baseStats": [
+            60,
+            59,
+            85,
+            79,
+            105,
+            36
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Anticipation",
+            "Anticipation",
+            "Overcoat"
+        ]
+    },
+    "mothim": {
+        "baseStats": [
+            70,
+            94,
+            50,
+            94,
+            50,
+            66
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Swarm",
+            "Swarm",
+            "Tinted Lens"
+        ]
+    },
+    "combee": {
+        "baseStats": [
+            30,
+            30,
+            42,
+            30,
+            42,
+            70
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Honey Gather",
+            "Honey Gather",
+            "Hustle"
+        ]
+    },
+    "vespiquen": {
+        "baseStats": [
+            70,
+            80,
+            102,
+            80,
+            102,
+            40
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Unnerve"
+        ]
+    },
+    "pachirisu": {
+        "baseStats": [
+            60,
+            45,
+            70,
+            45,
+            90,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Pickup",
+            "Volt Absorb"
+        ]
+    },
+    "buizel": {
+        "baseStats": [
+            55,
+            65,
+            35,
+            60,
+            30,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Water Veil"
+        ]
+    },
+    "floatzel": {
+        "baseStats": [
+            85,
+            105,
+            55,
+            85,
+            50,
+            115
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Swift Swim",
+            "Water Veil"
+        ]
+    },
+    "cherubi": {
+        "baseStats": [
+            45,
+            35,
+            45,
+            62,
+            53,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Chlorophyll",
+            "Chlorophyll"
+        ]
+    },
+    "cherrim": {
+        "baseStats": [
+            70,
+            60,
+            70,
+            87,
+            78,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Flower Gift",
+            "Flower Gift",
+            "Flower Gift"
+        ]
+    },
+    "shellos": {
+        "baseStats": [
+            76,
+            48,
+            48,
+            57,
+            62,
+            34
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sticky Hold",
+            "Storm Drain",
+            "Sand Force"
+        ]
+    },
+    "gastrodon": {
+        "baseStats": [
+            111,
+            83,
+            68,
+            92,
+            82,
+            39
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sticky Hold",
+            "Storm Drain",
+            "Sand Force"
+        ]
+    },
+    "ambipom": {
+        "baseStats": [
+            75,
+            100,
+            66,
+            60,
+            66,
+            115
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Technician",
+            "Pickup",
+            "Skill Link"
+        ]
+    },
+    "drifloon": {
+        "baseStats": [
+            90,
+            50,
+            34,
+            60,
+            44,
+            70
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Aftermath",
+            "Unburden",
+            "Flare Boost"
+        ]
+    },
+    "drifblim": {
+        "baseStats": [
+            150,
+            80,
+            44,
+            90,
+            54,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Aftermath",
+            "Unburden",
+            "Flare Boost"
+        ]
+    },
+    "buneary": {
+        "baseStats": [
+            55,
+            66,
+            44,
+            44,
+            56,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Run Away",
+            "Klutz",
+            "Limber"
+        ]
+    },
+    "lopunny": {
+        "baseStats": [
+            65,
+            76,
+            84,
+            54,
+            96,
+            105
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Cute Charm",
+            "Klutz",
+            "Limber"
+        ]
+    },
+    "mismagius": {
+        "baseStats": [
+            60,
+            60,
+            60,
+            105,
+            105,
+            105
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "honchkrow": {
+        "baseStats": [
+            100,
+            125,
+            52,
+            105,
+            52,
+            71
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Insomnia",
+            "Super Luck",
+            "Moxie"
+        ]
+    },
+    "glameow": {
+        "baseStats": [
+            49,
+            55,
+            42,
+            42,
+            37,
+            85
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Limber",
+            "Own Tempo",
+            "Keen Eye"
+        ]
+    },
+    "purugly": {
+        "baseStats": [
+            71,
+            82,
+            64,
+            64,
+            59,
+            112
+        ],
+        "genderThreshold": 191,
+        "abilities": [
+            "Thick Fat",
+            "Own Tempo",
+            "Defiant"
+        ]
+    },
+    "chingling": {
+        "baseStats": [
+            45,
+            30,
+            50,
+            65,
+            50,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "stunky": {
+        "baseStats": [
+            63,
+            63,
+            47,
+            41,
+            41,
+            74
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Stench",
+            "Aftermath",
+            "Keen Eye"
+        ]
+    },
+    "skuntank": {
+        "baseStats": [
+            103,
+            93,
+            67,
+            71,
+            61,
+            84
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Stench",
+            "Aftermath",
+            "Keen Eye"
+        ]
+    },
+    "bronzor": {
+        "baseStats": [
+            57,
+            24,
+            86,
+            24,
+            86,
+            23
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Heatproof",
+            "Heavy Metal"
+        ]
+    },
+    "bronzong": {
+        "baseStats": [
+            67,
+            89,
+            116,
+            79,
+            116,
+            33
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Heatproof",
+            "Heavy Metal"
+        ]
+    },
+    "bonsly": {
+        "baseStats": [
+            50,
+            80,
+            95,
+            10,
+            45,
+            10
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Rock Head",
+            "Rattled"
+        ]
+    },
+    "mime-jr": {
+        "baseStats": [
+            20,
+            25,
+            45,
+            70,
+            90,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Soundproof",
+            "Filter",
+            "Technician"
+        ]
+    },
+    "happiny": {
+        "baseStats": [
+            100,
+            5,
+            5,
+            15,
+            65,
+            30
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Natural Cure",
+            "Serene Grace",
+            "Friend Guard"
+        ]
+    },
+    "chatot": {
+        "baseStats": [
+            76,
+            65,
+            45,
+            92,
+            42,
+            91
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Keen Eye",
+            "Tangled Feet",
+            "Big Pecks"
+        ]
+    },
+    "spiritomb": {
+        "baseStats": [
+            50,
+            92,
+            108,
+            92,
+            108,
+            35
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Infiltrator"
+        ]
+    },
+    "gible": {
+        "baseStats": [
+            58,
+            70,
+            45,
+            40,
+            45,
+            42
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Rough Skin"
+        ]
+    },
+    "gabite": {
+        "baseStats": [
+            68,
+            90,
+            65,
+            50,
+            55,
+            82
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Rough Skin"
+        ]
+    },
+    "garchomp": {
+        "baseStats": [
+            108,
+            130,
+            95,
+            80,
+            85,
+            102
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Veil",
+            "Sand Veil",
+            "Rough Skin"
+        ]
+    },
+    "munchlax": {
+        "baseStats": [
+            135,
+            85,
+            40,
+            40,
+            85,
+            5
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Pickup",
+            "Thick Fat",
+            "Gluttony"
+        ]
+    },
+    "riolu": {
+        "baseStats": [
+            40,
+            70,
+            40,
+            35,
+            40,
+            60
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Steadfast",
+            "Inner Focus",
+            "Prankster"
+        ]
+    },
+    "lucario": {
+        "baseStats": [
+            70,
+            110,
+            70,
+            115,
+            70,
+            90
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Steadfast",
+            "Inner Focus",
+            "Justified"
+        ]
+    },
+    "hippopotas": {
+        "baseStats": [
+            68,
+            72,
+            78,
+            38,
+            42,
+            32
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Stream",
+            "Sand Stream",
+            "Sand Force"
+        ]
+    },
+    "hippowdon": {
+        "baseStats": [
+            108,
+            112,
+            118,
+            68,
+            72,
+            47
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sand Stream",
+            "Sand Stream",
+            "Sand Force"
+        ]
+    },
+    "skorupi": {
+        "baseStats": [
+            40,
+            50,
+            90,
+            30,
+            55,
+            65
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Battle Armor",
+            "Sniper",
+            "Keen Eye"
+        ]
+    },
+    "drapion": {
+        "baseStats": [
+            70,
+            90,
+            110,
+            60,
+            75,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Battle Armor",
+            "Sniper",
+            "Keen Eye"
+        ]
+    },
+    "croagunk": {
+        "baseStats": [
+            48,
+            61,
+            40,
+            61,
+            40,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Anticipation",
+            "Dry Skin",
+            "Poison Touch"
+        ]
+    },
+    "toxicroak": {
+        "baseStats": [
+            83,
+            106,
+            65,
+            86,
+            65,
+            85
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Anticipation",
+            "Dry Skin",
+            "Poison Touch"
+        ]
+    },
+    "carnivine": {
+        "baseStats": [
+            74,
+            100,
+            72,
+            90,
+            72,
+            46
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "finneon": {
+        "baseStats": [
+            49,
+            49,
+            56,
+            49,
+            61,
+            66
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Storm Drain",
+            "Water Veil"
+        ]
+    },
+    "lumineon": {
+        "baseStats": [
+            69,
+            69,
+            76,
+            69,
+            86,
+            91
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Storm Drain",
+            "Water Veil"
+        ]
+    },
+    "mantyke": {
+        "baseStats": [
+            45,
+            20,
+            50,
+            60,
+            120,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Swift Swim",
+            "Water Absorb",
+            "Water Veil"
+        ]
+    },
+    "snover": {
+        "baseStats": [
+            60,
+            62,
+            50,
+            62,
+            60,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Snow Warning",
+            "Snow Warning",
+            "Soundproof"
+        ]
+    },
+    "abomasnow": {
+        "baseStats": [
+            90,
+            92,
+            75,
+            92,
+            85,
+            60
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Snow Warning",
+            "Snow Warning",
+            "Soundproof"
+        ]
+    },
+    "weavile": {
+        "baseStats": [
+            70,
+            120,
+            65,
+            45,
+            85,
+            125
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Pickpocket"
+        ]
+    },
+    "magnezone": {
+        "baseStats": [
+            70,
+            70,
+            115,
+            130,
+            90,
+            60
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+        ]
+    },
+    "lickilicky": {
+        "baseStats": [
+            110,
+            85,
+            95,
+            80,
+            95,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Own Tempo",
+            "Oblivious",
+            "Cloud Nine"
+        ]
+    },
+    "rhyperior": {
+        "baseStats": [
+            115,
+            140,
+            130,
+            55,
+            55,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Lightning Rod",
+            "Solid Rock",
+            "Reckless"
+        ]
+    },
+    "tangrowth": {
+        "baseStats": [
+            100,
+            100,
+            125,
+            110,
+            50,
+            50
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Chlorophyll",
+            "Leaf Guard",
+            "Regenerator"
+        ]
+    },
+    "electivire": {
+        "baseStats": [
+            75,
+            123,
+            67,
+            95,
+            85,
+            95
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Motor Drive",
+            "Motor Drive",
+            "Vital Spirit"
+        ]
+    },
+    "magmortar": {
+        "baseStats": [
+            75,
+            95,
+            67,
+            125,
+            95,
+            83
+        ],
+        "genderThreshold": 63,
+        "abilities": [
+            "Flame Body",
+            "Flame Body",
+            "Vital Spirit"
+        ]
+    },
+    "togekiss": {
+        "baseStats": [
+            85,
+            50,
+            95,
+            120,
+            115,
+            80
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Hustle",
+            "Serene Grace",
+            "Super Luck"
+        ]
+    },
+    "yanmega": {
+        "baseStats": [
+            86,
+            76,
+            86,
+            116,
+            56,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Speed Boost",
+            "Tinted Lens",
+            "Frisk"
+        ]
+    },
+    "leafeon": {
+        "baseStats": [
+            65,
+            110,
+            130,
+            60,
+            65,
+            95
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Leaf Guard",
+            "Leaf Guard",
+            "Chlorophyll"
+        ]
+    },
+    "glaceon": {
+        "baseStats": [
+            65,
+            60,
+            110,
+            130,
+            95,
+            65
+        ],
+        "genderThreshold": 31,
+        "abilities": [
+            "Snow Cloak",
+            "Snow Cloak",
+            "Ice Body"
+        ]
+    },
+    "gliscor": {
+        "baseStats": [
+            75,
+            95,
+            125,
+            45,
+            75,
+            95
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Hyper Cutter",
+            "Sand Veil",
+            "Poison Heal"
+        ]
+    },
+    "mamoswine": {
+        "baseStats": [
+            110,
+            130,
+            80,
+            70,
+            60,
+            80
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Oblivious",
+            "Snow Cloak",
+            "Thick Fat"
+        ]
+    },
+    "porygon-z": {
+        "baseStats": [
+            85,
+            80,
+            70,
+            135,
+            75,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Adaptability",
+            "Download",
+            "Analytic"
+        ]
+    },
+    "gallade": {
+        "baseStats": [
+            68,
+            125,
+            65,
+            65,
+            115,
+            80
+        ],
+        "genderThreshold": 0,
+        "abilities": [
+            "Steadfast",
+            "Steadfast",
+            "Justified"
+        ]
+    },
+    "probopass": {
+        "baseStats": [
+            60,
+            55,
+            145,
+            75,
+            150,
+            40
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Sturdy",
+            "Magnet Pull",
+            "Sand Force"
+        ]
+    },
+    "dusknoir": {
+        "baseStats": [
+            45,
+            100,
+            135,
+            65,
+            135,
+            45
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Frisk"
+        ]
+    },
+    "froslass": {
+        "baseStats": [
+            70,
+            80,
+            70,
+            80,
+            70,
+            110
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Snow Cloak",
+            "Snow Cloak",
+            "Cursed Body"
+        ]
+    },
+    "rotom": {
+        "baseStats": [
+            50,
+            50,
+            77,
+            95,
+            77,
+            91
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "uxie": {
+        "baseStats": [
+            75,
+            75,
+            130,
+            75,
+            130,
+            95
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "mesprit": {
+        "baseStats": [
+            80,
+            105,
+            105,
+            105,
+            105,
+            80
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "azelf": {
+        "baseStats": [
+            75,
+            125,
+            70,
+            125,
+            70,
+            115
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "dialga": {
+        "baseStats": [
+            100,
+            120,
+            120,
+            150,
+            100,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Telepathy"
+        ]
+    },
+    "palkia": {
+        "baseStats": [
+            90,
+            120,
+            100,
+            150,
+            120,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Telepathy"
+        ]
+    },
+    "heatran": {
+        "baseStats": [
+            91,
+            90,
+            106,
+            130,
+            106,
+            77
+        ],
+        "genderThreshold": 127,
+        "abilities": [
+            "Flash Fire",
+            "Flash Fire",
+            "Flame Body"
+        ]
+    },
+    "regigigas": {
+        "baseStats": [
+            110,
+            160,
+            110,
+            80,
+            110,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Slow Start",
+            "Slow Start",
+            "Slow Start"
+        ]
+    },
+    "giratina": {
+        "baseStats": [
+            150,
+            100,
+            120,
+            100,
+            120,
+            90
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Pressure",
+            "Pressure",
+            "Telepathy"
+        ]
+    },
+    "cresselia": {
+        "baseStats": [
+            120,
+            70,
+            120,
+            75,
+            130,
+            85
+        ],
+        "genderThreshold": 254,
+        "abilities": [
+            "Levitate",
+            "Levitate",
+            "Levitate"
+        ]
+    },
+    "phione": {
+        "baseStats": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Hydration",
+            "Hydration",
+            "Hydration"
+        ]
+    },
+    "manaphy": {
+        "baseStats": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Hydration",
+            "Hydration",
+            "Hydration"
+        ]
+    },
+    "darkrai": {
+        "baseStats": [
+            70,
+            90,
+            90,
+            135,
+            90,
+            125
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Bad Dreams",
+            "Bad Dreams",
+            "Bad Dreams"
+        ]
+    },
+    "shaymin": {
+        "baseStats": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Natural Cure",
+            "Natural Cure",
+            "Natural Cure"
+        ]
+    },
+    "arceus": {
+        "baseStats": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+        ],
+        "genderThreshold": 255,
+        "abilities": [
+            "Multitype",
+            "Multitype",
+            "Multitype"
+        ]
+    }
+}
