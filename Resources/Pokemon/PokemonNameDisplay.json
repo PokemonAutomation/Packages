@@ -2450,7 +2450,7 @@
         "ita": "Remoraid",
         "kor": "총어",
         "chi_sim": "铁炮鱼",
-        "chi_tra": "鐵砲魚"
+        "chi_tra": "鐵炮魚"
     },
     "octillery": {
         "eng": "Octillery",
@@ -2560,7 +2560,7 @@
         "ita": "Porygon2",
         "kor": "폴리곤2",
         "chi_sim": "多边兽２型",
-        "chi_tra": "多邊獸２"
+        "chi_tra": "多邊獸Ⅱ"
     },
     "stantler": {
         "eng": "Stantler",
@@ -7620,7 +7620,7 @@
         "ita": "Clawitzer",
         "kor": "블로스터",
         "chi_sim": "钢炮臂虾",
-        "chi_tra": "鋼砲臂蝦"
+        "chi_tra": "鋼炮臂蝦"
     },
     "helioptile": {
         "eng": "Helioptile",
@@ -8115,7 +8115,7 @@
         "ita": "Vikavolt",
         "kor": "투구뿌논",
         "chi_sim": "锹农炮虫",
-        "chi_tra": "鍬農砲蟲"
+        "chi_tra": "鍬農炮蟲"
     },
     "crabrawler": {
         "eng": "Crabrawler",
@@ -9324,7 +9324,7 @@
         "deu": "Toxel",
         "ita": "Toxel",
         "kor": "일레즌",
-        "chi_sim": "毒电婴",
+        "chi_sim": "电音婴",
         "chi_tra": "毒電嬰"
     },
     "toxtricity": {
@@ -9533,7 +9533,7 @@
         "deu": "Oghnatoll",
         "ita": "Runerigus",
         "kor": "데스판",
-        "chi_sim": "死神板",
+        "chi_sim": "迭失板",
         "chi_tra": "死神板"
     },
     "milcery": {
