@@ -9,7 +9,7 @@
         "it": "Dynaflora",
         "en": "Max Overgrowth",
         "ja": "ダイソウゲン",
-        "zh-Hans": "極巨草原"
+        "zh-Hans": "极巨草原"
     },
     "743": {
         "ja-Hrkt": "ダイウォール",
@@ -21,7 +21,7 @@
         "it": "Dynabarriera",
         "en": "Max Guard",
         "ja": "ダイウォール",
-        "zh-Hans": "極巨防壁"
+        "zh-Hans": "极巨防壁"
     },
     "764": {
         "ja-Hrkt": "ダイアシッド",
@@ -33,7 +33,7 @@
         "it": "Dynacorrosione",
         "en": "Max Ooze",
         "ja": "ダイアシッド",
-        "zh-Hans": "極巨酸毒"
+        "zh-Hans": "极巨酸毒"
     },
     "757": {
         "ja-Hrkt": "ダイバーン",
@@ -45,7 +45,7 @@
         "it": "Dynafiammata",
         "en": "Max Flare",
         "ja": "ダイバーン",
-        "zh-Hans": "極巨火爆"
+        "zh-Hans": "极巨火爆"
     },
     "768": {
         "ja-Hrkt": "ダイドラグーン",
@@ -57,7 +57,7 @@
         "it": "Dynadragone",
         "en": "Max Wyrmwind",
         "ja": "ダイドラグーン",
-        "zh-Hans": "極巨龍騎"
+        "zh-Hans": "极巨龙骑"
     },
     "765": {
         "ja-Hrkt": "ダイストリーム",
@@ -69,7 +69,7 @@
         "it": "Dynaflusso",
         "en": "Max Geyser",
         "ja": "ダイストリーム",
-        "zh-Hans": "極巨水流"
+        "zh-Hans": "极巨水流"
     },
     "763": {
         "ja-Hrkt": "ダイアイス",
@@ -81,7 +81,7 @@
         "it": "Dynagelo",
         "en": "Max Hailstorm",
         "ja": "ダイアイス",
-        "zh-Hans": "極巨寒冰"
+        "zh-Hans": "极巨寒冰"
     },
     "761": {
         "ja-Hrkt": "ダイナックル",
@@ -93,7 +93,7 @@
         "it": "Dynapugno",
         "en": "Max Knuckle",
         "ja": "ダイナックル",
-        "zh-Hans": "極巨拳鬥"
+        "zh-Hans": "极巨拳斗"
     },
     "758": {
         "ja-Hrkt": "ダイワーム",
@@ -105,7 +105,7 @@
         "it": "Dynainsetto",
         "en": "Max Flutterby",
         "ja": "ダイワーム",
-        "zh-Hans": "極巨蟲蠱"
+        "zh-Hans": "极巨虫蛊"
     },
     "759": {
         "ja-Hrkt": "ダイサンダー",
@@ -117,7 +117,7 @@
         "it": "Dynasaetta",
         "en": "Max Lightning",
         "ja": "ダイサンダー",
-        "zh-Hans": "極巨閃電"
+        "zh-Hans": "极巨闪电"
     },
     "769": {
         "ja-Hrkt": "ダイサイコ",
@@ -129,7 +129,7 @@
         "it": "Dynapsiche",
         "en": "Max Mindstorm",
         "ja": "ダイサイコ",
-        "zh-Hans": "極巨超能"
+        "zh-Hans": "极巨超能"
     },
     "760": {
         "ja-Hrkt": "ダイアタック",
@@ -141,7 +141,7 @@
         "it": "Dynattacco",
         "en": "Max Strike",
         "ja": "ダイアタック",
-        "zh-Hans": "極巨攻擊"
+        "zh-Hans": "极巨攻击"
     },
     "771": {
         "ja-Hrkt": "ダイアース",
@@ -153,7 +153,7 @@
         "it": "Dynasisma",
         "en": "Max Quake",
         "ja": "ダイアース",
-        "zh-Hans": "極巨大地"
+        "zh-Hans": "极巨大地"
     },
     "770": {
         "ja-Hrkt": "ダイロック",
@@ -165,7 +165,7 @@
         "it": "Dynamacigno",
         "en": "Max Rockfall",
         "ja": "ダイロック",
-        "zh-Hans": "極巨岩石"
+        "zh-Hans": "极巨岩石"
     },
     "762": {
         "ja-Hrkt": "ダイホロウ",
@@ -177,7 +177,7 @@
         "it": "Dynavuoto",
         "en": "Max Phantasm",
         "ja": "ダイホロウ",
-        "zh-Hans": "極巨幽魂"
+        "zh-Hans": "极巨幽魂"
     },
     "767": {
         "ja-Hrkt": "ダイフェアリー",
@@ -189,7 +189,7 @@
         "it": "Dynafata",
         "en": "Max Starfall",
         "ja": "ダイフェアリー",
-        "zh-Hans": "極巨妖精"
+        "zh-Hans": "极巨妖精"
     },
     "774": {
         "ja-Hrkt": "ダイスチル",
@@ -201,7 +201,7 @@
         "it": "Dynametallo",
         "en": "Max Steelspike",
         "ja": "ダイスチル",
-        "zh-Hans": "極巨鋼鐵"
+        "zh-Hans": "极巨钢铁"
     },
     "772": {
         "ja-Hrkt": "ダイアーク",
@@ -213,7 +213,7 @@
         "it": "Dynatenebre",
         "en": "Max Darkness",
         "ja": "ダイアーク",
-        "zh-Hans": "極巨惡霸"
+        "zh-Hans": "极巨恶霸"
     },
     "766": {
         "ja-Hrkt": "ダイジェット",
@@ -225,6 +225,6 @@
         "it": "Dynajet",
         "en": "Max Airstream",
         "ja": "ダイジェット",
-        "zh-Hans": "極巨飛衝"
+        "zh-Hans": "极巨飞冲"
     }
 }
