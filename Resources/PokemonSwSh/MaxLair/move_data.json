@@ -6,7 +6,7 @@
         "base_power": 80,
         "category": "special",
         "correction_factor": 1.0,
-        "effect": "With Fire Pledge, damages opposing Pok\u00e9mon for 1/8 their max HP every turn for four turns.",
+        "effect": "With Fire Pledge, damages opposing Pokémon for 1/8 their max HP every turn for four turns.",
         "is_spread": false,
         "probability": 100,
         "type": "grass"
@@ -54,7 +54,7 @@
         "base_power": 80,
         "category": "special",
         "correction_factor": 1.0,
-        "effect": "With Water Pledge, doubles the effect chance of friendly Pok\u00e9mon's moves for four turns.",
+        "effect": "With Water Pledge, doubles the effect chance of friendly Pokémon's moves for four turns.",
         "is_spread": false,
         "probability": 100,
         "type": "fire"
@@ -102,7 +102,7 @@
         "base_power": 80,
         "category": "special",
         "correction_factor": 1.0,
-        "effect": "With Grass Pledge, halves opposing Pok\u00e9mon's Speed for four turns.",
+        "effect": "With Grass Pledge, halves opposing Pokémon's Speed for four turns.",
         "is_spread": false,
         "probability": 100,
         "type": "water"
@@ -258,7 +258,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "For five turns, prevents all Pok\u00e9mon on the ground from sleeping and strengthens their electric moves to 1.5\u00d7 their power.",
+        "effect": "For five turns, prevents all Pokémon on the ground from sleeping and strengthens their electric moves to 1.5× their power.",
         "is_spread": false,
         "probability": 100,
         "type": "electric"
@@ -666,7 +666,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "For five turns, heals all Pok\u00e9mon on the ground for 1/16 max HP each turn and strengthens their grass moves to 1.5\u00d7 their power.",
+        "effect": "For five turns, heals all Pokémon on the ground for 1/16 max HP each turn and strengthens their grass moves to 1.5× their power.",
         "is_spread": false,
         "probability": 100,
         "type": "grass"
@@ -822,7 +822,7 @@
         "base_power": 65,
         "category": "special",
         "correction_factor": 1.0,
-        "effect": "Has double power against Pok\u00e9mon that have less than half their max HP remaining.",
+        "effect": "Has double power against Pokémon that have less than half their max HP remaining.",
         "is_spread": false,
         "probability": 100,
         "type": "water"
@@ -1038,7 +1038,7 @@
         "base_power": 100,
         "category": "special",
         "correction_factor": 0,
-        "effect": "Only works on sleeping Pok\u00e9mon.  Drains half the damage inflicted to heal the user.",
+        "effect": "Only works on sleeping Pokémon.  Drains half the damage inflicted to heal the user.",
         "is_spread": false,
         "probability": 100,
         "type": "psychic"
@@ -1074,7 +1074,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Prevents any multi-target moves from hitting friendly Pok\u00e9mon this turn.",
+        "effect": "Prevents any multi-target moves from hitting friendly Pokémon this turn.",
         "is_spread": false,
         "probability": 100,
         "type": "rock"
@@ -1614,7 +1614,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Resets all Pok\u00e9mon's stats, accuracy, and evasion.",
+        "effect": "Resets all Pokémon's stats, accuracy, and evasion.",
         "is_spread": false,
         "probability": 100,
         "type": "ice"
@@ -1710,7 +1710,7 @@
         "base_power": 40,
         "category": "special",
         "correction_factor": 1.0,
-        "effect": "Power increases by 100% for each consecutive use by any friendly Pok\u00e9mon, to a maximum of 200.",
+        "effect": "Power increases by 100% for each consecutive use by any friendly Pokémon, to a maximum of 200.",
         "is_spread": false,
         "probability": 100,
         "type": "normal"
@@ -2238,7 +2238,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "For five turns, slower Pok\u00e9mon will act before faster Pok\u00e9mon.",
+        "effect": "For five turns, slower Pokémon will act before faster Pokémon.",
         "is_spread": false,
         "probability": 100,
         "type": "psychic"
@@ -2430,7 +2430,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "For three turns, friendly Pok\u00e9mon have doubled Speed.",
+        "effect": "For three turns, friendly Pokémon have doubled Speed.",
         "is_spread": false,
         "probability": 100,
         "type": "flying"
@@ -2466,7 +2466,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Raises one of a friendly Pok\u00e9mon's stats at random by two stages.",
+        "effect": "Raises one of a friendly Pokémon's stats at random by two stages.",
         "is_spread": false,
         "probability": 100,
         "type": "normal"
@@ -2658,7 +2658,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "All Pok\u00e9mon's Defense and Special Defense are swapped for 5 turns.",
+        "effect": "All Pokémon's Defense and Special Defense are swapped for 5 turns.",
         "is_spread": false,
         "probability": 100,
         "type": "psychic"
@@ -2934,7 +2934,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Protects all friendly Pok\u00e9mon from non-damaging moves.",
+        "effect": "Protects all friendly Pokémon from non-damaging moves.",
         "is_spread": false,
         "probability": 100,
         "type": "fairy"
@@ -3114,7 +3114,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Heals the target for \u00bd its max HP, or \u2154 on Grassy Terrain.",
+        "effect": "Heals the target for ½ its max HP, or ⅔ on Grassy Terrain.",
         "is_spread": false,
         "probability": 100,
         "type": "fairy"
@@ -3150,7 +3150,7 @@
         "base_power": 0,
         "category": "status",
         "correction_factor": 1.0,
-        "effect": "Heals the user for \u00bd its max HP, or \u2154 during a sandstorm.",
+        "effect": "Heals the user for ½ its max HP, or ⅔ during a sandstorm.",
         "is_spread": false,
         "probability": 100,
         "type": "ground"
@@ -3462,7 +3462,7 @@
         "base_power": 60,
         "category": "physical",
         "correction_factor": 1.0,
-        "effect": "Has a $effect_chance% chance to burn the target.  Lets frozen Pok\u00e9mon thaw themselves.",
+        "effect": "Has a $effect_chance% chance to burn the target.  Lets frozen Pokémon thaw themselves.",
         "is_spread": false,
         "probability": 10,
         "type": "fire"
@@ -3498,7 +3498,7 @@
         "base_power": 100,
         "category": "physical",
         "correction_factor": 1.0,
-        "effect": "Has a $effect_chance% chance to burn the target.  Lets frozen Pok\u00e9mon thaw themselves.",
+        "effect": "Has a $effect_chance% chance to burn the target.  Lets frozen Pokémon thaw themselves.",
         "is_spread": false,
         "probability": 50,
         "type": "fire"
@@ -3834,7 +3834,7 @@
         "base_power": 90,
         "category": "physical",
         "correction_factor": 1.0,
-        "effect": "Grounds the target, and hits even Flying-type or levitating Pok\u00e9mon.",
+        "effect": "Grounds the target, and hits even Flying-type or levitating Pokémon.",
         "is_spread": true,
         "probability": 100,
         "type": "ground"
