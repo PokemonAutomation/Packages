@@ -1,0 +1,5011 @@
+{
+    "eng": {
+        "cheri-berry": [
+            "Cheri Berry"
+        ],
+        "chesto-berry": [
+            "Chesto Berry"
+        ],
+        "pecha-berry": [
+            "Pecha Berry"
+        ],
+        "rawst-berry": [
+            "Rawst Berry"
+        ],
+        "aspear-berry": [
+            "Aspear Berry"
+        ],
+        "leppa-berry": [
+            "Leppa Berry"
+        ],
+        "oran-berry": [
+            "Oran Berry"
+        ],
+        "persim-berry": [
+            "Persim Berry"
+        ],
+        "lum-berry": [
+            "Lum Berry"
+        ],
+        "sitrus-berry": [
+            "Sitrus Berry"
+        ],
+        "occa-berry": [
+            "Occa Berry"
+        ],
+        "passho-berry": [
+            "Passho Berry"
+        ],
+        "wacan-berry": [
+            "Wacan Berry"
+        ],
+        "rindo-berry": [
+            "Rindo Berry"
+        ],
+        "yache-berry": [
+            "Yache Berry"
+        ],
+        "chople-berry": [
+            "Chople Berry"
+        ],
+        "kebia-berry": [
+            "Kebia Berry"
+        ],
+        "shuca-berry": [
+            "Shuca Berry"
+        ],
+        "coba-berry": [
+            "Coba Berry"
+        ],
+        "payapa-berry": [
+            "Payapa Berry"
+        ],
+        "tanga-berry": [
+            "Tanga Berry"
+        ],
+        "charti-berry": [
+            "Charti Berry"
+        ],
+        "kasib-berry": [
+            "Kasib Berry"
+        ],
+        "haban-berry": [
+            "Haban Berry"
+        ],
+        "colbur-berry": [
+            "Colbur Berry"
+        ],
+        "babiri-berry": [
+            "Babiri Berry"
+        ],
+        "chilan-berry": [
+            "Chilan Berry"
+        ],
+        "bright-powder": [
+            "Bright Powder",
+            "bag of Bright Powder"
+        ],
+        "white-herb": [
+            "White Herb"
+        ],
+        "quick-claw": [
+            "Quick Claw"
+        ],
+        "mental-herb": [
+            "Mental Herb"
+        ],
+        "choice-band": [
+            "Choice Band"
+        ],
+        "kings-rock": [
+            "King’s Rock"
+        ],
+        "silver-powder": [
+            "Silver Powder",
+            "pile of Silver Powder"
+        ],
+        "focus-band": [
+            "Focus Band"
+        ],
+        "scope-lens": [
+            "Scope Lens"
+        ],
+        "metal-coat": [
+            "Metal Coat"
+        ],
+        "leftovers": [
+            "Leftovers",
+            "serving of Leftovers"
+        ],
+        "light-ball": [
+            "Light Ball"
+        ],
+        "soft-sand": [
+            "Soft Sand",
+            "bag of Soft Sand"
+        ],
+        "hard-stone": [
+            "Hard Stone"
+        ],
+        "miracle-seed": [
+            "Miracle Seed"
+        ],
+        "black-glasses": [
+            "Black Glasses",
+            "pair of Black Glasses"
+        ],
+        "black-belt": [
+            "Black Belt"
+        ],
+        "magnet": [
+            "Magnet"
+        ],
+        "mystic-water": [
+            "Mystic Water"
+        ],
+        "sharp-beak": [
+            "Sharp Beak"
+        ],
+        "poison-barb": [
+            "Poison Barb"
+        ],
+        "never-melt-ice": [
+            "Never-Melt Ice",
+            "piece of Never-Melt Ice"
+        ],
+        "spell-tag": [
+            "Spell Tag"
+        ],
+        "twisted-spoon": [
+            "Twisted Spoon"
+        ],
+        "charcoal": [
+            "Charcoal",
+            "piece of Charcoal"
+        ],
+        "dragon-fang": [
+            "Dragon Fang"
+        ],
+        "silk-scarf": [
+            "Silk Scarf"
+        ],
+        "shell-bell": [
+            "Shell Bell"
+        ],
+        "leek": [
+            "Leek"
+        ],
+        "wide-lens": [
+            "Wide Lens"
+        ],
+        "muscle-band": [
+            "Muscle Band"
+        ],
+        "wise-glasses": [
+            "Wise Glasses",
+            "pair of Wise Glasses"
+        ],
+        "expert-belt": [
+            "Expert Belt"
+        ],
+        "light-clay": [
+            "Light Clay",
+            "lump of Light Clay"
+        ],
+        "life-orb": [
+            "Life Orb"
+        ],
+        "toxic-orb": [
+            "Toxic Orb"
+        ],
+        "flame-orb": [
+            "Flame Orb"
+        ],
+        "focus-sash": [
+            "Focus Sash"
+        ],
+        "zoom-lens": [
+            "Zoom Lens"
+        ],
+        "metronome": [
+            "Metronome"
+        ],
+        "iron-ball": [
+            "Iron Ball"
+        ],
+        "icy-rock": [
+            "Icy Rock"
+        ],
+        "smooth-rock": [
+            "Smooth Rock"
+        ],
+        "heat-rock": [
+            "Heat Rock"
+        ],
+        "damp-rock": [
+            "Damp Rock"
+        ],
+        "choice-scarf": [
+            "Choice Scarf"
+        ],
+        "shed-shell": [
+            "Shed Shell"
+        ],
+        "big-root": [
+            "Big Root"
+        ],
+        "choice-specs": [
+            "Choice Specs",
+            "pair of Choice Specs"
+        ],
+        "rocky-helmet": [
+            "Rocky Helmet"
+        ],
+        "air-balloon": [
+            "Air Balloon"
+        ],
+        "red-card": [
+            "Red Card"
+        ],
+        "binding-band": [
+            "Binding Band"
+        ],
+        "eject-button": [
+            "Eject Button"
+        ],
+        "normal-gem": [
+            "Normal Gem"
+        ],
+        "weakness-policy": [
+            "Weakness Policy"
+        ],
+        "assault-vest": [
+            "Assault Vest"
+        ],
+        "gengarite": [
+            "Gengarite",
+            "Gengarite stone"
+        ],
+        "gardevoirite": [
+            "Gardevoirite",
+            "Gardevoirite stone"
+        ],
+        "ampharosite": [
+            "Ampharosite",
+            "Ampharosite stone"
+        ],
+        "venusaurite": [
+            "Venusaurite",
+            "Venusaurite stone"
+        ],
+        "charizardite-x": [
+            "Charizardite X",
+            "Charizardite X stone"
+        ],
+        "blastoisinite": [
+            "Blastoisinite",
+            "Blastoisinite stone"
+        ],
+        "blazikenite": [
+            "Blazikenite",
+            "Blazikenite stone"
+        ],
+        "medichamite": [
+            "Medichamite",
+            "Medichamite stone"
+        ],
+        "houndoominite": [
+            "Houndoominite",
+            "Houndoominite stone"
+        ],
+        "aggronite": [
+            "Aggronite",
+            "Aggronite stone"
+        ],
+        "banettite": [
+            "Banettite",
+            "Banettite stone"
+        ],
+        "tyranitarite": [
+            "Tyranitarite",
+            "Tyranitarite stone"
+        ],
+        "scizorite": [
+            "Scizorite",
+            "Scizorite stone"
+        ],
+        "pinsirite": [
+            "Pinsirite",
+            "Pinsirite stone"
+        ],
+        "aerodactylite": [
+            "Aerodactylite",
+            "Aerodactylite stone"
+        ],
+        "lucarionite": [
+            "Lucarionite",
+            "Lucarionite stone"
+        ],
+        "abomasite": [
+            "Abomasite",
+            "Abomasite stone"
+        ],
+        "kangaskhanite": [
+            "Kangaskhanite",
+            "Kangaskhanite stone"
+        ],
+        "gyaradosite": [
+            "Gyaradosite",
+            "Gyaradosite stone"
+        ],
+        "absolite": [
+            "Absolite",
+            "Absolite stone"
+        ],
+        "charizardite-y": [
+            "Charizardite Y",
+            "Charizardite Y stone"
+        ],
+        "alakazite": [
+            "Alakazite",
+            "Alakazite stone"
+        ],
+        "heracronite": [
+            "Heracronite",
+            "Heracronite stone"
+        ],
+        "mawilite": [
+            "Mawilite",
+            "Mawilite stone"
+        ],
+        "manectite": [
+            "Manectite",
+            "Manectite stone"
+        ],
+        "garchompite": [
+            "Garchompite",
+            "Garchompite stone"
+        ],
+        "latiasite": [
+            "Latiasite",
+            "Latiasite stone"
+        ],
+        "latiosite": [
+            "Latiosite",
+            "Latiosite stone"
+        ],
+        "roseli-berry": [
+            "Roseli Berry"
+        ],
+        "swampertite": [
+            "Swampertite",
+            "Swampertite stone"
+        ],
+        "sceptilite": [
+            "Sceptilite",
+            "Sceptilite stone"
+        ],
+        "sablenite": [
+            "Sablenite",
+            "Sablenite stone"
+        ],
+        "altarianite": [
+            "Altarianite",
+            "Altarianite stone"
+        ],
+        "galladite": [
+            "Galladite",
+            "Galladite stone"
+        ],
+        "audinite": [
+            "Audinite",
+            "Audinite stone"
+        ],
+        "metagrossite": [
+            "Metagrossite",
+            "Metagrossite stone"
+        ],
+        "sharpedonite": [
+            "Sharpedonite",
+            "Sharpedonite stone"
+        ],
+        "slowbronite": [
+            "Slowbronite",
+            "Slowbronite stone"
+        ],
+        "steelixite": [
+            "Steelixite",
+            "Steelixite stone"
+        ],
+        "pidgeotite": [
+            "Pidgeotite",
+            "Pidgeotite stone"
+        ],
+        "glalitite": [
+            "Glalitite",
+            "Glalitite stone"
+        ],
+        "cameruptite": [
+            "Cameruptite",
+            "Cameruptite stone"
+        ],
+        "lopunnite": [
+            "Lopunnite",
+            "Lopunnite stone"
+        ],
+        "salamencite": [
+            "Salamencite",
+            "Salamencite stone"
+        ],
+        "beedrillite": [
+            "Beedrillite",
+            "Beedrillite stone"
+        ],
+        "adrenaline-orb": [
+            "Adrenaline Orb"
+        ],
+        "terrain-extender": [
+            "Terrain Extender"
+        ],
+        "electric-seed": [
+            "Electric Seed"
+        ],
+        "psychic-seed": [
+            "Psychic Seed"
+        ],
+        "misty-seed": [
+            "Misty Seed"
+        ],
+        "grassy-seed": [
+            "Grassy Seed"
+        ],
+        "mirror-herb": [
+            "Mirror Herb"
+        ],
+        "fairy-feather": [
+            "Fairy Feather"
+        ],
+        "clefablite": [
+            "Clefablite",
+            "Clefablite stone"
+        ],
+        "victreebelite": [
+            "Victreebelite",
+            "Victreebelite stone"
+        ],
+        "starminite": [
+            "Starminite",
+            "Starminite stone"
+        ],
+        "dragoninite": [
+            "Dragoninite",
+            "Dragoninite stone"
+        ],
+        "meganiumite": [
+            "Meganiumite",
+            "Meganiumite stone"
+        ],
+        "feraligite": [
+            "Feraligite",
+            "Feraligite stone"
+        ],
+        "skarmorite": [
+            "Skarmorite",
+            "Skarmorite stone"
+        ],
+        "froslassite": [
+            "Froslassite",
+            "Froslassite stone"
+        ],
+        "heatranite": [
+            "Heatranite",
+            "Heatranite stone"
+        ],
+        "emboarite": [
+            "Emboarite",
+            "Emboarite stone"
+        ],
+        "excadrite": [
+            "Excadrite",
+            "Excadrite stone"
+        ],
+        "scolipite": [
+            "Scolipite",
+            "Scolipite stone"
+        ],
+        "scraftinite": [
+            "Scraftinite",
+            "Scraftinite stone"
+        ],
+        "eelektrossite": [
+            "Eelektrossite",
+            "Eelektrossite stone"
+        ],
+        "chandelurite": [
+            "Chandelurite",
+            "Chandelurite stone"
+        ],
+        "chesnaughtite": [
+            "Chesnaughtite",
+            "Chesnaughtite stone"
+        ],
+        "delphoxite": [
+            "Delphoxite",
+            "Delphoxite stone"
+        ],
+        "greninjite": [
+            "Greninjite",
+            "Greninjite stone"
+        ],
+        "pyroarite": [
+            "Pyroarite",
+            "Pyroarite stone"
+        ],
+        "floettite": [
+            "Floettite",
+            "Floettite stone"
+        ],
+        "malamarite": [
+            "Malamarite",
+            "Malamarite stone"
+        ],
+        "barbaracite": [
+            "Barbaracite",
+            "Barbaracite stone"
+        ],
+        "dragalgite": [
+            "Dragalgite",
+            "Dragalgite stone"
+        ],
+        "hawluchanite": [
+            "Hawluchanite",
+            "Hawluchanite stone"
+        ],
+        "drampanite": [
+            "Drampanite",
+            "Drampanite stone"
+        ],
+        "falinksite": [
+            "Falinksite",
+            "Falinksite stone"
+        ],
+        "raichunite-x": [
+            "Raichunite X",
+            "Raichunite X stone"
+        ],
+        "raichunite-y": [
+            "Raichunite Y",
+            "Raichunite Y stone"
+        ],
+        "chimechite": [
+            "Chimechite",
+            "Chimechite stone"
+        ],
+        "absolite-z": [
+            "Absolite Z",
+            "Absolite Z stone"
+        ],
+        "staraptite": [
+            "Staraptite",
+            "Staraptite stone"
+        ],
+        "garchompite-z": [
+            "Garchompite Z",
+            "Garchompite Z stone"
+        ],
+        "lucarionite-z": [
+            "Lucarionite Z",
+            "Lucarionite Z stone"
+        ],
+        "golurkite": [
+            "Golurkite",
+            "Golurkite stone"
+        ],
+        "meowsticite": [
+            "Meowsticite",
+            "Meowsticite stone"
+        ],
+        "crabominite": [
+            "Crabominite",
+            "Crabominite stone"
+        ],
+        "golisopite": [
+            "Golisopite",
+            "Golisopite stone"
+        ],
+        "scovillainite": [
+            "Scovillainite",
+            "Scovillainite stone"
+        ],
+        "baxcalibrite": [
+            "Baxcalibrite",
+            "Baxcalibrite stone"
+        ],
+        "tatsugirinite": [
+            "Tatsugirinite",
+            "Tatsugirinite stone"
+        ],
+        "glimmoranite": [
+            "Glimmoranite",
+            "Glimmoranite stone"
+        ],
+        "omni-ring": [
+            "Omni Ring"
+        ]
+    },
+    "jpn": {
+        "cheri-berry": [
+            "クラボのみ"
+        ],
+        "chesto-berry": [
+            "カゴのみ"
+        ],
+        "pecha-berry": [
+            "モモンのみ"
+        ],
+        "rawst-berry": [
+            "チーゴのみ"
+        ],
+        "aspear-berry": [
+            "ナナシのみ"
+        ],
+        "leppa-berry": [
+            "ヒメリのみ"
+        ],
+        "oran-berry": [
+            "オレンのみ"
+        ],
+        "persim-berry": [
+            "キーのみ"
+        ],
+        "lum-berry": [
+            "ラムのみ"
+        ],
+        "sitrus-berry": [
+            "オボンのみ"
+        ],
+        "occa-berry": [
+            "オッカのみ"
+        ],
+        "passho-berry": [
+            "イトケのみ"
+        ],
+        "wacan-berry": [
+            "ソクノのみ"
+        ],
+        "rindo-berry": [
+            "リンドのみ"
+        ],
+        "yache-berry": [
+            "ヤチェのみ"
+        ],
+        "chople-berry": [
+            "ヨプのみ"
+        ],
+        "kebia-berry": [
+            "ビアーのみ"
+        ],
+        "shuca-berry": [
+            "シュカのみ"
+        ],
+        "coba-berry": [
+            "バコウのみ"
+        ],
+        "payapa-berry": [
+            "ウタンのみ"
+        ],
+        "tanga-berry": [
+            "タンガのみ"
+        ],
+        "charti-berry": [
+            "ヨロギのみ"
+        ],
+        "kasib-berry": [
+            "カシブのみ"
+        ],
+        "haban-berry": [
+            "ハバンのみ"
+        ],
+        "colbur-berry": [
+            "ナモのみ"
+        ],
+        "babiri-berry": [
+            "リリバのみ"
+        ],
+        "chilan-berry": [
+            "ホズのみ"
+        ],
+        "bright-powder": [
+            "ひかりのこな"
+        ],
+        "white-herb": [
+            "しろいハーブ"
+        ],
+        "quick-claw": [
+            "せんせいのツメ"
+        ],
+        "mental-herb": [
+            "メンタルハーブ"
+        ],
+        "choice-band": [
+            "こだわりハチマキ"
+        ],
+        "kings-rock": [
+            "おうじゃのしるし"
+        ],
+        "silver-powder": [
+            "ぎんのこな"
+        ],
+        "focus-band": [
+            "きあいのハチマキ"
+        ],
+        "scope-lens": [
+            "ピントレンズ"
+        ],
+        "metal-coat": [
+            "メタルコート"
+        ],
+        "leftovers": [
+            "たべのこし"
+        ],
+        "light-ball": [
+            "でんきだま"
+        ],
+        "soft-sand": [
+            "やわらかいすな"
+        ],
+        "hard-stone": [
+            "かたいいし"
+        ],
+        "miracle-seed": [
+            "きせきのタネ"
+        ],
+        "black-glasses": [
+            "くろいメガネ"
+        ],
+        "black-belt": [
+            "くろおび"
+        ],
+        "magnet": [
+            "じしゃく"
+        ],
+        "mystic-water": [
+            "しんぴのしずく"
+        ],
+        "sharp-beak": [
+            "するどいくちばし"
+        ],
+        "poison-barb": [
+            "どくバリ"
+        ],
+        "never-melt-ice": [
+            "とけないこおり"
+        ],
+        "spell-tag": [
+            "のろいのおふだ"
+        ],
+        "twisted-spoon": [
+            "まがったスプーン"
+        ],
+        "charcoal": [
+            "もくたん"
+        ],
+        "dragon-fang": [
+            "りゅうのキバ"
+        ],
+        "silk-scarf": [
+            "シルクのスカーフ"
+        ],
+        "shell-bell": [
+            "かいがらのすず"
+        ],
+        "leek": [
+            "ながねぎ"
+        ],
+        "wide-lens": [
+            "こうかくレンズ"
+        ],
+        "muscle-band": [
+            "ちからのハチマキ"
+        ],
+        "wise-glasses": [
+            "ものしりメガネ"
+        ],
+        "expert-belt": [
+            "たつじんのおび"
+        ],
+        "light-clay": [
+            "ひかりのねんど"
+        ],
+        "life-orb": [
+            "いのちのたま"
+        ],
+        "toxic-orb": [
+            "どくどくだま"
+        ],
+        "flame-orb": [
+            "かえんだま"
+        ],
+        "focus-sash": [
+            "きあいのタスキ"
+        ],
+        "zoom-lens": [
+            "フォーカスレンズ"
+        ],
+        "metronome": [
+            "メトロノーム"
+        ],
+        "iron-ball": [
+            "くろいてっきゅう"
+        ],
+        "icy-rock": [
+            "つめたいいわ"
+        ],
+        "smooth-rock": [
+            "さらさらいわ"
+        ],
+        "heat-rock": [
+            "あついいわ"
+        ],
+        "damp-rock": [
+            "しめったいわ"
+        ],
+        "choice-scarf": [
+            "こだわりスカーフ"
+        ],
+        "shed-shell": [
+            "きれいなぬけがら"
+        ],
+        "big-root": [
+            "おおきなねっこ"
+        ],
+        "choice-specs": [
+            "こだわりメガネ"
+        ],
+        "rocky-helmet": [
+            "ゴツゴツメット"
+        ],
+        "air-balloon": [
+            "ふうせん"
+        ],
+        "red-card": [
+            "レッドカード"
+        ],
+        "binding-band": [
+            "しめつけバンド"
+        ],
+        "eject-button": [
+            "だっしゅつボタン"
+        ],
+        "normal-gem": [
+            "ノーマルジュエル"
+        ],
+        "weakness-policy": [
+            "じゃくてんほけん"
+        ],
+        "assault-vest": [
+            "とつげきチョッキ"
+        ],
+        "gengarite": [
+            "ゲンガナイト"
+        ],
+        "gardevoirite": [
+            "サーナイトナイト"
+        ],
+        "ampharosite": [
+            "デンリュウナイト"
+        ],
+        "venusaurite": [
+            "フシギバナイト"
+        ],
+        "charizardite-x": [
+            "リザードナイトＸ"
+        ],
+        "blastoisinite": [
+            "カメックスナイト"
+        ],
+        "blazikenite": [
+            "バシャーモナイト"
+        ],
+        "medichamite": [
+            "チャーレムナイト"
+        ],
+        "houndoominite": [
+            "ヘルガナイト"
+        ],
+        "aggronite": [
+            "ボスゴドラナイト"
+        ],
+        "banettite": [
+            "ジュペッタナイト"
+        ],
+        "tyranitarite": [
+            "バンギラスナイト"
+        ],
+        "scizorite": [
+            "ハッサムナイト"
+        ],
+        "pinsirite": [
+            "カイロスナイト"
+        ],
+        "aerodactylite": [
+            "プテラナイト"
+        ],
+        "lucarionite": [
+            "ルカリオナイト"
+        ],
+        "abomasite": [
+            "ユキノオナイト"
+        ],
+        "kangaskhanite": [
+            "ガルーラナイト"
+        ],
+        "gyaradosite": [
+            "ギャラドスナイト"
+        ],
+        "absolite": [
+            "アブソルナイト"
+        ],
+        "charizardite-y": [
+            "リザードナイトＹ"
+        ],
+        "alakazite": [
+            "フーディナイト"
+        ],
+        "heracronite": [
+            "ヘラクロスナイト"
+        ],
+        "mawilite": [
+            "クチートナイト"
+        ],
+        "manectite": [
+            "ライボルトナイト"
+        ],
+        "garchompite": [
+            "ガブリアスナイト"
+        ],
+        "latiasite": [
+            "ラティアスナイト"
+        ],
+        "latiosite": [
+            "ラティオスナイト"
+        ],
+        "roseli-berry": [
+            "ロゼルのみ"
+        ],
+        "swampertite": [
+            "ラグラージナイト"
+        ],
+        "sceptilite": [
+            "ジュカインナイト"
+        ],
+        "sablenite": [
+            "ヤミラミナイト"
+        ],
+        "altarianite": [
+            "チルタリスナイト"
+        ],
+        "galladite": [
+            "エルレイドナイト"
+        ],
+        "audinite": [
+            "タブンネナイト"
+        ],
+        "metagrossite": [
+            "メタグロスナイト"
+        ],
+        "sharpedonite": [
+            "サメハダナイト"
+        ],
+        "slowbronite": [
+            "ヤドランナイト"
+        ],
+        "steelixite": [
+            "ハガネールナイト"
+        ],
+        "pidgeotite": [
+            "ピジョットナイト"
+        ],
+        "glalitite": [
+            "オニゴーリナイト"
+        ],
+        "cameruptite": [
+            "バクーダナイト"
+        ],
+        "lopunnite": [
+            "ミミロップナイト"
+        ],
+        "salamencite": [
+            "ボーマンダナイト"
+        ],
+        "beedrillite": [
+            "スピアナイト"
+        ],
+        "adrenaline-orb": [
+            "ビビリだま"
+        ],
+        "terrain-extender": [
+            "グランドコート"
+        ],
+        "electric-seed": [
+            "エレキシード"
+        ],
+        "psychic-seed": [
+            "サイコシード"
+        ],
+        "misty-seed": [
+            "ミストシード"
+        ],
+        "grassy-seed": [
+            "グラスシード"
+        ],
+        "mirror-herb": [
+            "ものまねハーブ"
+        ],
+        "fairy-feather": [
+            "ようせいのハネ"
+        ],
+        "clefablite": [
+            "ピクシナイト"
+        ],
+        "victreebelite": [
+            "ウツボットナイト"
+        ],
+        "starminite": [
+            "スターミナイト"
+        ],
+        "dragoninite": [
+            "カイリュナイト"
+        ],
+        "meganiumite": [
+            "メガニウムナイト"
+        ],
+        "feraligite": [
+            "オーダイルナイト"
+        ],
+        "skarmorite": [
+            "エアームドナイト"
+        ],
+        "froslassite": [
+            "ユキメノコナイト"
+        ],
+        "heatranite": [
+            "ヒードラナイト"
+        ],
+        "emboarite": [
+            "エンブオナイト"
+        ],
+        "excadrite": [
+            "ドリュウズナイト"
+        ],
+        "scolipite": [
+            "ペンドラナイト"
+        ],
+        "scraftinite": [
+            "ズルズキナイト"
+        ],
+        "eelektrossite": [
+            "シビルドナイト"
+        ],
+        "chandelurite": [
+            "シャンデラナイト"
+        ],
+        "chesnaughtite": [
+            "ブリガロナイト"
+        ],
+        "delphoxite": [
+            "マフォクシナイト"
+        ],
+        "greninjite": [
+            "ゲッコウガナイト"
+        ],
+        "pyroarite": [
+            "カエンジシナイト"
+        ],
+        "floettite": [
+            "フラエッテナイト"
+        ],
+        "malamarite": [
+            "カラマネナイト"
+        ],
+        "barbaracite": [
+            "ガメノデスナイト"
+        ],
+        "dragalgite": [
+            "ドラミドナイト"
+        ],
+        "hawluchanite": [
+            "ルチャブルナイト"
+        ],
+        "drampanite": [
+            "ジジーロナイト"
+        ],
+        "falinksite": [
+            "タイレーツナイト"
+        ],
+        "raichunite-x": [
+            "ライチュウナイトＸ"
+        ],
+        "raichunite-y": [
+            "ライチュウナイトＹ"
+        ],
+        "chimechite": [
+            "チリーンナイト"
+        ],
+        "absolite-z": [
+            "アブソルナイトＺ"
+        ],
+        "staraptite": [
+            "ムクホークナイト"
+        ],
+        "garchompite-z": [
+            "ガブリアスナイトＺ"
+        ],
+        "lucarionite-z": [
+            "ルカリオナイトＺ"
+        ],
+        "golurkite": [
+            "ゴルーグナイト"
+        ],
+        "meowsticite": [
+            "ニャオニクスナイト"
+        ],
+        "crabominite": [
+            "ケケンカニナイト"
+        ],
+        "golisopite": [
+            "グソクムシャナイト"
+        ],
+        "scovillainite": [
+            "スコヴィラナイト"
+        ],
+        "baxcalibrite": [
+            "セグレイブナイト"
+        ],
+        "tatsugirinite": [
+            "シャリタツナイト"
+        ],
+        "glimmoranite": [
+            "キラフロルナイト"
+        ],
+        "omni-ring": [
+            "ゼンブイリング"
+        ]
+    },
+    "spa": {
+        "cheri-berry": [
+            "Baya Zreza"
+        ],
+        "chesto-berry": [
+            "Baya Atania"
+        ],
+        "pecha-berry": [
+            "Baya Meloc",
+            "Baya Duraz"
+        ],
+        "rawst-berry": [
+            "Baya Safre"
+        ],
+        "aspear-berry": [
+            "Baya Perasi"
+        ],
+        "leppa-berry": [
+            "Baya Zanama"
+        ],
+        "oran-berry": [
+            "Baya Aranja"
+        ],
+        "persim-berry": [
+            "Baya Caquic"
+        ],
+        "lum-berry": [
+            "Baya Ziuela"
+        ],
+        "sitrus-berry": [
+            "Baya Zidra",
+            "Baya Citrón"
+        ],
+        "occa-berry": [
+            "Baya Caoca"
+        ],
+        "passho-berry": [
+            "Baya Pasio"
+        ],
+        "wacan-berry": [
+            "Baya Gualot"
+        ],
+        "rindo-berry": [
+            "Baya Tamar"
+        ],
+        "yache-berry": [
+            "Baya Rimoya"
+        ],
+        "chople-berry": [
+            "Baya Pomaro"
+        ],
+        "kebia-berry": [
+            "Baya Kebia"
+        ],
+        "shuca-berry": [
+            "Baya Acardo"
+        ],
+        "coba-berry": [
+            "Baya Kouba"
+        ],
+        "payapa-berry": [
+            "Baya Payapa"
+        ],
+        "tanga-berry": [
+            "Baya Yecana"
+        ],
+        "charti-berry": [
+            "Baya Alcho"
+        ],
+        "kasib-berry": [
+            "Baya Drasi"
+        ],
+        "haban-berry": [
+            "Baya Anjiro"
+        ],
+        "colbur-berry": [
+            "Baya Dillo"
+        ],
+        "babiri-berry": [
+            "Baya Baribá"
+        ],
+        "chilan-berry": [
+            "Baya Chilan"
+        ],
+        "bright-powder": [
+            "Polvo Brillo",
+            "saquito de Polvo Brillo",
+            "bolsita de Polvo Brillo"
+        ],
+        "white-herb": [
+            "Hierba Blanca"
+        ],
+        "quick-claw": [
+            "Garra Rápida"
+        ],
+        "mental-herb": [
+            "Hierba Mental"
+        ],
+        "choice-band": [
+            "Cinta Elección"
+        ],
+        "kings-rock": [
+            "Roca del Rey"
+        ],
+        "silver-powder": [
+            "Polvo Plata",
+            "puñado de Polvo Plata"
+        ],
+        "focus-band": [
+            "Cinta Aguante"
+        ],
+        "scope-lens": [
+            "Periscopio"
+        ],
+        "metal-coat": [
+            "Revest. Metálico",
+            "Revestimiento Metálico"
+        ],
+        "leftovers": [
+            "Restos"
+        ],
+        "light-ball": [
+            "Bola Luminosa"
+        ],
+        "soft-sand": [
+            "Arena Fina",
+            "saquito de Arena Fina",
+            "bolsita de Arena Fina"
+        ],
+        "hard-stone": [
+            "Piedra Dura"
+        ],
+        "miracle-seed": [
+            "Semilla Milagro"
+        ],
+        "black-glasses": [
+            "Gafas de Sol",
+            "Lentes de Sol"
+        ],
+        "black-belt": [
+            "Cinturón Negro"
+        ],
+        "magnet": [
+            "Imán"
+        ],
+        "mystic-water": [
+            "Agua Mística",
+            "colgante de Agua Mística",
+            "collar de Agua Mística"
+        ],
+        "sharp-beak": [
+            "Pico Afilado"
+        ],
+        "poison-barb": [
+            "Flecha Venenosa"
+        ],
+        "never-melt-ice": [
+            "Hielo Perpetuo",
+            "trozo de Hielo Perpetuo",
+            "fragmento de Hielo Perpetuo"
+        ],
+        "spell-tag": [
+            "Hechizo"
+        ],
+        "twisted-spoon": [
+            "Cuchara Torcida"
+        ],
+        "charcoal": [
+            "Carbón",
+            "trozo de Carbón",
+            "fragmento de Carbón"
+        ],
+        "dragon-fang": [
+            "Colmillo de Dragón",
+            "Colmillo Dragón"
+        ],
+        "silk-scarf": [
+            "Pañuelo de Seda"
+        ],
+        "shell-bell": [
+            "Cascabel Concha",
+            "Cascabel Nácar"
+        ],
+        "leek": [
+            "Puerro"
+        ],
+        "wide-lens": [
+            "Lupa"
+        ],
+        "muscle-band": [
+            "Cinta Fuerte"
+        ],
+        "wise-glasses": [
+            "Gafas Especiales",
+            "Lentes Especiales"
+        ],
+        "expert-belt": [
+            "Cinturón de Experto"
+        ],
+        "light-clay": [
+            "Refleluz"
+        ],
+        "life-orb": [
+            "Vidasfera",
+            "Vidaesfera"
+        ],
+        "toxic-orb": [
+            "Toxisfera",
+            "Toxiesfera"
+        ],
+        "flame-orb": [
+            "Llamasfera",
+            "Llamaesfera"
+        ],
+        "focus-sash": [
+            "Banda Aguante"
+        ],
+        "zoom-lens": [
+            "Telescopio"
+        ],
+        "metronome": [
+            "Metrónomo"
+        ],
+        "iron-ball": [
+            "Bola Férrea"
+        ],
+        "icy-rock": [
+            "Roca Helada"
+        ],
+        "smooth-rock": [
+            "Roca Suave"
+        ],
+        "heat-rock": [
+            "Roca Calor"
+        ],
+        "damp-rock": [
+            "Roca Lluvia"
+        ],
+        "choice-scarf": [
+            "Pañuelo Elección"
+        ],
+        "shed-shell": [
+            "Muda Concha",
+            "Muda de Piel"
+        ],
+        "big-root": [
+            "Raíz Grande"
+        ],
+        "choice-specs": [
+            "Gafas Elección",
+            "Lentes Elección"
+        ],
+        "rocky-helmet": [
+            "Casco Dentado"
+        ],
+        "air-balloon": [
+            "Globo Helio",
+            "Globo con Helio"
+        ],
+        "red-card": [
+            "Tarjeta Roja"
+        ],
+        "binding-band": [
+            "Banda Atadura"
+        ],
+        "eject-button": [
+            "Botón Escape",
+            "Botón de Escape"
+        ],
+        "normal-gem": [
+            "Gema Normal"
+        ],
+        "weakness-policy": [
+            "Seguro de Debilidad"
+        ],
+        "assault-vest": [
+            "Chaleco Asalto"
+        ],
+        "gengarite": [
+            "Gengarita"
+        ],
+        "gardevoirite": [
+            "Gardevoirita"
+        ],
+        "ampharosite": [
+            "Ampharosita"
+        ],
+        "venusaurite": [
+            "Venusaurita"
+        ],
+        "charizardite-x": [
+            "Charizardita X"
+        ],
+        "blastoisinite": [
+            "Blastoisita"
+        ],
+        "blazikenite": [
+            "Blazikenita"
+        ],
+        "medichamite": [
+            "Medichamita"
+        ],
+        "houndoominite": [
+            "Houndoomita"
+        ],
+        "aggronite": [
+            "Aggronita"
+        ],
+        "banettite": [
+            "Banettita"
+        ],
+        "tyranitarite": [
+            "Tyranitarita"
+        ],
+        "scizorite": [
+            "Scizorita"
+        ],
+        "pinsirite": [
+            "Pinsirita"
+        ],
+        "aerodactylite": [
+            "Aerodactylita"
+        ],
+        "lucarionite": [
+            "Lucarita"
+        ],
+        "abomasite": [
+            "Abomasnowita"
+        ],
+        "kangaskhanite": [
+            "Kangaskhanita"
+        ],
+        "gyaradosite": [
+            "Gyaradosita"
+        ],
+        "absolite": [
+            "Absolita"
+        ],
+        "charizardite-y": [
+            "Charizardita Y"
+        ],
+        "alakazite": [
+            "Alakazamita"
+        ],
+        "heracronite": [
+            "Heracrossita"
+        ],
+        "mawilite": [
+            "Mawilita"
+        ],
+        "manectite": [
+            "Manectricita"
+        ],
+        "garchompite": [
+            "Garchompita"
+        ],
+        "latiasite": [
+            "Latiasita"
+        ],
+        "latiosite": [
+            "Latiosita"
+        ],
+        "roseli-berry": [
+            "Baya Hibis"
+        ],
+        "swampertite": [
+            "Swampertita"
+        ],
+        "sceptilite": [
+            "Sceptilita"
+        ],
+        "sablenite": [
+            "Sableynita"
+        ],
+        "altarianite": [
+            "Altarianita"
+        ],
+        "galladite": [
+            "Galladita"
+        ],
+        "audinite": [
+            "Audinita"
+        ],
+        "metagrossite": [
+            "Metagrossita"
+        ],
+        "sharpedonite": [
+            "Sharpedonita"
+        ],
+        "slowbronite": [
+            "Slowbronita"
+        ],
+        "steelixite": [
+            "Steelixita"
+        ],
+        "pidgeotite": [
+            "Pidgeotita"
+        ],
+        "glalitite": [
+            "Glalita"
+        ],
+        "cameruptite": [
+            "Cameruptita"
+        ],
+        "lopunnite": [
+            "Lopunnita"
+        ],
+        "salamencite": [
+            "Salamencita"
+        ],
+        "beedrillite": [
+            "Beedrillita"
+        ],
+        "adrenaline-orb": [
+            "Nerviosfera",
+            "Nervioesfera"
+        ],
+        "terrain-extender": [
+            "Cubresuelos",
+            "bote de Cubresuelos",
+            "lata de Cubresuelos"
+        ],
+        "electric-seed": [
+            "Semilla Electro"
+        ],
+        "psychic-seed": [
+            "Semilla Psique"
+        ],
+        "misty-seed": [
+            "Semilla Bruma"
+        ],
+        "grassy-seed": [
+            "Semilla Hierba",
+            "Semilla Césped"
+        ],
+        "mirror-herb": [
+            "Hierba Copia"
+        ],
+        "fairy-feather": [
+            "Pluma Feérica"
+        ],
+        "clefablite": [
+            "Clefablita"
+        ],
+        "victreebelite": [
+            "Victreebelita"
+        ],
+        "starminite": [
+            "Starmita"
+        ],
+        "dragoninite": [
+            "Dragonitita"
+        ],
+        "meganiumite": [
+            "Meganiumita"
+        ],
+        "feraligite": [
+            "Feraligatrita"
+        ],
+        "skarmorite": [
+            "Skarmorita"
+        ],
+        "froslassite": [
+            "Froslassita"
+        ],
+        "heatranite": [
+            "Heatranita"
+        ],
+        "emboarite": [
+            "Emboarita"
+        ],
+        "excadrite": [
+            "Excadrillita"
+        ],
+        "scolipite": [
+            "Scolipedita"
+        ],
+        "scraftinite": [
+            "Scraftita"
+        ],
+        "eelektrossite": [
+            "Eelektrossita"
+        ],
+        "chandelurite": [
+            "Chandelurita"
+        ],
+        "chesnaughtite": [
+            "Chesnaughtita"
+        ],
+        "delphoxite": [
+            "Delphoxita"
+        ],
+        "greninjite": [
+            "Greninjanita"
+        ],
+        "pyroarite": [
+            "Pyroarita"
+        ],
+        "floettite": [
+            "Floettita"
+        ],
+        "malamarite": [
+            "Malamarita"
+        ],
+        "barbaracite": [
+            "Barbaraclita"
+        ],
+        "dragalgite": [
+            "Dragalgita"
+        ],
+        "hawluchanite": [
+            "Hawluchanita"
+        ],
+        "drampanite": [
+            "Drampanita"
+        ],
+        "falinksite": [
+            "Falinksita"
+        ],
+        "raichunite-x": [
+            "Raichunita X"
+        ],
+        "raichunite-y": [
+            "Raichunita Y"
+        ],
+        "chimechite": [
+            "Chimechita"
+        ],
+        "absolite-z": [
+            "Absolita Z"
+        ],
+        "staraptite": [
+            "Staraptorita"
+        ],
+        "garchompite-z": [
+            "Garchompita Z"
+        ],
+        "lucarionite-z": [
+            "Lucarita Z"
+        ],
+        "golurkite": [
+            "Golurkita"
+        ],
+        "meowsticite": [
+            "Meowsticita"
+        ],
+        "crabominite": [
+            "Crabominablita"
+        ],
+        "golisopite": [
+            "Golisopodita"
+        ],
+        "scovillainite": [
+            "Scovillainita"
+        ],
+        "baxcalibrite": [
+            "Baxcaliburita"
+        ],
+        "tatsugirinite": [
+            "Tatsugirita"
+        ],
+        "glimmoranite": [
+            "Glimmoranita"
+        ],
+        "omni-ring": [
+            "Omniaro"
+        ]
+    },
+    "fra": {
+        "cheri-berry": [
+            "Baie Ceriz"
+        ],
+        "chesto-berry": [
+            "Baie Maron"
+        ],
+        "pecha-berry": [
+            "Baie Pêcha"
+        ],
+        "rawst-berry": [
+            "Baie Fraive"
+        ],
+        "aspear-berry": [
+            "Baie Willia"
+        ],
+        "leppa-berry": [
+            "Baie Mepo"
+        ],
+        "oran-berry": [
+            "Baie Oran"
+        ],
+        "persim-berry": [
+            "Baie Kika"
+        ],
+        "lum-berry": [
+            "Baie Prine"
+        ],
+        "sitrus-berry": [
+            "Baie Sitrus"
+        ],
+        "occa-berry": [
+            "Baie Chocco"
+        ],
+        "passho-berry": [
+            "Baie Pocpoc"
+        ],
+        "wacan-berry": [
+            "Baie Parma"
+        ],
+        "rindo-berry": [
+            "Baie Ratam"
+        ],
+        "yache-berry": [
+            "Baie Nanone"
+        ],
+        "chople-berry": [
+            "Baie Pomroz"
+        ],
+        "kebia-berry": [
+            "Baie Kébia"
+        ],
+        "shuca-berry": [
+            "Baie Jouca"
+        ],
+        "coba-berry": [
+            "Baie Cobaba"
+        ],
+        "payapa-berry": [
+            "Baie Yapap"
+        ],
+        "tanga-berry": [
+            "Baie Panga"
+        ],
+        "charti-berry": [
+            "Baie Charti"
+        ],
+        "kasib-berry": [
+            "Baie Sédra"
+        ],
+        "haban-berry": [
+            "Baie Fraigo"
+        ],
+        "colbur-berry": [
+            "Baie Lampou"
+        ],
+        "babiri-berry": [
+            "Baie Babiri"
+        ],
+        "chilan-berry": [
+            "Baie Zalis"
+        ],
+        "bright-powder": [
+            "Poudre Claire",
+            "sac de Poudre Claire"
+        ],
+        "white-herb": [
+            "Herbe Blanche",
+            "feuille d’Herbe Blanche"
+        ],
+        "quick-claw": [
+            "Vive Griffe"
+        ],
+        "mental-herb": [
+            "Herbe Mental",
+            "feuille d’Herbe Mental"
+        ],
+        "choice-band": [
+            "Bandeau Choix"
+        ],
+        "kings-rock": [
+            "Roche Royale"
+        ],
+        "silver-powder": [
+            "Poudre Argentée",
+            "dose de Poudre Argentée"
+        ],
+        "focus-band": [
+            "Bandeau"
+        ],
+        "scope-lens": [
+            "Lentilscope"
+        ],
+        "metal-coat": [
+            "Peau Métal"
+        ],
+        "leftovers": [
+            "Restes",
+            "portion de Restes"
+        ],
+        "light-ball": [
+            "Balle Lumière"
+        ],
+        "soft-sand": [
+            "Sable Doux",
+            "sac de Sable Doux"
+        ],
+        "hard-stone": [
+            "Pierre Dure"
+        ],
+        "miracle-seed": [
+            "Graine Miracle"
+        ],
+        "black-glasses": [
+            "Lunettes Noires",
+            "paire de Lunettes Noires"
+        ],
+        "black-belt": [
+            "Ceinture Noire"
+        ],
+        "magnet": [
+            "Aimant"
+        ],
+        "mystic-water": [
+            "Eau Mystique"
+        ],
+        "sharp-beak": [
+            "Bec Pointu"
+        ],
+        "poison-barb": [
+            "Pic Venin"
+        ],
+        "never-melt-ice": [
+            "Glace Éternelle",
+            "éclat de Glace Éternelle"
+        ],
+        "spell-tag": [
+            "Rune Sort"
+        ],
+        "twisted-spoon": [
+            "Cuillère Tordue"
+        ],
+        "charcoal": [
+            "Charbon",
+            "morceau de Charbon"
+        ],
+        "dragon-fang": [
+            "Croc Dragon"
+        ],
+        "silk-scarf": [
+            "Mouchoir Soie"
+        ],
+        "shell-bell": [
+            "Grelot Coque"
+        ],
+        "leek": [
+            "Poireau"
+        ],
+        "wide-lens": [
+            "Loupe"
+        ],
+        "muscle-band": [
+            "Bandeau Muscle"
+        ],
+        "wise-glasses": [
+            "Lunettes Sages",
+            "paire de Lunettes Sages"
+        ],
+        "expert-belt": [
+            "Ceinture Pro"
+        ],
+        "light-clay": [
+            "Lumargile",
+            "amas de Lumargile"
+        ],
+        "life-orb": [
+            "Orbe Vie"
+        ],
+        "toxic-orb": [
+            "Orbe Toxique"
+        ],
+        "flame-orb": [
+            "Orbe Flamme"
+        ],
+        "focus-sash": [
+            "Ceinture Force"
+        ],
+        "zoom-lens": [
+            "Lentille Zoom"
+        ],
+        "metronome": [
+            "Métronome"
+        ],
+        "iron-ball": [
+            "Balle Fer"
+        ],
+        "icy-rock": [
+            "Roche Glace"
+        ],
+        "smooth-rock": [
+            "Roche Lisse"
+        ],
+        "heat-rock": [
+            "Roche Chaude"
+        ],
+        "damp-rock": [
+            "Roche Humide"
+        ],
+        "choice-scarf": [
+            "Mouchoir Choix"
+        ],
+        "shed-shell": [
+            "Carapace Mue"
+        ],
+        "big-root": [
+            "Grosse Racine"
+        ],
+        "choice-specs": [
+            "Lunettes Choix",
+            "paire de Lunettes Choix"
+        ],
+        "rocky-helmet": [
+            "Casque Brut"
+        ],
+        "air-balloon": [
+            "Ballon"
+        ],
+        "red-card": [
+            "Carton Rouge"
+        ],
+        "binding-band": [
+            "Bande Étreinte"
+        ],
+        "eject-button": [
+            "Bouton Fuite"
+        ],
+        "normal-gem": [
+            "Joyau Normal"
+        ],
+        "weakness-policy": [
+            "Vulné-Assurance"
+        ],
+        "assault-vest": [
+            "Veste de Combat"
+        ],
+        "gengarite": [
+            "Ectoplasmite"
+        ],
+        "gardevoirite": [
+            "Gardevoirite"
+        ],
+        "ampharosite": [
+            "Pharampite"
+        ],
+        "venusaurite": [
+            "Florizarrite"
+        ],
+        "charizardite-x": [
+            "Dracaufite X"
+        ],
+        "blastoisinite": [
+            "Tortankite"
+        ],
+        "blazikenite": [
+            "Braségalite"
+        ],
+        "medichamite": [
+            "Charminite"
+        ],
+        "houndoominite": [
+            "Démolossite"
+        ],
+        "aggronite": [
+            "Galekingite"
+        ],
+        "banettite": [
+            "Branettite"
+        ],
+        "tyranitarite": [
+            "Tyranocivite"
+        ],
+        "scizorite": [
+            "Cizayoxite"
+        ],
+        "pinsirite": [
+            "Scarabruite"
+        ],
+        "aerodactylite": [
+            "Ptéraïte"
+        ],
+        "lucarionite": [
+            "Lucarite"
+        ],
+        "abomasite": [
+            "Blizzarite"
+        ],
+        "kangaskhanite": [
+            "Kangourexite"
+        ],
+        "gyaradosite": [
+            "Léviatorite"
+        ],
+        "absolite": [
+            "Absolite"
+        ],
+        "charizardite-y": [
+            "Dracaufite Y"
+        ],
+        "alakazite": [
+            "Alakazamite"
+        ],
+        "heracronite": [
+            "Scarhinoïte"
+        ],
+        "mawilite": [
+            "Mysdibulite"
+        ],
+        "manectite": [
+            "Élecsprintite"
+        ],
+        "garchompite": [
+            "Carchacrokite"
+        ],
+        "latiasite": [
+            "Latiasite"
+        ],
+        "latiosite": [
+            "Latiosite"
+        ],
+        "roseli-berry": [
+            "Baie Selro"
+        ],
+        "swampertite": [
+            "Laggronite"
+        ],
+        "sceptilite": [
+            "Jungkite"
+        ],
+        "sablenite": [
+            "Ténéfixite"
+        ],
+        "altarianite": [
+            "Altarite"
+        ],
+        "galladite": [
+            "Gallamite"
+        ],
+        "audinite": [
+            "Nanméouïte"
+        ],
+        "metagrossite": [
+            "Métalossite"
+        ],
+        "sharpedonite": [
+            "Sharpedite"
+        ],
+        "slowbronite": [
+            "Flagadossite"
+        ],
+        "steelixite": [
+            "Steelixite"
+        ],
+        "pidgeotite": [
+            "Roucarnagite"
+        ],
+        "glalitite": [
+            "Oniglalite"
+        ],
+        "cameruptite": [
+            "Caméruptite"
+        ],
+        "lopunnite": [
+            "Lockpinite"
+        ],
+        "salamencite": [
+            "Drattakite"
+        ],
+        "beedrillite": [
+            "Dardargnite"
+        ],
+        "adrenaline-orb": [
+            "Orbe Frousse"
+        ],
+        "terrain-extender": [
+            "Champ’Duit"
+        ],
+        "electric-seed": [
+            "Graine Électrik"
+        ],
+        "psychic-seed": [
+            "Graine Psychique"
+        ],
+        "misty-seed": [
+            "Graine Brume"
+        ],
+        "grassy-seed": [
+            "Graine Herbe"
+        ],
+        "mirror-herb": [
+            "Feuille Copieuse"
+        ],
+        "fairy-feather": [
+            "Plume Enchantée"
+        ],
+        "clefablite": [
+            "Mélodelfite"
+        ],
+        "victreebelite": [
+            "Empiflorite"
+        ],
+        "starminite": [
+            "Starossite"
+        ],
+        "dragoninite": [
+            "Dracolossite"
+        ],
+        "meganiumite": [
+            "Méganiumite"
+        ],
+        "feraligite": [
+            "Aligatueurite"
+        ],
+        "skarmorite": [
+            "Airmurite"
+        ],
+        "froslassite": [
+            "Momartikite"
+        ],
+        "heatranite": [
+            "Heatranite"
+        ],
+        "emboarite": [
+            "Roitiflamite"
+        ],
+        "excadrite": [
+            "Minotaupite"
+        ],
+        "scolipite": [
+            "Brutapodite"
+        ],
+        "scraftinite": [
+            "Baggaïdite"
+        ],
+        "eelektrossite": [
+            "Ohmassacrite"
+        ],
+        "chandelurite": [
+            "Lugulabrite"
+        ],
+        "chesnaughtite": [
+            "Blindépiquite"
+        ],
+        "delphoxite": [
+            "Goupelinite"
+        ],
+        "greninjite": [
+            "Amphinolite"
+        ],
+        "pyroarite": [
+            "Néméliosite"
+        ],
+        "floettite": [
+            "Floettite"
+        ],
+        "malamarite": [
+            "Sepiatrocite"
+        ],
+        "barbaracite": [
+            "Golgopathite"
+        ],
+        "dragalgite": [
+            "Kravarekite"
+        ],
+        "hawluchanite": [
+            "Brutalibrite"
+        ],
+        "drampanite": [
+            "Draïeulite"
+        ],
+        "falinksite": [
+            "Hexadronite"
+        ],
+        "raichunite-x": [
+            "Raichuïte X"
+        ],
+        "raichunite-y": [
+            "Raichuïte Y"
+        ],
+        "chimechite": [
+            "Éokite"
+        ],
+        "absolite-z": [
+            "Absolite Z"
+        ],
+        "staraptite": [
+            "Étouraptorite"
+        ],
+        "garchompite-z": [
+            "Carchacrokite Z"
+        ],
+        "lucarionite-z": [
+            "Lucarite Z"
+        ],
+        "golurkite": [
+            "Golemastokite"
+        ],
+        "meowsticite": [
+            "Mistigrixite"
+        ],
+        "crabominite": [
+            "Crabominablite"
+        ],
+        "golisopite": [
+            "Sarmuraïte"
+        ],
+        "scovillainite": [
+            "Scovilainite"
+        ],
+        "baxcalibrite": [
+            "Glaivodite"
+        ],
+        "tatsugirinite": [
+            "Nigirigonite"
+        ],
+        "glimmoranite": [
+            "Floréclatite"
+        ],
+        "omni-ring": [
+            "Omni-Anneau"
+        ]
+    },
+    "deu": {
+        "cheri-berry": [
+            "Amrenabeere"
+        ],
+        "chesto-berry": [
+            "Maronbeere"
+        ],
+        "pecha-berry": [
+            "Pirsifbeere"
+        ],
+        "rawst-berry": [
+            "Fragiabeere"
+        ],
+        "aspear-berry": [
+            "Wilbirbeere"
+        ],
+        "leppa-berry": [
+            "Jonagobeere"
+        ],
+        "oran-berry": [
+            "Sinelbeere"
+        ],
+        "persim-berry": [
+            "Persimbeere"
+        ],
+        "lum-berry": [
+            "Prunusbeere"
+        ],
+        "sitrus-berry": [
+            "Tsitrubeere"
+        ],
+        "occa-berry": [
+            "Koakobeere"
+        ],
+        "passho-berry": [
+            "Foepasbeere"
+        ],
+        "wacan-berry": [
+            "Kerzalbeere"
+        ],
+        "rindo-berry": [
+            "Grindobeere"
+        ],
+        "yache-berry": [
+            "Kiroyabeere"
+        ],
+        "chople-berry": [
+            "Rospelbeere"
+        ],
+        "kebia-berry": [
+            "Grarzbeere"
+        ],
+        "shuca-berry": [
+            "Schukebeere"
+        ],
+        "coba-berry": [
+            "Kobabeere"
+        ],
+        "payapa-berry": [
+            "Pyapabeere"
+        ],
+        "tanga-berry": [
+            "Tanigabeere"
+        ],
+        "charti-berry": [
+            "Chiaribeere"
+        ],
+        "kasib-berry": [
+            "Zitarzbeere"
+        ],
+        "haban-berry": [
+            "Terirobeere"
+        ],
+        "colbur-berry": [
+            "Burleobeere"
+        ],
+        "babiri-berry": [
+            "Babiribeere"
+        ],
+        "chilan-berry": [
+            "Latchibeere"
+        ],
+        "bright-powder": [
+            "Blendpuder",
+            "Säckchen Blendpuder"
+        ],
+        "white-herb": [
+            "Schlohkraut",
+            "Blatt Schlohkraut"
+        ],
+        "quick-claw": [
+            "Flinkklaue"
+        ],
+        "mental-herb": [
+            "Mentalkraut",
+            "Blatt Mentalkraut"
+        ],
+        "choice-band": [
+            "Wahlband"
+        ],
+        "kings-rock": [
+            "King-Stein"
+        ],
+        "silver-powder": [
+            "Silberstaub",
+            "Portion Silberstaub"
+        ],
+        "focus-band": [
+            "Fokusband"
+        ],
+        "scope-lens": [
+            "Scope-Linse"
+        ],
+        "metal-coat": [
+            "Metallmantel"
+        ],
+        "leftovers": [
+            "Überreste",
+            "Portion Überreste"
+        ],
+        "light-ball": [
+            "Kugelblitz"
+        ],
+        "soft-sand": [
+            "Pudersand",
+            "Säckchen Pudersand"
+        ],
+        "hard-stone": [
+            "Granitstein"
+        ],
+        "miracle-seed": [
+            "Wundersaat",
+            "Korn Wundersaat"
+        ],
+        "black-glasses": [
+            "Schattenbrille"
+        ],
+        "black-belt": [
+            "Schwarzgurt"
+        ],
+        "magnet": [
+            "Magnet"
+        ],
+        "mystic-water": [
+            "Zauberwasser",
+            "Phiole Zauberwasser"
+        ],
+        "sharp-beak": [
+            "Spitzer Schnabel"
+        ],
+        "poison-barb": [
+            "Giftstich"
+        ],
+        "never-melt-ice": [
+            "Ewiges Eis",
+            "Stück Ewiges Eis"
+        ],
+        "spell-tag": [
+            "Bannsticker"
+        ],
+        "twisted-spoon": [
+            "Krummlöffel"
+        ],
+        "charcoal": [
+            "Holzkohle",
+            "Stück Holzkohle"
+        ],
+        "dragon-fang": [
+            "Drachenzahn"
+        ],
+        "silk-scarf": [
+            "Seidenschal"
+        ],
+        "shell-bell": [
+            "Muschelglocke"
+        ],
+        "leek": [
+            "Lauchstange"
+        ],
+        "wide-lens": [
+            "Großlinse"
+        ],
+        "muscle-band": [
+            "Muskelband"
+        ],
+        "wise-glasses": [
+            "Schlaubrille"
+        ],
+        "expert-belt": [
+            "Expertengurt"
+        ],
+        "light-clay": [
+            "Lichtlehm",
+            "Klumpen Lichtlehm"
+        ],
+        "life-orb": [
+            "Leben-Orb"
+        ],
+        "toxic-orb": [
+            "Toxik-Orb"
+        ],
+        "flame-orb": [
+            "Heiß-Orb"
+        ],
+        "focus-sash": [
+            "Fokusgurt"
+        ],
+        "zoom-lens": [
+            "Zoomlinse"
+        ],
+        "metronome": [
+            "Metronom"
+        ],
+        "iron-ball": [
+            "Eisenkugel"
+        ],
+        "icy-rock": [
+            "Eisbrocken"
+        ],
+        "smooth-rock": [
+            "Glattbrocken"
+        ],
+        "heat-rock": [
+            "Heißbrocken"
+        ],
+        "damp-rock": [
+            "Nassbrocken"
+        ],
+        "choice-scarf": [
+            "Wahlschal"
+        ],
+        "shed-shell": [
+            "Wechselhülle"
+        ],
+        "big-root": [
+            "Großwurzel"
+        ],
+        "choice-specs": [
+            "Wahlbrille"
+        ],
+        "rocky-helmet": [
+            "Beulenhelm"
+        ],
+        "air-balloon": [
+            "Luftballon"
+        ],
+        "red-card": [
+            "Rote Karte"
+        ],
+        "binding-band": [
+            "Klammerband"
+        ],
+        "eject-button": [
+            "Fluchtknopf"
+        ],
+        "normal-gem": [
+            "Normaljuwel"
+        ],
+        "weakness-policy": [
+            "Schwächenschutz",
+            "Exemplar Schwächenschutz"
+        ],
+        "assault-vest": [
+            "Offensivweste"
+        ],
+        "gengarite": [
+            "Gengarnit"
+        ],
+        "gardevoirite": [
+            "Guardevoirnit"
+        ],
+        "ampharosite": [
+            "Ampharosnit"
+        ],
+        "venusaurite": [
+            "Bisaflornit"
+        ],
+        "charizardite-x": [
+            "Gluraknit X"
+        ],
+        "blastoisinite": [
+            "Turtoknit"
+        ],
+        "blazikenite": [
+            "Lohgocknit"
+        ],
+        "medichamite": [
+            "Meditalisnit"
+        ],
+        "houndoominite": [
+            "Hundemonit"
+        ],
+        "aggronite": [
+            "Stollossnit"
+        ],
+        "banettite": [
+            "Banetteonit"
+        ],
+        "tyranitarite": [
+            "Despotarnit"
+        ],
+        "scizorite": [
+            "Scheroxnit"
+        ],
+        "pinsirite": [
+            "Pinsirnit"
+        ],
+        "aerodactylite": [
+            "Aerodactylonit"
+        ],
+        "lucarionite": [
+            "Lucarionit"
+        ],
+        "abomasite": [
+            "Rexblisarnit"
+        ],
+        "kangaskhanite": [
+            "Kangamanit"
+        ],
+        "gyaradosite": [
+            "Garadosnit"
+        ],
+        "absolite": [
+            "Absolnit"
+        ],
+        "charizardite-y": [
+            "Gluraknit Y"
+        ],
+        "alakazite": [
+            "Simsalanit"
+        ],
+        "heracronite": [
+            "Skarabornit"
+        ],
+        "mawilite": [
+            "Flunkifernit"
+        ],
+        "manectite": [
+            "Voltensonit"
+        ],
+        "garchompite": [
+            "Knakracknit"
+        ],
+        "latiasite": [
+            "Latiasnit"
+        ],
+        "latiosite": [
+            "Latiosnit"
+        ],
+        "roseli-berry": [
+            "Hibisbeere"
+        ],
+        "swampertite": [
+            "Sumpexnit"
+        ],
+        "sceptilite": [
+            "Gewaldronit"
+        ],
+        "sablenite": [
+            "Zobirisnit"
+        ],
+        "altarianite": [
+            "Altarianit"
+        ],
+        "galladite": [
+            "Galagladinit"
+        ],
+        "audinite": [
+            "Ohrdochnit"
+        ],
+        "metagrossite": [
+            "Metagrossnit"
+        ],
+        "sharpedonite": [
+            "Tohaidonit"
+        ],
+        "slowbronite": [
+            "Lahmusnit"
+        ],
+        "steelixite": [
+            "Stahlosnit"
+        ],
+        "pidgeotite": [
+            "Taubossnit"
+        ],
+        "glalitite": [
+            "Firnontornit"
+        ],
+        "cameruptite": [
+            "Cameruptnit"
+        ],
+        "lopunnite": [
+            "Schlapornit"
+        ],
+        "salamencite": [
+            "Brutalandanit"
+        ],
+        "beedrillite": [
+            "Bibornit"
+        ],
+        "adrenaline-orb": [
+            "Zitter-Orb"
+        ],
+        "terrain-extender": [
+            "Feldbeschichtung"
+        ],
+        "electric-seed": [
+            "Elektro-Samen"
+        ],
+        "psychic-seed": [
+            "Psycho-Samen"
+        ],
+        "misty-seed": [
+            "Nebel-Samen"
+        ],
+        "grassy-seed": [
+            "Gras-Samen"
+        ],
+        "mirror-herb": [
+            "Kopierkraut",
+            "Stängel Kopierkraut"
+        ],
+        "fairy-feather": [
+            "Feendaune"
+        ],
+        "clefablite": [
+            "Pixinit"
+        ],
+        "victreebelite": [
+            "Sarzenianit"
+        ],
+        "starminite": [
+            "Starmienit"
+        ],
+        "dragoninite": [
+            "Dragoranit"
+        ],
+        "meganiumite": [
+            "Meganienit"
+        ],
+        "feraligite": [
+            "Impergatornit"
+        ],
+        "skarmorite": [
+            "Panzaeronit"
+        ],
+        "froslassite": [
+            "Frosdedjenit"
+        ],
+        "heatranite": [
+            "Heatranit"
+        ],
+        "emboarite": [
+            "Flambirexonit"
+        ],
+        "excadrite": [
+            "Stalobornit"
+        ],
+        "scolipite": [
+            "Cerapendranit"
+        ],
+        "scraftinite": [
+            "Irokexonit"
+        ],
+        "eelektrossite": [
+            "Zapplarangonit"
+        ],
+        "chandelurite": [
+            "Skelabranit"
+        ],
+        "chesnaughtite": [
+            "Brigaronit"
+        ],
+        "delphoxite": [
+            "Fennexisnit"
+        ],
+        "greninjite": [
+            "Quajutsunit"
+        ],
+        "pyroarite": [
+            "Pyroleonit"
+        ],
+        "floettite": [
+            "Floetteonit"
+        ],
+        "malamarite": [
+            "Calamaneronit"
+        ],
+        "barbaracite": [
+            "Thanathoranit"
+        ],
+        "dragalgite": [
+            "Tandraknit"
+        ],
+        "hawluchanite": [
+            "Resladeronit"
+        ],
+        "drampanite": [
+            "Sen-Longnit"
+        ],
+        "falinksite": [
+            "Legiosnit"
+        ],
+        "raichunite-x": [
+            "Raichunit X"
+        ],
+        "raichunite-y": [
+            "Raichunit Y"
+        ],
+        "chimechite": [
+            "Palimpalimonit"
+        ],
+        "absolite-z": [
+            "Absolnit Z"
+        ],
+        "staraptite": [
+            "Staraptornit"
+        ],
+        "garchompite-z": [
+            "Knakracknit Z"
+        ],
+        "lucarionite-z": [
+            "Lucarionit Z"
+        ],
+        "golurkite": [
+            "Golgantesnit"
+        ],
+        "meowsticite": [
+            "Psiaugonit"
+        ],
+        "crabominite": [
+            "Krawellonit"
+        ],
+        "golisopite": [
+            "Tectassnit"
+        ],
+        "scovillainite": [
+            "Halupenjonit"
+        ],
+        "baxcalibrite": [
+            "Espinodonit"
+        ],
+        "tatsugirinite": [
+            "Nigiraginit"
+        ],
+        "glimmoranite": [
+            "Lumifloranit"
+        ],
+        "omni-ring": [
+            "Omni-Ring"
+        ]
+    },
+    "ita": {
+        "cheri-berry": [
+            "Baccaliegia"
+        ],
+        "chesto-berry": [
+            "Baccastagna"
+        ],
+        "pecha-berry": [
+            "Baccapesca"
+        ],
+        "rawst-berry": [
+            "Baccafrago"
+        ],
+        "aspear-berry": [
+            "Baccaperina"
+        ],
+        "leppa-berry": [
+            "Baccamela"
+        ],
+        "oran-berry": [
+            "Baccarancia"
+        ],
+        "persim-berry": [
+            "Baccaki"
+        ],
+        "lum-berry": [
+            "Baccaprugna"
+        ],
+        "sitrus-berry": [
+            "Baccacedro"
+        ],
+        "occa-berry": [
+            "Baccacao"
+        ],
+        "passho-berry": [
+            "Baccapasflo"
+        ],
+        "wacan-berry": [
+            "Baccaparmen"
+        ],
+        "rindo-berry": [
+            "Baccarindo"
+        ],
+        "yache-berry": [
+            "Baccamoya"
+        ],
+        "chople-berry": [
+            "Baccarosmel"
+        ],
+        "kebia-berry": [
+            "Baccakebia"
+        ],
+        "shuca-berry": [
+            "Baccanaca"
+        ],
+        "coba-berry": [
+            "Baccababa"
+        ],
+        "payapa-berry": [
+            "Baccapayapa"
+        ],
+        "tanga-berry": [
+            "Baccaitan"
+        ],
+        "charti-berry": [
+            "Baccaciofo"
+        ],
+        "kasib-berry": [
+            "Baccacitrus"
+        ],
+        "haban-berry": [
+            "Baccahaban"
+        ],
+        "colbur-berry": [
+            "Baccaxan"
+        ],
+        "babiri-berry": [
+            "Baccababiri"
+        ],
+        "chilan-berry": [
+            "Baccacinlan"
+        ],
+        "bright-powder": [
+            "Luminpolvere",
+            "sacchetto di Luminpolvere"
+        ],
+        "white-herb": [
+            "Erbachiara"
+        ],
+        "quick-claw": [
+            "Rapidartiglio"
+        ],
+        "mental-herb": [
+            "Mentalerba"
+        ],
+        "choice-band": [
+            "Bendascelta"
+        ],
+        "kings-rock": [
+            "Roccia di re"
+        ],
+        "silver-powder": [
+            "Argenpolvere",
+            "mucchietto di Argenpolvere"
+        ],
+        "focus-band": [
+            "Bandana"
+        ],
+        "scope-lens": [
+            "Mirino"
+        ],
+        "metal-coat": [
+            "Metalcopertura"
+        ],
+        "leftovers": [
+            "Avanzi"
+        ],
+        "light-ball": [
+            "Elettropalla"
+        ],
+        "soft-sand": [
+            "Sabbia soffice",
+            "sacchetto di Sabbia soffice"
+        ],
+        "hard-stone": [
+            "Pietradura"
+        ],
+        "miracle-seed": [
+            "Miracolseme"
+        ],
+        "black-glasses": [
+            "Occhialineri",
+            "paio di Occhialineri"
+        ],
+        "black-belt": [
+            "Cintura nera"
+        ],
+        "magnet": [
+            "Calamita"
+        ],
+        "mystic-water": [
+            "Acqua magica",
+            "ciondolo di Acqua magica"
+        ],
+        "sharp-beak": [
+            "Beccaffilato"
+        ],
+        "poison-barb": [
+            "Velenaculeo"
+        ],
+        "never-melt-ice": [
+            "Gelomai"
+        ],
+        "spell-tag": [
+            "Spettrotarga"
+        ],
+        "twisted-spoon": [
+            "Cucchiaio torto"
+        ],
+        "charcoal": [
+            "Carbonella",
+            "pezzo di Carbonella"
+        ],
+        "dragon-fang": [
+            "Dente di drago"
+        ],
+        "silk-scarf": [
+            "Sciarpa seta"
+        ],
+        "shell-bell": [
+            "Conchinella"
+        ],
+        "leek": [
+            "Porro"
+        ],
+        "wide-lens": [
+            "Grandelente"
+        ],
+        "muscle-band": [
+            "Muscolbanda"
+        ],
+        "wise-glasses": [
+            "Saviocchiali",
+            "paio di Saviocchiali"
+        ],
+        "expert-belt": [
+            "Abilcintura"
+        ],
+        "light-clay": [
+            "Creta luce",
+            "pezzo di Creta luce"
+        ],
+        "life-orb": [
+            "Assorbisfera"
+        ],
+        "toxic-orb": [
+            "Tossicsfera"
+        ],
+        "flame-orb": [
+            "Fiammosfera"
+        ],
+        "focus-sash": [
+            "Focalnastro"
+        ],
+        "zoom-lens": [
+            "Zoomlente"
+        ],
+        "metronome": [
+            "Plessimetro"
+        ],
+        "iron-ball": [
+            "Ferropalla"
+        ],
+        "icy-rock": [
+            "Rocciafredda"
+        ],
+        "smooth-rock": [
+            "Roccialiscia"
+        ],
+        "heat-rock": [
+            "Rocciacalda"
+        ],
+        "damp-rock": [
+            "Rocciaumida"
+        ],
+        "choice-scarf": [
+            "Stolascelta"
+        ],
+        "shed-shell": [
+            "Disfoguscio"
+        ],
+        "big-root": [
+            "Granradice"
+        ],
+        "choice-specs": [
+            "Lentiscelta",
+            "paio di Lentiscelta"
+        ],
+        "rocky-helmet": [
+            "Bitorzolelmo"
+        ],
+        "air-balloon": [
+            "Palloncino"
+        ],
+        "red-card": [
+            "Cartelrosso"
+        ],
+        "binding-band": [
+            "Legafascia"
+        ],
+        "eject-button": [
+            "Pulsantefuga"
+        ],
+        "normal-gem": [
+            "Bijounormale"
+        ],
+        "weakness-policy": [
+            "Vulneropolizza"
+        ],
+        "assault-vest": [
+            "Corpetto assalto"
+        ],
+        "gengarite": [
+            "Gengarite"
+        ],
+        "gardevoirite": [
+            "Gardevoirite"
+        ],
+        "ampharosite": [
+            "Ampharosite"
+        ],
+        "venusaurite": [
+            "Venusaurite"
+        ],
+        "charizardite-x": [
+            "Charizardite X"
+        ],
+        "blastoisinite": [
+            "Blastoisite"
+        ],
+        "blazikenite": [
+            "Blazikenite"
+        ],
+        "medichamite": [
+            "Medichamite"
+        ],
+        "houndoominite": [
+            "Houndoomite"
+        ],
+        "aggronite": [
+            "Aggronite"
+        ],
+        "banettite": [
+            "Banettite"
+        ],
+        "tyranitarite": [
+            "Tyranitarite"
+        ],
+        "scizorite": [
+            "Scizorite"
+        ],
+        "pinsirite": [
+            "Pinsirite"
+        ],
+        "aerodactylite": [
+            "Aerodactylite"
+        ],
+        "lucarionite": [
+            "Lucarite"
+        ],
+        "abomasite": [
+            "Abomasnowite"
+        ],
+        "kangaskhanite": [
+            "Kangaskhanite"
+        ],
+        "gyaradosite": [
+            "Gyaradosite"
+        ],
+        "absolite": [
+            "Absolite"
+        ],
+        "charizardite-y": [
+            "Charizardite Y"
+        ],
+        "alakazite": [
+            "Alakazamite"
+        ],
+        "heracronite": [
+            "Heracrossite"
+        ],
+        "mawilite": [
+            "Mawilite"
+        ],
+        "manectite": [
+            "Manectricite"
+        ],
+        "garchompite": [
+            "Garchompite"
+        ],
+        "latiasite": [
+            "Latiasite"
+        ],
+        "latiosite": [
+            "Latiosite"
+        ],
+        "roseli-berry": [
+            "Baccarcadè"
+        ],
+        "swampertite": [
+            "Swampertite"
+        ],
+        "sceptilite": [
+            "Sceptilite"
+        ],
+        "sablenite": [
+            "Sableyite"
+        ],
+        "altarianite": [
+            "Altarite"
+        ],
+        "galladite": [
+            "Galladite"
+        ],
+        "audinite": [
+            "Audinite"
+        ],
+        "metagrossite": [
+            "Metagrossite"
+        ],
+        "sharpedonite": [
+            "Sharpedite"
+        ],
+        "slowbronite": [
+            "Slowbroite"
+        ],
+        "steelixite": [
+            "Steelixite"
+        ],
+        "pidgeotite": [
+            "Pidgeotite"
+        ],
+        "glalitite": [
+            "Glalite"
+        ],
+        "cameruptite": [
+            "Cameruptite"
+        ],
+        "lopunnite": [
+            "Lopunnite"
+        ],
+        "salamencite": [
+            "Salamencite"
+        ],
+        "beedrillite": [
+            "Beedrillite"
+        ],
+        "adrenaline-orb": [
+            "Fifasfera"
+        ],
+        "terrain-extender": [
+            "Fissacampo"
+        ],
+        "electric-seed": [
+            "Elettroseme"
+        ],
+        "psychic-seed": [
+            "Psicoseme"
+        ],
+        "misty-seed": [
+            "Nebbiaseme"
+        ],
+        "grassy-seed": [
+            "Erbaseme"
+        ],
+        "mirror-herb": [
+            "Foglia carbone"
+        ],
+        "fairy-feather": [
+            "Piuma fatata"
+        ],
+        "clefablite": [
+            "Clefablite"
+        ],
+        "victreebelite": [
+            "Victreebelite"
+        ],
+        "starminite": [
+            "Starmite"
+        ],
+        "dragoninite": [
+            "Dragonitite"
+        ],
+        "meganiumite": [
+            "Meganiumite"
+        ],
+        "feraligite": [
+            "Feraligatrite"
+        ],
+        "skarmorite": [
+            "Skarmorite"
+        ],
+        "froslassite": [
+            "Froslassite"
+        ],
+        "heatranite": [
+            "Heatranite"
+        ],
+        "emboarite": [
+            "Emboarite"
+        ],
+        "excadrite": [
+            "Excadrillite"
+        ],
+        "scolipite": [
+            "Scolipedite"
+        ],
+        "scraftinite": [
+            "Scraftite"
+        ],
+        "eelektrossite": [
+            "Eelektrossite"
+        ],
+        "chandelurite": [
+            "Chandelurite"
+        ],
+        "chesnaughtite": [
+            "Chesnaughtite"
+        ],
+        "delphoxite": [
+            "Delphoxite"
+        ],
+        "greninjite": [
+            "Greninjite"
+        ],
+        "pyroarite": [
+            "Pyroarite"
+        ],
+        "floettite": [
+            "Floettite"
+        ],
+        "malamarite": [
+            "Malamarite"
+        ],
+        "barbaracite": [
+            "Barbaraclite"
+        ],
+        "dragalgite": [
+            "Dragalgite"
+        ],
+        "hawluchanite": [
+            "Hawluchite"
+        ],
+        "drampanite": [
+            "Drampite"
+        ],
+        "falinksite": [
+            "Falinksite"
+        ],
+        "raichunite-x": [
+            "Raichuite X"
+        ],
+        "raichunite-y": [
+            "Raichuite Y"
+        ],
+        "chimechite": [
+            "Chimechite"
+        ],
+        "absolite-z": [
+            "Absolite Z"
+        ],
+        "staraptite": [
+            "Staraptorite"
+        ],
+        "garchompite-z": [
+            "Garchompite Z"
+        ],
+        "lucarionite-z": [
+            "Lucarite Z"
+        ],
+        "golurkite": [
+            "Golurkite"
+        ],
+        "meowsticite": [
+            "Meowsticite"
+        ],
+        "crabominite": [
+            "Crabominablite"
+        ],
+        "golisopite": [
+            "Golisopodite"
+        ],
+        "scovillainite": [
+            "Scovillainite"
+        ],
+        "baxcalibrite": [
+            "Baxcaliburite"
+        ],
+        "tatsugirinite": [
+            "Tatsugirite"
+        ],
+        "glimmoranite": [
+            "Glimmorite"
+        ],
+        "omni-ring": [
+            "Omnicerchio"
+        ]
+    },
+    "kor": {
+        "cheri-berry": [
+            "버치열매"
+        ],
+        "chesto-berry": [
+            "유루열매"
+        ],
+        "pecha-berry": [
+            "복슝열매"
+        ],
+        "rawst-berry": [
+            "복분열매"
+        ],
+        "aspear-berry": [
+            "배리열매"
+        ],
+        "leppa-berry": [
+            "과사열매"
+        ],
+        "oran-berry": [
+            "오랭열매"
+        ],
+        "persim-berry": [
+            "시몬열매"
+        ],
+        "lum-berry": [
+            "리샘열매"
+        ],
+        "sitrus-berry": [
+            "자뭉열매"
+        ],
+        "occa-berry": [
+            "오카열매"
+        ],
+        "passho-berry": [
+            "꼬시개열매"
+        ],
+        "wacan-berry": [
+            "초나열매"
+        ],
+        "rindo-berry": [
+            "린드열매"
+        ],
+        "yache-berry": [
+            "플카열매"
+        ],
+        "chople-berry": [
+            "로플열매"
+        ],
+        "kebia-berry": [
+            "으름열매"
+        ],
+        "shuca-berry": [
+            "슈캐열매"
+        ],
+        "coba-berry": [
+            "바코열매"
+        ],
+        "payapa-berry": [
+            "야파열매"
+        ],
+        "tanga-berry": [
+            "리체열매"
+        ],
+        "charti-berry": [
+            "루미열매"
+        ],
+        "kasib-berry": [
+            "수불열매"
+        ],
+        "haban-berry": [
+            "하반열매"
+        ],
+        "colbur-berry": [
+            "마코열매"
+        ],
+        "babiri-berry": [
+            "바리비열매"
+        ],
+        "chilan-berry": [
+            "카리열매"
+        ],
+        "bright-powder": [
+            "반짝가루"
+        ],
+        "white-herb": [
+            "하양허브"
+        ],
+        "quick-claw": [
+            "선제공격손톱"
+        ],
+        "mental-herb": [
+            "멘탈허브"
+        ],
+        "choice-band": [
+            "구애머리띠"
+        ],
+        "kings-rock": [
+            "왕의징표석"
+        ],
+        "silver-powder": [
+            "은빛가루"
+        ],
+        "focus-band": [
+            "기합의머리띠"
+        ],
+        "scope-lens": [
+            "초점렌즈"
+        ],
+        "metal-coat": [
+            "금속코트"
+        ],
+        "leftovers": [
+            "먹다남은음식"
+        ],
+        "light-ball": [
+            "전기구슬"
+        ],
+        "soft-sand": [
+            "부드러운모래"
+        ],
+        "hard-stone": [
+            "딱딱한돌"
+        ],
+        "miracle-seed": [
+            "기적의씨"
+        ],
+        "black-glasses": [
+            "검은안경"
+        ],
+        "black-belt": [
+            "검은띠"
+        ],
+        "magnet": [
+            "자석"
+        ],
+        "mystic-water": [
+            "신비의물방울"
+        ],
+        "sharp-beak": [
+            "예리한부리"
+        ],
+        "poison-barb": [
+            "독바늘"
+        ],
+        "never-melt-ice": [
+            "녹지않는얼음"
+        ],
+        "spell-tag": [
+            "저주의부적"
+        ],
+        "twisted-spoon": [
+            "휘어진스푼"
+        ],
+        "charcoal": [
+            "목탄"
+        ],
+        "dragon-fang": [
+            "용의이빨"
+        ],
+        "silk-scarf": [
+            "실크스카프"
+        ],
+        "shell-bell": [
+            "조개껍질방울"
+        ],
+        "leek": [
+            "대파"
+        ],
+        "wide-lens": [
+            "광각렌즈"
+        ],
+        "muscle-band": [
+            "힘의머리띠"
+        ],
+        "wise-glasses": [
+            "박식안경"
+        ],
+        "expert-belt": [
+            "달인의띠"
+        ],
+        "light-clay": [
+            "빛의점토"
+        ],
+        "life-orb": [
+            "생명의구슬"
+        ],
+        "toxic-orb": [
+            "맹독구슬"
+        ],
+        "flame-orb": [
+            "화염구슬"
+        ],
+        "focus-sash": [
+            "기합의띠"
+        ],
+        "zoom-lens": [
+            "포커스렌즈"
+        ],
+        "metronome": [
+            "메트로놈"
+        ],
+        "iron-ball": [
+            "검은철구"
+        ],
+        "icy-rock": [
+            "차가운바위"
+        ],
+        "smooth-rock": [
+            "보송보송바위"
+        ],
+        "heat-rock": [
+            "뜨거운바위"
+        ],
+        "damp-rock": [
+            "축축한바위"
+        ],
+        "choice-scarf": [
+            "구애스카프"
+        ],
+        "shed-shell": [
+            "아름다운허물"
+        ],
+        "big-root": [
+            "큰뿌리"
+        ],
+        "choice-specs": [
+            "구애안경"
+        ],
+        "rocky-helmet": [
+            "울퉁불퉁멧"
+        ],
+        "air-balloon": [
+            "풍선"
+        ],
+        "red-card": [
+            "레드카드"
+        ],
+        "binding-band": [
+            "조임밴드"
+        ],
+        "eject-button": [
+            "탈출버튼"
+        ],
+        "normal-gem": [
+            "노말주얼"
+        ],
+        "weakness-policy": [
+            "약점보험"
+        ],
+        "assault-vest": [
+            "돌격조끼"
+        ],
+        "gengarite": [
+            "팬텀나이트"
+        ],
+        "gardevoirite": [
+            "가디안나이트"
+        ],
+        "ampharosite": [
+            "전룡나이트"
+        ],
+        "venusaurite": [
+            "이상해꽃나이트"
+        ],
+        "charizardite-x": [
+            "리자몽나이트X"
+        ],
+        "blastoisinite": [
+            "거북왕나이트"
+        ],
+        "blazikenite": [
+            "번치코나이트"
+        ],
+        "medichamite": [
+            "요가램나이트"
+        ],
+        "houndoominite": [
+            "헬가나이트"
+        ],
+        "aggronite": [
+            "보스로라나이트"
+        ],
+        "banettite": [
+            "다크펫나이트"
+        ],
+        "tyranitarite": [
+            "마기라스나이트"
+        ],
+        "scizorite": [
+            "핫삼나이트"
+        ],
+        "pinsirite": [
+            "쁘사이저나이트"
+        ],
+        "aerodactylite": [
+            "프테라나이트"
+        ],
+        "lucarionite": [
+            "루카리오나이트"
+        ],
+        "abomasite": [
+            "눈설왕나이트"
+        ],
+        "kangaskhanite": [
+            "캥카나이트"
+        ],
+        "gyaradosite": [
+            "갸라도스나이트"
+        ],
+        "absolite": [
+            "앱솔나이트"
+        ],
+        "charizardite-y": [
+            "리자몽나이트Y"
+        ],
+        "alakazite": [
+            "후디나이트"
+        ],
+        "heracronite": [
+            "헤라크로스나이트"
+        ],
+        "mawilite": [
+            "입치트나이트"
+        ],
+        "manectite": [
+            "썬더볼트나이트"
+        ],
+        "garchompite": [
+            "한카리아스나이트"
+        ],
+        "latiasite": [
+            "라티아스나이트"
+        ],
+        "latiosite": [
+            "라티오스나이트"
+        ],
+        "roseli-berry": [
+            "로셀열매"
+        ],
+        "swampertite": [
+            "대짱이나이트"
+        ],
+        "sceptilite": [
+            "나무킹나이트"
+        ],
+        "sablenite": [
+            "깜까미나이트"
+        ],
+        "altarianite": [
+            "파비코리나이트"
+        ],
+        "galladite": [
+            "엘레이드나이트"
+        ],
+        "audinite": [
+            "다부니나이트"
+        ],
+        "metagrossite": [
+            "메타그로스나이트"
+        ],
+        "sharpedonite": [
+            "샤크니아나이트"
+        ],
+        "slowbronite": [
+            "야도란나이트"
+        ],
+        "steelixite": [
+            "강철톤나이트"
+        ],
+        "pidgeotite": [
+            "피죤투나이트"
+        ],
+        "glalitite": [
+            "얼음귀신나이트"
+        ],
+        "cameruptite": [
+            "폭타나이트"
+        ],
+        "lopunnite": [
+            "이어롭나이트"
+        ],
+        "salamencite": [
+            "보만다나이트"
+        ],
+        "beedrillite": [
+            "독침붕나이트"
+        ],
+        "adrenaline-orb": [
+            "주눅구슬"
+        ],
+        "terrain-extender": [
+            "그라운드코트"
+        ],
+        "electric-seed": [
+            "일렉트릭시드"
+        ],
+        "psychic-seed": [
+            "사이코시드"
+        ],
+        "misty-seed": [
+            "미스트시드"
+        ],
+        "grassy-seed": [
+            "그래스시드"
+        ],
+        "mirror-herb": [
+            "흉내허브"
+        ],
+        "fairy-feather": [
+            "요정의깃털"
+        ],
+        "clefablite": [
+            "픽시나이트"
+        ],
+        "victreebelite": [
+            "우츠보트나이트"
+        ],
+        "starminite": [
+            "아쿠스타나이트"
+        ],
+        "dragoninite": [
+            "망나뇽나이트"
+        ],
+        "meganiumite": [
+            "메가니움나이트"
+        ],
+        "feraligite": [
+            "장크로다일나이트"
+        ],
+        "skarmorite": [
+            "무장조나이트"
+        ],
+        "froslassite": [
+            "눈여아나이트"
+        ],
+        "heatranite": [
+            "히드런나이트"
+        ],
+        "emboarite": [
+            "염무왕나이트"
+        ],
+        "excadrite": [
+            "몰드류나이트"
+        ],
+        "scolipite": [
+            "펜드라나이트"
+        ],
+        "scraftinite": [
+            "곤율거니나이트"
+        ],
+        "eelektrossite": [
+            "저리더프나이트"
+        ],
+        "chandelurite": [
+            "샹델라나이트"
+        ],
+        "chesnaughtite": [
+            "브리가론나이트"
+        ],
+        "delphoxite": [
+            "마폭시나이트"
+        ],
+        "greninjite": [
+            "개굴닌자나이트"
+        ],
+        "pyroarite": [
+            "화염레오나이트"
+        ],
+        "floettite": [
+            "플라엣테나이트"
+        ],
+        "malamarite": [
+            "칼라마네로나이트"
+        ],
+        "barbaracite": [
+            "거북손데스나이트"
+        ],
+        "dragalgite": [
+            "드래캄나이트"
+        ],
+        "hawluchanite": [
+            "루차불나이트"
+        ],
+        "drampanite": [
+            "할비롱나이트"
+        ],
+        "falinksite": [
+            "대여르나이트"
+        ],
+        "raichunite-x": [
+            "라이츄나이트X"
+        ],
+        "raichunite-y": [
+            "라이츄나이트Y"
+        ],
+        "chimechite": [
+            "치렁나이트"
+        ],
+        "absolite-z": [
+            "앱솔나이트Z"
+        ],
+        "staraptite": [
+            "찌르호크나이트"
+        ],
+        "garchompite-z": [
+            "한카리아스나이트Z"
+        ],
+        "lucarionite-z": [
+            "루카리오나이트Z"
+        ],
+        "golurkite": [
+            "골루그나이트"
+        ],
+        "meowsticite": [
+            "냐오닉스나이트"
+        ],
+        "crabominite": [
+            "모단단게나이트"
+        ],
+        "golisopite": [
+            "갑주무사나이트"
+        ],
+        "scovillainite": [
+            "스코빌런나이트"
+        ],
+        "baxcalibrite": [
+            "드닐레이브나이트"
+        ],
+        "tatsugirinite": [
+            "싸리용나이트"
+        ],
+        "glimmoranite": [
+            "킬라플로르나이트"
+        ],
+        "omni-ring": [
+            "모두링"
+        ]
+    },
+    "chi_sim": {
+        "cheri-berry": [
+            "樱子果"
+        ],
+        "chesto-berry": [
+            "零余果"
+        ],
+        "pecha-berry": [
+            "桃桃果"
+        ],
+        "rawst-berry": [
+            "莓莓果"
+        ],
+        "aspear-berry": [
+            "利木果"
+        ],
+        "leppa-berry": [
+            "苹野果"
+        ],
+        "oran-berry": [
+            "橙橙果"
+        ],
+        "persim-berry": [
+            "柿仔果"
+        ],
+        "lum-berry": [
+            "木子果"
+        ],
+        "sitrus-berry": [
+            "文柚果"
+        ],
+        "occa-berry": [
+            "巧可果"
+        ],
+        "passho-berry": [
+            "千香果"
+        ],
+        "wacan-berry": [
+            "烛木果"
+        ],
+        "rindo-berry": [
+            "罗子果"
+        ],
+        "yache-berry": [
+            "番荔果"
+        ],
+        "chople-berry": [
+            "莲蒲果"
+        ],
+        "kebia-berry": [
+            "通通果"
+        ],
+        "shuca-berry": [
+            "腰木果"
+        ],
+        "coba-berry": [
+            "棱瓜果"
+        ],
+        "payapa-berry": [
+            "福禄果"
+        ],
+        "tanga-berry": [
+            "扁樱果"
+        ],
+        "charti-berry": [
+            "草蚕果"
+        ],
+        "kasib-berry": [
+            "佛柑果"
+        ],
+        "haban-berry": [
+            "莓榴果"
+        ],
+        "colbur-berry": [
+            "刺耳果"
+        ],
+        "babiri-berry": [
+            "霹霹果"
+        ],
+        "chilan-berry": [
+            "灯浆果"
+        ],
+        "bright-powder": [
+            "光粉"
+        ],
+        "white-herb": [
+            "白色香草"
+        ],
+        "quick-claw": [
+            "先制之爪"
+        ],
+        "mental-herb": [
+            "心灵香草"
+        ],
+        "choice-band": [
+            "讲究头带"
+        ],
+        "kings-rock": [
+            "王者之证"
+        ],
+        "silver-powder": [
+            "银粉"
+        ],
+        "focus-band": [
+            "气势头带"
+        ],
+        "scope-lens": [
+            "焦点镜"
+        ],
+        "metal-coat": [
+            "金属膜"
+        ],
+        "leftovers": [
+            "吃剩的东西"
+        ],
+        "light-ball": [
+            "电气球"
+        ],
+        "soft-sand": [
+            "柔软沙子"
+        ],
+        "hard-stone": [
+            "硬石头"
+        ],
+        "miracle-seed": [
+            "奇迹种子"
+        ],
+        "black-glasses": [
+            "黑色眼镜"
+        ],
+        "black-belt": [
+            "黑带"
+        ],
+        "magnet": [
+            "磁铁"
+        ],
+        "mystic-water": [
+            "神秘水滴"
+        ],
+        "sharp-beak": [
+            "锐利鸟嘴"
+        ],
+        "poison-barb": [
+            "毒针"
+        ],
+        "never-melt-ice": [
+            "不融冰"
+        ],
+        "spell-tag": [
+            "咒术之符"
+        ],
+        "twisted-spoon": [
+            "弯曲的汤匙"
+        ],
+        "charcoal": [
+            "木炭"
+        ],
+        "dragon-fang": [
+            "龙之牙"
+        ],
+        "silk-scarf": [
+            "丝绸围巾"
+        ],
+        "shell-bell": [
+            "贝壳之铃"
+        ],
+        "leek": [
+            "大葱"
+        ],
+        "wide-lens": [
+            "广角镜"
+        ],
+        "muscle-band": [
+            "力量头带"
+        ],
+        "wise-glasses": [
+            "博识眼镜"
+        ],
+        "expert-belt": [
+            "达人带"
+        ],
+        "light-clay": [
+            "光之黏土"
+        ],
+        "life-orb": [
+            "生命宝珠"
+        ],
+        "toxic-orb": [
+            "剧毒宝珠"
+        ],
+        "flame-orb": [
+            "火焰宝珠"
+        ],
+        "focus-sash": [
+            "气势披带"
+        ],
+        "zoom-lens": [
+            "对焦镜"
+        ],
+        "metronome": [
+            "节拍器"
+        ],
+        "iron-ball": [
+            "黑色铁球"
+        ],
+        "icy-rock": [
+            "冰冷岩石"
+        ],
+        "smooth-rock": [
+            "沙沙岩石"
+        ],
+        "heat-rock": [
+            "炽热岩石"
+        ],
+        "damp-rock": [
+            "潮湿岩石"
+        ],
+        "choice-scarf": [
+            "讲究围巾"
+        ],
+        "shed-shell": [
+            "美丽空壳"
+        ],
+        "big-root": [
+            "大根茎"
+        ],
+        "choice-specs": [
+            "讲究眼镜"
+        ],
+        "rocky-helmet": [
+            "凸凸头盔"
+        ],
+        "air-balloon": [
+            "气球"
+        ],
+        "red-card": [
+            "红牌"
+        ],
+        "binding-band": [
+            "紧绑束带"
+        ],
+        "eject-button": [
+            "逃脱按键"
+        ],
+        "normal-gem": [
+            "一般宝石"
+        ],
+        "weakness-policy": [
+            "弱点保险"
+        ],
+        "assault-vest": [
+            "突击背心"
+        ],
+        "gengarite": [
+            "耿鬼进化石"
+        ],
+        "gardevoirite": [
+            "沙奈朵进化石"
+        ],
+        "ampharosite": [
+            "电龙进化石"
+        ],
+        "venusaurite": [
+            "妙蛙花进化石"
+        ],
+        "charizardite-x": [
+            "喷火龙进化石Ｘ"
+        ],
+        "blastoisinite": [
+            "水箭龟进化石"
+        ],
+        "blazikenite": [
+            "火焰鸡进化石"
+        ],
+        "medichamite": [
+            "恰雷姆进化石"
+        ],
+        "houndoominite": [
+            "黑鲁加进化石"
+        ],
+        "aggronite": [
+            "波士可多拉进化石"
+        ],
+        "banettite": [
+            "诅咒娃娃进化石"
+        ],
+        "tyranitarite": [
+            "班基拉斯进化石"
+        ],
+        "scizorite": [
+            "巨钳螳螂进化石"
+        ],
+        "pinsirite": [
+            "凯罗斯进化石"
+        ],
+        "aerodactylite": [
+            "化石翼龙进化石"
+        ],
+        "lucarionite": [
+            "路卡利欧进化石"
+        ],
+        "abomasite": [
+            "暴雪王进化石"
+        ],
+        "kangaskhanite": [
+            "袋兽进化石"
+        ],
+        "gyaradosite": [
+            "暴鲤龙进化石"
+        ],
+        "absolite": [
+            "阿勃梭鲁进化石"
+        ],
+        "charizardite-y": [
+            "喷火龙进化石Ｙ"
+        ],
+        "alakazite": [
+            "胡地进化石"
+        ],
+        "heracronite": [
+            "赫拉克罗斯进化石"
+        ],
+        "mawilite": [
+            "大嘴娃进化石"
+        ],
+        "manectite": [
+            "雷电兽进化石"
+        ],
+        "garchompite": [
+            "烈咬陆鲨进化石"
+        ],
+        "latiasite": [
+            "拉帝亚斯进化石"
+        ],
+        "latiosite": [
+            "拉帝欧斯进化石"
+        ],
+        "roseli-berry": [
+            "洛玫果"
+        ],
+        "swampertite": [
+            "巨沼怪进化石"
+        ],
+        "sceptilite": [
+            "蜥蜴王进化石"
+        ],
+        "sablenite": [
+            "勾魂眼进化石"
+        ],
+        "altarianite": [
+            "七夕青鸟进化石"
+        ],
+        "galladite": [
+            "艾路雷朵进化石"
+        ],
+        "audinite": [
+            "差不多娃娃进化石"
+        ],
+        "metagrossite": [
+            "巨金怪进化石"
+        ],
+        "sharpedonite": [
+            "巨牙鲨进化石"
+        ],
+        "slowbronite": [
+            "呆壳兽进化石"
+        ],
+        "steelixite": [
+            "大钢蛇进化石"
+        ],
+        "pidgeotite": [
+            "大比鸟进化石"
+        ],
+        "glalitite": [
+            "冰鬼护进化石"
+        ],
+        "cameruptite": [
+            "喷火驼进化石"
+        ],
+        "lopunnite": [
+            "长耳兔进化石"
+        ],
+        "salamencite": [
+            "暴飞龙进化石"
+        ],
+        "beedrillite": [
+            "大针蜂进化石"
+        ],
+        "adrenaline-orb": [
+            "胆怯球"
+        ],
+        "terrain-extender": [
+            "大地膜"
+        ],
+        "electric-seed": [
+            "电气种子"
+        ],
+        "psychic-seed": [
+            "精神种子"
+        ],
+        "misty-seed": [
+            "薄雾种子"
+        ],
+        "grassy-seed": [
+            "青草种子"
+        ],
+        "mirror-herb": [
+            "模仿香草"
+        ],
+        "fairy-feather": [
+            "妖精之羽"
+        ],
+        "clefablite": [
+            "皮可西进化石"
+        ],
+        "victreebelite": [
+            "大食花进化石"
+        ],
+        "starminite": [
+            "宝石海星进化石"
+        ],
+        "dragoninite": [
+            "快龙进化石"
+        ],
+        "meganiumite": [
+            "大竺葵进化石"
+        ],
+        "feraligite": [
+            "大力鳄进化石"
+        ],
+        "skarmorite": [
+            "盔甲鸟进化石"
+        ],
+        "froslassite": [
+            "雪妖女进化石"
+        ],
+        "heatranite": [
+            "席多蓝恩进化石"
+        ],
+        "emboarite": [
+            "炎武王进化石"
+        ],
+        "excadrite": [
+            "龙头地鼠进化石"
+        ],
+        "scolipite": [
+            "蜈蚣王进化石"
+        ],
+        "scraftinite": [
+            "头巾混混进化石"
+        ],
+        "eelektrossite": [
+            "麻麻鳗鱼王进化石"
+        ],
+        "chandelurite": [
+            "水晶灯火灵进化石"
+        ],
+        "chesnaughtite": [
+            "布里卡隆进化石"
+        ],
+        "delphoxite": [
+            "妖火红狐进化石"
+        ],
+        "greninjite": [
+            "甲贺忍蛙进化石"
+        ],
+        "pyroarite": [
+            "火炎狮进化石"
+        ],
+        "floettite": [
+            "花叶蒂进化石"
+        ],
+        "malamarite": [
+            "乌贼王进化石"
+        ],
+        "barbaracite": [
+            "龟足巨铠进化石"
+        ],
+        "dragalgite": [
+            "毒藻龙进化石"
+        ],
+        "hawluchanite": [
+            "摔角鹰人进化石"
+        ],
+        "drampanite": [
+            "老翁龙进化石"
+        ],
+        "falinksite": [
+            "列阵兵进化石"
+        ],
+        "raichunite-x": [
+            "雷丘进化石Ｘ"
+        ],
+        "raichunite-y": [
+            "雷丘进化石Ｙ"
+        ],
+        "chimechite": [
+            "风铃铃进化石"
+        ],
+        "absolite-z": [
+            "阿勃梭鲁进化石Ｚ"
+        ],
+        "staraptite": [
+            "姆克鹰进化石"
+        ],
+        "garchompite-z": [
+            "烈咬陆鲨进化石Ｚ"
+        ],
+        "lucarionite-z": [
+            "路卡利欧进化石Ｚ"
+        ],
+        "golurkite": [
+            "泥偶巨人进化石"
+        ],
+        "meowsticite": [
+            "超能妙喵进化石"
+        ],
+        "crabominite": [
+            "好胜毛蟹进化石"
+        ],
+        "golisopite": [
+            "具甲武者进化石"
+        ],
+        "scovillainite": [
+            "狠辣椒进化石"
+        ],
+        "baxcalibrite": [
+            "戟脊龙进化石"
+        ],
+        "tatsugirinite": [
+            "米立龙进化石"
+        ],
+        "glimmoranite": [
+            "晶光花进化石"
+        ],
+        "omni-ring": [
+            "全一环"
+        ]
+    },
+    "chi_tra": {
+        "cheri-berry": [
+            "櫻子果"
+        ],
+        "chesto-berry": [
+            "零餘果"
+        ],
+        "pecha-berry": [
+            "桃桃果"
+        ],
+        "rawst-berry": [
+            "莓莓果"
+        ],
+        "aspear-berry": [
+            "利木果"
+        ],
+        "leppa-berry": [
+            "蘋野果"
+        ],
+        "oran-berry": [
+            "橙橙果"
+        ],
+        "persim-berry": [
+            "柿仔果"
+        ],
+        "lum-berry": [
+            "木子果"
+        ],
+        "sitrus-berry": [
+            "文柚果"
+        ],
+        "occa-berry": [
+            "巧可果"
+        ],
+        "passho-berry": [
+            "千香果"
+        ],
+        "wacan-berry": [
+            "燭木果"
+        ],
+        "rindo-berry": [
+            "羅子果"
+        ],
+        "yache-berry": [
+            "番荔果"
+        ],
+        "chople-berry": [
+            "蓮蒲果"
+        ],
+        "kebia-berry": [
+            "通通果"
+        ],
+        "shuca-berry": [
+            "腰木果"
+        ],
+        "coba-berry": [
+            "稜瓜果"
+        ],
+        "payapa-berry": [
+            "福祿果"
+        ],
+        "tanga-berry": [
+            "扁櫻果"
+        ],
+        "charti-berry": [
+            "草蠶果"
+        ],
+        "kasib-berry": [
+            "佛柑果"
+        ],
+        "haban-berry": [
+            "莓榴果"
+        ],
+        "colbur-berry": [
+            "刺耳果"
+        ],
+        "babiri-berry": [
+            "霹霹果"
+        ],
+        "chilan-berry": [
+            "燈漿果"
+        ],
+        "bright-powder": [
+            "光粉"
+        ],
+        "white-herb": [
+            "白色香草"
+        ],
+        "quick-claw": [
+            "先制之爪"
+        ],
+        "mental-herb": [
+            "心靈香草"
+        ],
+        "choice-band": [
+            "講究頭帶"
+        ],
+        "kings-rock": [
+            "王者之證"
+        ],
+        "silver-powder": [
+            "銀粉"
+        ],
+        "focus-band": [
+            "氣勢頭帶"
+        ],
+        "scope-lens": [
+            "焦點鏡"
+        ],
+        "metal-coat": [
+            "金屬膜"
+        ],
+        "leftovers": [
+            "吃剩的東西"
+        ],
+        "light-ball": [
+            "電氣球"
+        ],
+        "soft-sand": [
+            "柔軟沙子"
+        ],
+        "hard-stone": [
+            "硬石頭"
+        ],
+        "miracle-seed": [
+            "奇跡種子"
+        ],
+        "black-glasses": [
+            "黑色眼鏡"
+        ],
+        "black-belt": [
+            "黑帶"
+        ],
+        "magnet": [
+            "磁鐵"
+        ],
+        "mystic-water": [
+            "神秘水滴"
+        ],
+        "sharp-beak": [
+            "銳利鳥嘴"
+        ],
+        "poison-barb": [
+            "毒針"
+        ],
+        "never-melt-ice": [
+            "不融冰"
+        ],
+        "spell-tag": [
+            "詛咒之符"
+        ],
+        "twisted-spoon": [
+            "彎曲的湯匙"
+        ],
+        "charcoal": [
+            "木炭"
+        ],
+        "dragon-fang": [
+            "龍之牙"
+        ],
+        "silk-scarf": [
+            "絲綢圍巾"
+        ],
+        "shell-bell": [
+            "貝殼之鈴"
+        ],
+        "leek": [
+            "大蔥"
+        ],
+        "wide-lens": [
+            "廣角鏡"
+        ],
+        "muscle-band": [
+            "力量頭帶"
+        ],
+        "wise-glasses": [
+            "博識眼鏡"
+        ],
+        "expert-belt": [
+            "達人帶"
+        ],
+        "light-clay": [
+            "光之黏土"
+        ],
+        "life-orb": [
+            "生命寶珠"
+        ],
+        "toxic-orb": [
+            "劇毒寶珠"
+        ],
+        "flame-orb": [
+            "火焰寶珠"
+        ],
+        "focus-sash": [
+            "氣勢披帶"
+        ],
+        "zoom-lens": [
+            "對焦鏡"
+        ],
+        "metronome": [
+            "節拍器"
+        ],
+        "iron-ball": [
+            "黑色鐵球"
+        ],
+        "icy-rock": [
+            "冰冷岩石"
+        ],
+        "smooth-rock": [
+            "沙沙岩石"
+        ],
+        "heat-rock": [
+            "熾熱岩石"
+        ],
+        "damp-rock": [
+            "潮濕岩石"
+        ],
+        "choice-scarf": [
+            "講究圍巾"
+        ],
+        "shed-shell": [
+            "美麗空殼"
+        ],
+        "big-root": [
+            "大根莖"
+        ],
+        "choice-specs": [
+            "講究眼鏡"
+        ],
+        "rocky-helmet": [
+            "凸凸頭盔"
+        ],
+        "air-balloon": [
+            "氣球"
+        ],
+        "red-card": [
+            "紅牌"
+        ],
+        "binding-band": [
+            "緊綁束帶"
+        ],
+        "eject-button": [
+            "逃脫按鍵"
+        ],
+        "normal-gem": [
+            "一般寶石"
+        ],
+        "weakness-policy": [
+            "弱點保險"
+        ],
+        "assault-vest": [
+            "突擊背心"
+        ],
+        "gengarite": [
+            "耿鬼進化石"
+        ],
+        "gardevoirite": [
+            "沙奈朵進化石"
+        ],
+        "ampharosite": [
+            "電龍進化石"
+        ],
+        "venusaurite": [
+            "妙蛙花進化石"
+        ],
+        "charizardite-x": [
+            "噴火龍進化石Ｘ"
+        ],
+        "blastoisinite": [
+            "水箭龜進化石"
+        ],
+        "blazikenite": [
+            "火焰雞進化石"
+        ],
+        "medichamite": [
+            "恰雷姆進化石"
+        ],
+        "houndoominite": [
+            "黑魯加進化石"
+        ],
+        "aggronite": [
+            "波士可多拉進化石"
+        ],
+        "banettite": [
+            "詛咒娃娃進化石"
+        ],
+        "tyranitarite": [
+            "班基拉斯進化石"
+        ],
+        "scizorite": [
+            "巨鉗螳螂進化石"
+        ],
+        "pinsirite": [
+            "凱羅斯進化石"
+        ],
+        "aerodactylite": [
+            "化石翼龍進化石"
+        ],
+        "lucarionite": [
+            "路卡利歐進化石"
+        ],
+        "abomasite": [
+            "暴雪王進化石"
+        ],
+        "kangaskhanite": [
+            "袋獸進化石"
+        ],
+        "gyaradosite": [
+            "暴鯉龍進化石"
+        ],
+        "absolite": [
+            "阿勃梭魯進化石"
+        ],
+        "charizardite-y": [
+            "噴火龍進化石Ｙ"
+        ],
+        "alakazite": [
+            "胡地進化石"
+        ],
+        "heracronite": [
+            "赫拉克羅斯進化石"
+        ],
+        "mawilite": [
+            "大嘴娃進化石"
+        ],
+        "manectite": [
+            "雷電獸進化石"
+        ],
+        "garchompite": [
+            "烈咬陸鯊進化石"
+        ],
+        "latiasite": [
+            "拉帝亞斯進化石"
+        ],
+        "latiosite": [
+            "拉帝歐斯進化石"
+        ],
+        "roseli-berry": [
+            "洛玫果"
+        ],
+        "swampertite": [
+            "巨沼怪進化石"
+        ],
+        "sceptilite": [
+            "蜥蜴王進化石"
+        ],
+        "sablenite": [
+            "勾魂眼進化石"
+        ],
+        "altarianite": [
+            "七夕青鳥進化石"
+        ],
+        "galladite": [
+            "艾路雷朵進化石"
+        ],
+        "audinite": [
+            "差不多娃娃進化石"
+        ],
+        "metagrossite": [
+            "巨金怪進化石"
+        ],
+        "sharpedonite": [
+            "巨牙鯊進化石"
+        ],
+        "slowbronite": [
+            "呆殼獸進化石"
+        ],
+        "steelixite": [
+            "大鋼蛇進化石"
+        ],
+        "pidgeotite": [
+            "大比鳥進化石"
+        ],
+        "glalitite": [
+            "冰鬼護進化石"
+        ],
+        "cameruptite": [
+            "噴火駝進化石"
+        ],
+        "lopunnite": [
+            "長耳兔進化石"
+        ],
+        "salamencite": [
+            "暴飛龍進化石"
+        ],
+        "beedrillite": [
+            "大針蜂進化石"
+        ],
+        "adrenaline-orb": [
+            "膽怯球"
+        ],
+        "terrain-extender": [
+            "大地膜"
+        ],
+        "electric-seed": [
+            "電氣種子"
+        ],
+        "psychic-seed": [
+            "精神種子"
+        ],
+        "misty-seed": [
+            "薄霧種子"
+        ],
+        "grassy-seed": [
+            "青草種子"
+        ],
+        "mirror-herb": [
+            "模仿香草"
+        ],
+        "fairy-feather": [
+            "妖精之羽"
+        ],
+        "clefablite": [
+            "皮可西進化石"
+        ],
+        "victreebelite": [
+            "大食花進化石"
+        ],
+        "starminite": [
+            "寶石海星進化石"
+        ],
+        "dragoninite": [
+            "快龍進化石"
+        ],
+        "meganiumite": [
+            "大竺葵進化石"
+        ],
+        "feraligite": [
+            "大力鱷進化石"
+        ],
+        "skarmorite": [
+            "盔甲鳥進化石"
+        ],
+        "froslassite": [
+            "雪妖女進化石"
+        ],
+        "heatranite": [
+            "席多藍恩進化石"
+        ],
+        "emboarite": [
+            "炎武王進化石"
+        ],
+        "excadrite": [
+            "龍頭地鼠進化石"
+        ],
+        "scolipite": [
+            "蜈蚣王進化石"
+        ],
+        "scraftinite": [
+            "頭巾混混進化石"
+        ],
+        "eelektrossite": [
+            "麻麻鰻魚王進化石"
+        ],
+        "chandelurite": [
+            "水晶燈火靈進化石"
+        ],
+        "chesnaughtite": [
+            "布里卡隆進化石"
+        ],
+        "delphoxite": [
+            "妖火紅狐進化石"
+        ],
+        "greninjite": [
+            "甲賀忍蛙進化石"
+        ],
+        "pyroarite": [
+            "火炎獅進化石"
+        ],
+        "floettite": [
+            "花葉蒂進化石"
+        ],
+        "malamarite": [
+            "烏賊王進化石"
+        ],
+        "barbaracite": [
+            "龜足巨鎧進化石"
+        ],
+        "dragalgite": [
+            "毒藻龍進化石"
+        ],
+        "hawluchanite": [
+            "摔角鷹人進化石"
+        ],
+        "drampanite": [
+            "老翁龍進化石"
+        ],
+        "falinksite": [
+            "列陣兵進化石"
+        ],
+        "raichunite-x": [
+            "雷丘進化石Ｘ"
+        ],
+        "raichunite-y": [
+            "雷丘進化石Ｙ"
+        ],
+        "chimechite": [
+            "風鈴鈴進化石"
+        ],
+        "absolite-z": [
+            "阿勃梭魯進化石Ｚ"
+        ],
+        "staraptite": [
+            "姆克鷹進化石"
+        ],
+        "garchompite-z": [
+            "烈咬陸鯊進化石Ｚ"
+        ],
+        "lucarionite-z": [
+            "路卡利歐進化石Ｚ"
+        ],
+        "golurkite": [
+            "泥偶巨人進化石"
+        ],
+        "meowsticite": [
+            "超能妙喵進化石"
+        ],
+        "crabominite": [
+            "好勝毛蟹進化石"
+        ],
+        "golisopite": [
+            "具甲武者進化石"
+        ],
+        "scovillainite": [
+            "狠辣椒進化石"
+        ],
+        "baxcalibrite": [
+            "戟脊龍進化石"
+        ],
+        "tatsugirinite": [
+            "米立龍進化石"
+        ],
+        "glimmoranite": [
+            "晶光花進化石"
+        ],
+        "omni-ring": [
+            "全一環"
+        ]
+    }
+}

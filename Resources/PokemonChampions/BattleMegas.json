@@ -1,0 +1,2369 @@
+{
+    "eng": {
+        "abomasnow": [
+            "Abomasnow"
+        ],
+        "absol": [
+            "Absol"
+        ],
+        "absol-mega-z": [
+            "Absol Z"
+        ],
+        "aerodactyl": [
+            "Aerodactyl"
+        ],
+        "aggron": [
+            "Aggron"
+        ],
+        "alakazam": [
+            "Alakazam"
+        ],
+        "altaria": [
+            "Altaria"
+        ],
+        "ampharos": [
+            "Ampharos"
+        ],
+        "audino": [
+            "Audino"
+        ],
+        "banette": [
+            "Banette"
+        ],
+        "barbaracle": [
+            "Barbaracle"
+        ],
+        "baxcalibur": [
+            "Baxcalibur"
+        ],
+        "beedrill": [
+            "Beedrill"
+        ],
+        "blastoise": [
+            "Blastoise"
+        ],
+        "blaziken": [
+            "Blaziken"
+        ],
+        "camerupt": [
+            "Camerupt"
+        ],
+        "chandelure": [
+            "Chandelure"
+        ],
+        "charizard": [
+            "Charizard"
+        ],
+        "charizard-mega-x": [
+            "Charizard X"
+        ],
+        "charizard-mega-y": [
+            "Charizard Y"
+        ],
+        "chesnaught": [
+            "Chesnaught"
+        ],
+        "chimecho": [
+            "Chimecho"
+        ],
+        "clefable": [
+            "Clefable"
+        ],
+        "crabominable": [
+            "Crabominable"
+        ],
+        "delphox": [
+            "Delphox"
+        ],
+        "dragalge": [
+            "Dragalge"
+        ],
+        "dragonite": [
+            "Dragonite"
+        ],
+        "drampa": [
+            "Drampa"
+        ],
+        "eelektross": [
+            "Eelektross"
+        ],
+        "emboar": [
+            "Emboar"
+        ],
+        "excadrill": [
+            "Excadrill"
+        ],
+        "falinks": [
+            "Falinks"
+        ],
+        "feraligatr": [
+            "Feraligatr"
+        ],
+        "floette": [
+            "Floette"
+        ],
+        "froslass": [
+            "Froslass"
+        ],
+        "gallade": [
+            "Gallade"
+        ],
+        "garchomp": [
+            "Garchomp"
+        ],
+        "garchomp-mega-z": [
+            "Garchomp Z"
+        ],
+        "gardevoir": [
+            "Gardevoir"
+        ],
+        "gengar": [
+            "Gengar"
+        ],
+        "glalie": [
+            "Glalie"
+        ],
+        "glimmora": [
+            "Glimmora"
+        ],
+        "golisopod": [
+            "Golisopod"
+        ],
+        "golurk": [
+            "Golurk"
+        ],
+        "greninja": [
+            "Greninja"
+        ],
+        "gyarados": [
+            "Gyarados"
+        ],
+        "hawlucha": [
+            "Hawlucha"
+        ],
+        "heatran": [
+            "Heatran"
+        ],
+        "heracross": [
+            "Heracross"
+        ],
+        "houndoom": [
+            "Houndoom"
+        ],
+        "kangaskhan": [
+            "Kangaskhan"
+        ],
+        "latias": [
+            "Latias"
+        ],
+        "latios": [
+            "Latios"
+        ],
+        "lopunny": [
+            "Lopunny"
+        ],
+        "lucario": [
+            "Lucario"
+        ],
+        "lucario-mega-z": [
+            "Lucario Z"
+        ],
+        "malamar": [
+            "Malamar"
+        ],
+        "manectric": [
+            "Manectric"
+        ],
+        "mawile": [
+            "Mawile"
+        ],
+        "medicham": [
+            "Medicham"
+        ],
+        "meganium": [
+            "Meganium"
+        ],
+        "meowstic": [
+            "Meowstic"
+        ],
+        "metagross": [
+            "Metagross"
+        ],
+        "pidgeot": [
+            "Pidgeot"
+        ],
+        "pinsir": [
+            "Pinsir"
+        ],
+        "pyroar": [
+            "Pyroar"
+        ],
+        "raichu": [
+            "Raichu"
+        ],
+        "raichu-mega-x": [
+            "Raichu X"
+        ],
+        "raichu-mega-y": [
+            "Raichu Y"
+        ],
+        "sableye": [
+            "Sableye"
+        ],
+        "salamence": [
+            "Salamence"
+        ],
+        "sceptile": [
+            "Sceptile"
+        ],
+        "scizor": [
+            "Scizor"
+        ],
+        "scolipede": [
+            "Scolipede"
+        ],
+        "scovillain": [
+            "Scovillain"
+        ],
+        "scrafty": [
+            "Scrafty"
+        ],
+        "sharpedo": [
+            "Sharpedo"
+        ],
+        "skarmory": [
+            "Skarmory"
+        ],
+        "slowbro": [
+            "Slowbro"
+        ],
+        "staraptor": [
+            "Staraptor"
+        ],
+        "starmie": [
+            "Starmie"
+        ],
+        "steelix": [
+            "Steelix"
+        ],
+        "swampert": [
+            "Swampert"
+        ],
+        "tatsugiri": [
+            "Tatsugiri"
+        ],
+        "tyranitar": [
+            "Tyranitar"
+        ],
+        "venusaur": [
+            "Venusaur"
+        ],
+        "victreebel": [
+            "Victreebel"
+        ]
+    },
+    "jpn": {
+        "abomasnow": [
+            "ユキノオー"
+        ],
+        "absol": [
+            "アブソル"
+        ],
+        "absol-mega-z": [
+            "アブソル Z"
+        ],
+        "aerodactyl": [
+            "プテラ"
+        ],
+        "aggron": [
+            "ボスゴドラ"
+        ],
+        "alakazam": [
+            "フーディン"
+        ],
+        "altaria": [
+            "チルタリス"
+        ],
+        "ampharos": [
+            "デンリュウ"
+        ],
+        "audino": [
+            "タブンネ"
+        ],
+        "banette": [
+            "ジュペッタ"
+        ],
+        "barbaracle": [
+            "ガメノデス"
+        ],
+        "baxcalibur": [
+            "セグレイブ"
+        ],
+        "beedrill": [
+            "スピアー"
+        ],
+        "blastoise": [
+            "カメックス"
+        ],
+        "blaziken": [
+            "バシャーモ"
+        ],
+        "camerupt": [
+            "バクーダ"
+        ],
+        "chandelure": [
+            "シャンデラ"
+        ],
+        "charizard": [
+            "リザードン"
+        ],
+        "charizard-mega-x": [
+            "リザードン X"
+        ],
+        "charizard-mega-y": [
+            "リザードン Y"
+        ],
+        "chesnaught": [
+            "ブリガロン"
+        ],
+        "chimecho": [
+            "チリーン"
+        ],
+        "clefable": [
+            "ピクシー"
+        ],
+        "crabominable": [
+            "ケケンカニ"
+        ],
+        "delphox": [
+            "マフォクシー"
+        ],
+        "dragalge": [
+            "ドラミドロ"
+        ],
+        "dragonite": [
+            "カイリュー"
+        ],
+        "drampa": [
+            "ジジーロン"
+        ],
+        "eelektross": [
+            "シビルドン"
+        ],
+        "emboar": [
+            "エンブオー"
+        ],
+        "excadrill": [
+            "ドリュウズ"
+        ],
+        "falinks": [
+            "タイレーツ"
+        ],
+        "feraligatr": [
+            "オーダイル"
+        ],
+        "floette": [
+            "フラエッテ"
+        ],
+        "froslass": [
+            "ユキメノコ"
+        ],
+        "gallade": [
+            "エルレイド"
+        ],
+        "garchomp": [
+            "ガブリアス"
+        ],
+        "garchomp-mega-z": [
+            "ガブリアス Z"
+        ],
+        "gardevoir": [
+            "サーナイト"
+        ],
+        "gengar": [
+            "ゲンガー"
+        ],
+        "glalie": [
+            "オニゴーリ"
+        ],
+        "glimmora": [
+            "キラフロル"
+        ],
+        "golisopod": [
+            "グソクムシャ"
+        ],
+        "golurk": [
+            "ゴルーグ"
+        ],
+        "greninja": [
+            "ゲッコウガ"
+        ],
+        "gyarados": [
+            "ギャラドス"
+        ],
+        "hawlucha": [
+            "ルチャブル"
+        ],
+        "heatran": [
+            "ヒードラン"
+        ],
+        "heracross": [
+            "ヘラクロス"
+        ],
+        "houndoom": [
+            "ヘルガー"
+        ],
+        "kangaskhan": [
+            "ガルーラ"
+        ],
+        "latias": [
+            "ラティアス"
+        ],
+        "latios": [
+            "ラティオス"
+        ],
+        "lopunny": [
+            "ミミロップ"
+        ],
+        "lucario": [
+            "ルカリオ"
+        ],
+        "lucario-mega-z": [
+            "ルカリオ Z"
+        ],
+        "malamar": [
+            "カラマネロ"
+        ],
+        "manectric": [
+            "ライボルト"
+        ],
+        "mawile": [
+            "クチート"
+        ],
+        "medicham": [
+            "チャーレム"
+        ],
+        "meganium": [
+            "メガニウム"
+        ],
+        "meowstic": [
+            "ニャオニクス"
+        ],
+        "metagross": [
+            "メタグロス"
+        ],
+        "pidgeot": [
+            "ピジョット"
+        ],
+        "pinsir": [
+            "カイロス"
+        ],
+        "pyroar": [
+            "カエンジシ"
+        ],
+        "raichu": [
+            "ライチュウ"
+        ],
+        "raichu-mega-x": [
+            "ライチュウ X"
+        ],
+        "raichu-mega-y": [
+            "ライチュウ Y"
+        ],
+        "sableye": [
+            "ヤミラミ"
+        ],
+        "salamence": [
+            "ボーマンダ"
+        ],
+        "sceptile": [
+            "ジュカイン"
+        ],
+        "scizor": [
+            "ハッサム"
+        ],
+        "scolipede": [
+            "ペンドラー"
+        ],
+        "scovillain": [
+            "スコヴィラン"
+        ],
+        "scrafty": [
+            "ズルズキン"
+        ],
+        "sharpedo": [
+            "サメハダー"
+        ],
+        "skarmory": [
+            "エアームド"
+        ],
+        "slowbro": [
+            "ヤドラン"
+        ],
+        "staraptor": [
+            "ムクホーク"
+        ],
+        "starmie": [
+            "スターミー"
+        ],
+        "steelix": [
+            "ハガネール"
+        ],
+        "swampert": [
+            "ラグラージ"
+        ],
+        "tatsugiri": [
+            "シャリタツ"
+        ],
+        "tyranitar": [
+            "バンギラス"
+        ],
+        "venusaur": [
+            "フシギバナ"
+        ],
+        "victreebel": [
+            "ウツボット"
+        ]
+    },
+    "spa": {
+        "abomasnow": [
+            "Abomasnow"
+        ],
+        "absol": [
+            "Absol"
+        ],
+        "absol-mega-z": [
+            "Absol Z"
+        ],
+        "aerodactyl": [
+            "Aerodactyl"
+        ],
+        "aggron": [
+            "Aggron"
+        ],
+        "alakazam": [
+            "Alakazam"
+        ],
+        "altaria": [
+            "Altaria"
+        ],
+        "ampharos": [
+            "Ampharos"
+        ],
+        "audino": [
+            "Audino"
+        ],
+        "banette": [
+            "Banette"
+        ],
+        "barbaracle": [
+            "Barbaracle"
+        ],
+        "baxcalibur": [
+            "Baxcalibur"
+        ],
+        "beedrill": [
+            "Beedrill"
+        ],
+        "blastoise": [
+            "Blastoise"
+        ],
+        "blaziken": [
+            "Blaziken"
+        ],
+        "camerupt": [
+            "Camerupt"
+        ],
+        "chandelure": [
+            "Chandelure"
+        ],
+        "charizard": [
+            "Charizard"
+        ],
+        "charizard-mega-x": [
+            "Charizard X"
+        ],
+        "charizard-mega-y": [
+            "Charizard Y"
+        ],
+        "chesnaught": [
+            "Chesnaught"
+        ],
+        "chimecho": [
+            "Chimecho"
+        ],
+        "clefable": [
+            "Clefable"
+        ],
+        "crabominable": [
+            "Crabominable"
+        ],
+        "delphox": [
+            "Delphox"
+        ],
+        "dragalge": [
+            "Dragalge"
+        ],
+        "dragonite": [
+            "Dragonite"
+        ],
+        "drampa": [
+            "Drampa"
+        ],
+        "eelektross": [
+            "Eelektross"
+        ],
+        "emboar": [
+            "Emboar"
+        ],
+        "excadrill": [
+            "Excadrill"
+        ],
+        "falinks": [
+            "Falinks"
+        ],
+        "feraligatr": [
+            "Feraligatr"
+        ],
+        "floette": [
+            "Floette"
+        ],
+        "froslass": [
+            "Froslass"
+        ],
+        "gallade": [
+            "Gallade"
+        ],
+        "garchomp": [
+            "Garchomp"
+        ],
+        "garchomp-mega-z": [
+            "Garchomp Z"
+        ],
+        "gardevoir": [
+            "Gardevoir"
+        ],
+        "gengar": [
+            "Gengar"
+        ],
+        "glalie": [
+            "Glalie"
+        ],
+        "glimmora": [
+            "Glimmora"
+        ],
+        "golisopod": [
+            "Golisopod"
+        ],
+        "golurk": [
+            "Golurk"
+        ],
+        "greninja": [
+            "Greninja"
+        ],
+        "gyarados": [
+            "Gyarados"
+        ],
+        "hawlucha": [
+            "Hawlucha"
+        ],
+        "heatran": [
+            "Heatran"
+        ],
+        "heracross": [
+            "Heracross"
+        ],
+        "houndoom": [
+            "Houndoom"
+        ],
+        "kangaskhan": [
+            "Kangaskhan"
+        ],
+        "latias": [
+            "Latias"
+        ],
+        "latios": [
+            "Latios"
+        ],
+        "lopunny": [
+            "Lopunny"
+        ],
+        "lucario": [
+            "Lucario"
+        ],
+        "lucario-mega-z": [
+            "Lucario Z"
+        ],
+        "malamar": [
+            "Malamar"
+        ],
+        "manectric": [
+            "Manectric"
+        ],
+        "mawile": [
+            "Mawile"
+        ],
+        "medicham": [
+            "Medicham"
+        ],
+        "meganium": [
+            "Meganium"
+        ],
+        "meowstic": [
+            "Meowstic"
+        ],
+        "metagross": [
+            "Metagross"
+        ],
+        "pidgeot": [
+            "Pidgeot"
+        ],
+        "pinsir": [
+            "Pinsir"
+        ],
+        "pyroar": [
+            "Pyroar"
+        ],
+        "raichu": [
+            "Raichu"
+        ],
+        "raichu-mega-x": [
+            "Raichu X"
+        ],
+        "raichu-mega-y": [
+            "Raichu Y"
+        ],
+        "sableye": [
+            "Sableye"
+        ],
+        "salamence": [
+            "Salamence"
+        ],
+        "sceptile": [
+            "Sceptile"
+        ],
+        "scizor": [
+            "Scizor"
+        ],
+        "scolipede": [
+            "Scolipede"
+        ],
+        "scovillain": [
+            "Scovillain"
+        ],
+        "scrafty": [
+            "Scrafty"
+        ],
+        "sharpedo": [
+            "Sharpedo"
+        ],
+        "skarmory": [
+            "Skarmory"
+        ],
+        "slowbro": [
+            "Slowbro"
+        ],
+        "staraptor": [
+            "Staraptor"
+        ],
+        "starmie": [
+            "Starmie"
+        ],
+        "steelix": [
+            "Steelix"
+        ],
+        "swampert": [
+            "Swampert"
+        ],
+        "tatsugiri": [
+            "Tatsugiri"
+        ],
+        "tyranitar": [
+            "Tyranitar"
+        ],
+        "venusaur": [
+            "Venusaur"
+        ],
+        "victreebel": [
+            "Victreebel"
+        ]
+    },
+    "fra": {
+        "abomasnow": [
+            "Blizzaroi"
+        ],
+        "absol": [
+            "Absol"
+        ],
+        "absol-mega-z": [
+            "Absol Z"
+        ],
+        "aerodactyl": [
+            "Ptéra"
+        ],
+        "aggron": [
+            "Galeking"
+        ],
+        "alakazam": [
+            "Alakazam"
+        ],
+        "altaria": [
+            "Altaria"
+        ],
+        "ampharos": [
+            "Pharamp"
+        ],
+        "audino": [
+            "Nanméouïe"
+        ],
+        "banette": [
+            "Branette"
+        ],
+        "barbaracle": [
+            "Golgopathe"
+        ],
+        "baxcalibur": [
+            "Glaivodo"
+        ],
+        "beedrill": [
+            "Dardargnan"
+        ],
+        "blastoise": [
+            "Tortank"
+        ],
+        "blaziken": [
+            "Braségali"
+        ],
+        "camerupt": [
+            "Camérupt"
+        ],
+        "chandelure": [
+            "Lugulabre"
+        ],
+        "charizard": [
+            "Dracaufeu"
+        ],
+        "charizard-mega-x": [
+            "Dracaufeu X"
+        ],
+        "charizard-mega-y": [
+            "Dracaufeu Y"
+        ],
+        "chesnaught": [
+            "Blindépique"
+        ],
+        "chimecho": [
+            "Éoko"
+        ],
+        "clefable": [
+            "Mélodelfe"
+        ],
+        "crabominable": [
+            "Crabominable"
+        ],
+        "delphox": [
+            "Goupelin"
+        ],
+        "dragalge": [
+            "Kravarech"
+        ],
+        "dragonite": [
+            "Dracolosse"
+        ],
+        "drampa": [
+            "Draïeul"
+        ],
+        "eelektross": [
+            "Ohmassacre"
+        ],
+        "emboar": [
+            "Roitiflam"
+        ],
+        "excadrill": [
+            "Minotaupe"
+        ],
+        "falinks": [
+            "Hexadron"
+        ],
+        "feraligatr": [
+            "Aligatueur"
+        ],
+        "floette": [
+            "Floette"
+        ],
+        "froslass": [
+            "Momartik"
+        ],
+        "gallade": [
+            "Gallame"
+        ],
+        "garchomp": [
+            "Carchacrok"
+        ],
+        "garchomp-mega-z": [
+            "Carchacrok Z"
+        ],
+        "gardevoir": [
+            "Gardevoir"
+        ],
+        "gengar": [
+            "Ectoplasma"
+        ],
+        "glalie": [
+            "Oniglali"
+        ],
+        "glimmora": [
+            "Floréclat"
+        ],
+        "golisopod": [
+            "Sarmuraï"
+        ],
+        "golurk": [
+            "Golemastoc"
+        ],
+        "greninja": [
+            "Amphinobi"
+        ],
+        "gyarados": [
+            "Léviator"
+        ],
+        "hawlucha": [
+            "Brutalibré"
+        ],
+        "heatran": [
+            "Heatran"
+        ],
+        "heracross": [
+            "Scarhino"
+        ],
+        "houndoom": [
+            "Démolosse"
+        ],
+        "kangaskhan": [
+            "Kangourex"
+        ],
+        "latias": [
+            "Latias"
+        ],
+        "latios": [
+            "Latios"
+        ],
+        "lopunny": [
+            "Lockpin"
+        ],
+        "lucario": [
+            "Lucario"
+        ],
+        "lucario-mega-z": [
+            "Lucario Z"
+        ],
+        "malamar": [
+            "Sepiatroce"
+        ],
+        "manectric": [
+            "Élecsprint"
+        ],
+        "mawile": [
+            "Mysdibule"
+        ],
+        "medicham": [
+            "Charmina"
+        ],
+        "meganium": [
+            "Méganium"
+        ],
+        "meowstic": [
+            "Mistigrix"
+        ],
+        "metagross": [
+            "Métalosse"
+        ],
+        "pidgeot": [
+            "Roucarnage"
+        ],
+        "pinsir": [
+            "Scarabrute"
+        ],
+        "pyroar": [
+            "Némélios"
+        ],
+        "raichu": [
+            "Raichu"
+        ],
+        "raichu-mega-x": [
+            "Raichu X"
+        ],
+        "raichu-mega-y": [
+            "Raichu Y"
+        ],
+        "sableye": [
+            "Ténéfix"
+        ],
+        "salamence": [
+            "Drattak"
+        ],
+        "sceptile": [
+            "Jungko"
+        ],
+        "scizor": [
+            "Cizayox"
+        ],
+        "scolipede": [
+            "Brutapode"
+        ],
+        "scovillain": [
+            "Scovilain"
+        ],
+        "scrafty": [
+            "Baggaïd"
+        ],
+        "sharpedo": [
+            "Sharpedo"
+        ],
+        "skarmory": [
+            "Airmure"
+        ],
+        "slowbro": [
+            "Flagadoss"
+        ],
+        "staraptor": [
+            "Étouraptor"
+        ],
+        "starmie": [
+            "Staross"
+        ],
+        "steelix": [
+            "Steelix"
+        ],
+        "swampert": [
+            "Laggron"
+        ],
+        "tatsugiri": [
+            "Nigirigon"
+        ],
+        "tyranitar": [
+            "Tyranocif"
+        ],
+        "venusaur": [
+            "Florizarre"
+        ],
+        "victreebel": [
+            "Empiflor"
+        ]
+    },
+    "deu": {
+        "abomasnow": [
+            "Rexblisar"
+        ],
+        "absol": [
+            "Absol"
+        ],
+        "absol-mega-z": [
+            "Absol Z"
+        ],
+        "aerodactyl": [
+            "Aerodactyl"
+        ],
+        "aggron": [
+            "Stolloss"
+        ],
+        "alakazam": [
+            "Simsala"
+        ],
+        "altaria": [
+            "Altaria"
+        ],
+        "ampharos": [
+            "Ampharos"
+        ],
+        "audino": [
+            "Ohrdoch"
+        ],
+        "banette": [
+            "Banette"
+        ],
+        "barbaracle": [
+            "Thanathora"
+        ],
+        "baxcalibur": [
+            "Espinodon"
+        ],
+        "beedrill": [
+            "Bibor"
+        ],
+        "blastoise": [
+            "Turtok"
+        ],
+        "blaziken": [
+            "Lohgock"
+        ],
+        "camerupt": [
+            "Camerupt"
+        ],
+        "chandelure": [
+            "Skelabra"
+        ],
+        "charizard": [
+            "Glurak"
+        ],
+        "charizard-mega-x": [
+            "Glurak X"
+        ],
+        "charizard-mega-y": [
+            "Glurak Y"
+        ],
+        "chesnaught": [
+            "Brigaron"
+        ],
+        "chimecho": [
+            "Palimpalim"
+        ],
+        "clefable": [
+            "Pixi"
+        ],
+        "crabominable": [
+            "Krawell"
+        ],
+        "delphox": [
+            "Fennexis"
+        ],
+        "dragalge": [
+            "Tandrak"
+        ],
+        "dragonite": [
+            "Dragoran"
+        ],
+        "drampa": [
+            "Sen-Long"
+        ],
+        "eelektross": [
+            "Zapplarang"
+        ],
+        "emboar": [
+            "Flambirex"
+        ],
+        "excadrill": [
+            "Stalobor"
+        ],
+        "falinks": [
+            "Legios"
+        ],
+        "feraligatr": [
+            "Impergator"
+        ],
+        "floette": [
+            "Floette"
+        ],
+        "froslass": [
+            "Frosdedje"
+        ],
+        "gallade": [
+            "Galagladi"
+        ],
+        "garchomp": [
+            "Knakrack"
+        ],
+        "garchomp-mega-z": [
+            "Knakrack Z"
+        ],
+        "gardevoir": [
+            "Guardevoir"
+        ],
+        "gengar": [
+            "Gengar"
+        ],
+        "glalie": [
+            "Firnontor"
+        ],
+        "glimmora": [
+            "Lumiflora"
+        ],
+        "golisopod": [
+            "Tectass"
+        ],
+        "golurk": [
+            "Golgantes"
+        ],
+        "greninja": [
+            "Quajutsu"
+        ],
+        "gyarados": [
+            "Garados"
+        ],
+        "hawlucha": [
+            "Resladero"
+        ],
+        "heatran": [
+            "Heatran"
+        ],
+        "heracross": [
+            "Skaraborn"
+        ],
+        "houndoom": [
+            "Hundemon"
+        ],
+        "kangaskhan": [
+            "Kangama"
+        ],
+        "latias": [
+            "Latias"
+        ],
+        "latios": [
+            "Latios"
+        ],
+        "lopunny": [
+            "Schlapor"
+        ],
+        "lucario": [
+            "Lucario"
+        ],
+        "lucario-mega-z": [
+            "Lucario Z"
+        ],
+        "malamar": [
+            "Calamanero"
+        ],
+        "manectric": [
+            "Voltenso"
+        ],
+        "mawile": [
+            "Flunkifer"
+        ],
+        "medicham": [
+            "Meditalis"
+        ],
+        "meganium": [
+            "Meganie"
+        ],
+        "meowstic": [
+            "Psiaugon"
+        ],
+        "metagross": [
+            "Metagross"
+        ],
+        "pidgeot": [
+            "Tauboss"
+        ],
+        "pinsir": [
+            "Pinsir"
+        ],
+        "pyroar": [
+            "Pyroleo"
+        ],
+        "raichu": [
+            "Raichu"
+        ],
+        "raichu-mega-x": [
+            "Raichu X"
+        ],
+        "raichu-mega-y": [
+            "Raichu Y"
+        ],
+        "sableye": [
+            "Zobiris"
+        ],
+        "salamence": [
+            "Brutalanda"
+        ],
+        "sceptile": [
+            "Gewaldro"
+        ],
+        "scizor": [
+            "Scherox"
+        ],
+        "scolipede": [
+            "Cerapendra"
+        ],
+        "scovillain": [
+            "Halupenjo"
+        ],
+        "scrafty": [
+            "Irokex"
+        ],
+        "sharpedo": [
+            "Tohaido"
+        ],
+        "skarmory": [
+            "Panzaeron"
+        ],
+        "slowbro": [
+            "Lahmus"
+        ],
+        "staraptor": [
+            "Staraptor"
+        ],
+        "starmie": [
+            "Starmie"
+        ],
+        "steelix": [
+            "Stahlos"
+        ],
+        "swampert": [
+            "Sumpex"
+        ],
+        "tatsugiri": [
+            "Nigiragi"
+        ],
+        "tyranitar": [
+            "Despotar"
+        ],
+        "venusaur": [
+            "Bisaflor"
+        ],
+        "victreebel": [
+            "Sarzenia"
+        ]
+    },
+    "ita": {
+        "abomasnow": [
+            "Abomasnow"
+        ],
+        "absol": [
+            "Absol"
+        ],
+        "absol-mega-z": [
+            "Absol Z"
+        ],
+        "aerodactyl": [
+            "Aerodactyl"
+        ],
+        "aggron": [
+            "Aggron"
+        ],
+        "alakazam": [
+            "Alakazam"
+        ],
+        "altaria": [
+            "Altaria"
+        ],
+        "ampharos": [
+            "Ampharos"
+        ],
+        "audino": [
+            "Audino"
+        ],
+        "banette": [
+            "Banette"
+        ],
+        "barbaracle": [
+            "Barbaracle"
+        ],
+        "baxcalibur": [
+            "Baxcalibur"
+        ],
+        "beedrill": [
+            "Beedrill"
+        ],
+        "blastoise": [
+            "Blastoise"
+        ],
+        "blaziken": [
+            "Blaziken"
+        ],
+        "camerupt": [
+            "Camerupt"
+        ],
+        "chandelure": [
+            "Chandelure"
+        ],
+        "charizard": [
+            "Charizard"
+        ],
+        "charizard-mega-x": [
+            "Charizard X"
+        ],
+        "charizard-mega-y": [
+            "Charizard Y"
+        ],
+        "chesnaught": [
+            "Chesnaught"
+        ],
+        "chimecho": [
+            "Chimecho"
+        ],
+        "clefable": [
+            "Clefable"
+        ],
+        "crabominable": [
+            "Crabominable"
+        ],
+        "delphox": [
+            "Delphox"
+        ],
+        "dragalge": [
+            "Dragalge"
+        ],
+        "dragonite": [
+            "Dragonite"
+        ],
+        "drampa": [
+            "Drampa"
+        ],
+        "eelektross": [
+            "Eelektross"
+        ],
+        "emboar": [
+            "Emboar"
+        ],
+        "excadrill": [
+            "Excadrill"
+        ],
+        "falinks": [
+            "Falinks"
+        ],
+        "feraligatr": [
+            "Feraligatr"
+        ],
+        "floette": [
+            "Floette"
+        ],
+        "froslass": [
+            "Froslass"
+        ],
+        "gallade": [
+            "Gallade"
+        ],
+        "garchomp": [
+            "Garchomp"
+        ],
+        "garchomp-mega-z": [
+            "Garchomp Z"
+        ],
+        "gardevoir": [
+            "Gardevoir"
+        ],
+        "gengar": [
+            "Gengar"
+        ],
+        "glalie": [
+            "Glalie"
+        ],
+        "glimmora": [
+            "Glimmora"
+        ],
+        "golisopod": [
+            "Golisopod"
+        ],
+        "golurk": [
+            "Golurk"
+        ],
+        "greninja": [
+            "Greninja"
+        ],
+        "gyarados": [
+            "Gyarados"
+        ],
+        "hawlucha": [
+            "Hawlucha"
+        ],
+        "heatran": [
+            "Heatran"
+        ],
+        "heracross": [
+            "Heracross"
+        ],
+        "houndoom": [
+            "Houndoom"
+        ],
+        "kangaskhan": [
+            "Kangaskhan"
+        ],
+        "latias": [
+            "Latias"
+        ],
+        "latios": [
+            "Latios"
+        ],
+        "lopunny": [
+            "Lopunny"
+        ],
+        "lucario": [
+            "Lucario"
+        ],
+        "lucario-mega-z": [
+            "Lucario Z"
+        ],
+        "malamar": [
+            "Malamar"
+        ],
+        "manectric": [
+            "Manectric"
+        ],
+        "mawile": [
+            "Mawile"
+        ],
+        "medicham": [
+            "Medicham"
+        ],
+        "meganium": [
+            "Meganium"
+        ],
+        "meowstic": [
+            "Meowstic"
+        ],
+        "metagross": [
+            "Metagross"
+        ],
+        "pidgeot": [
+            "Pidgeot"
+        ],
+        "pinsir": [
+            "Pinsir"
+        ],
+        "pyroar": [
+            "Pyroar"
+        ],
+        "raichu": [
+            "Raichu"
+        ],
+        "raichu-mega-x": [
+            "Raichu X"
+        ],
+        "raichu-mega-y": [
+            "Raichu Y"
+        ],
+        "sableye": [
+            "Sableye"
+        ],
+        "salamence": [
+            "Salamence"
+        ],
+        "sceptile": [
+            "Sceptile"
+        ],
+        "scizor": [
+            "Scizor"
+        ],
+        "scolipede": [
+            "Scolipede"
+        ],
+        "scovillain": [
+            "Scovillain"
+        ],
+        "scrafty": [
+            "Scrafty"
+        ],
+        "sharpedo": [
+            "Sharpedo"
+        ],
+        "skarmory": [
+            "Skarmory"
+        ],
+        "slowbro": [
+            "Slowbro"
+        ],
+        "staraptor": [
+            "Staraptor"
+        ],
+        "starmie": [
+            "Starmie"
+        ],
+        "steelix": [
+            "Steelix"
+        ],
+        "swampert": [
+            "Swampert"
+        ],
+        "tatsugiri": [
+            "Tatsugiri"
+        ],
+        "tyranitar": [
+            "Tyranitar"
+        ],
+        "venusaur": [
+            "Venusaur"
+        ],
+        "victreebel": [
+            "Victreebel"
+        ]
+    },
+    "kor": {
+        "abomasnow": [
+            "눈설왕"
+        ],
+        "absol": [
+            "앱솔"
+        ],
+        "absol-mega-z": [
+            "앱솔 Z"
+        ],
+        "aerodactyl": [
+            "프테라"
+        ],
+        "aggron": [
+            "보스로라"
+        ],
+        "alakazam": [
+            "후딘"
+        ],
+        "altaria": [
+            "파비코리"
+        ],
+        "ampharos": [
+            "전룡"
+        ],
+        "audino": [
+            "다부니"
+        ],
+        "banette": [
+            "다크펫"
+        ],
+        "barbaracle": [
+            "거북손데스"
+        ],
+        "baxcalibur": [
+            "드닐레이브"
+        ],
+        "beedrill": [
+            "독침붕"
+        ],
+        "blastoise": [
+            "거북왕"
+        ],
+        "blaziken": [
+            "번치코"
+        ],
+        "camerupt": [
+            "폭타"
+        ],
+        "chandelure": [
+            "샹델라"
+        ],
+        "charizard": [
+            "리자몽"
+        ],
+        "charizard-mega-x": [
+            "리자몽 X"
+        ],
+        "charizard-mega-y": [
+            "리자몽 Y"
+        ],
+        "chesnaught": [
+            "브리가론"
+        ],
+        "chimecho": [
+            "치렁"
+        ],
+        "clefable": [
+            "픽시"
+        ],
+        "crabominable": [
+            "모단단게"
+        ],
+        "delphox": [
+            "마폭시"
+        ],
+        "dragalge": [
+            "드래캄"
+        ],
+        "dragonite": [
+            "망나뇽"
+        ],
+        "drampa": [
+            "할비롱"
+        ],
+        "eelektross": [
+            "저리더프"
+        ],
+        "emboar": [
+            "염무왕"
+        ],
+        "excadrill": [
+            "몰드류"
+        ],
+        "falinks": [
+            "대여르"
+        ],
+        "feraligatr": [
+            "장크로다일"
+        ],
+        "floette": [
+            "플라엣테"
+        ],
+        "froslass": [
+            "눈여아"
+        ],
+        "gallade": [
+            "엘레이드"
+        ],
+        "garchomp": [
+            "한카리아스"
+        ],
+        "garchomp-mega-z": [
+            "한카리아스 Z"
+        ],
+        "gardevoir": [
+            "가디안"
+        ],
+        "gengar": [
+            "팬텀"
+        ],
+        "glalie": [
+            "얼음귀신"
+        ],
+        "glimmora": [
+            "킬라플로르"
+        ],
+        "golisopod": [
+            "갑주무사"
+        ],
+        "golurk": [
+            "골루그"
+        ],
+        "greninja": [
+            "개굴닌자"
+        ],
+        "gyarados": [
+            "갸라도스"
+        ],
+        "hawlucha": [
+            "루차불"
+        ],
+        "heatran": [
+            "히드런"
+        ],
+        "heracross": [
+            "헤라크로스"
+        ],
+        "houndoom": [
+            "헬가"
+        ],
+        "kangaskhan": [
+            "캥카"
+        ],
+        "latias": [
+            "라티아스"
+        ],
+        "latios": [
+            "라티오스"
+        ],
+        "lopunny": [
+            "이어롭"
+        ],
+        "lucario": [
+            "루카리오"
+        ],
+        "lucario-mega-z": [
+            "루카리오 Z"
+        ],
+        "malamar": [
+            "칼라마네로"
+        ],
+        "manectric": [
+            "썬더볼트"
+        ],
+        "mawile": [
+            "입치트"
+        ],
+        "medicham": [
+            "요가램"
+        ],
+        "meganium": [
+            "메가니움"
+        ],
+        "meowstic": [
+            "냐오닉스"
+        ],
+        "metagross": [
+            "메타그로스"
+        ],
+        "pidgeot": [
+            "피죤투"
+        ],
+        "pinsir": [
+            "쁘사이저"
+        ],
+        "pyroar": [
+            "화염레오"
+        ],
+        "raichu": [
+            "라이츄"
+        ],
+        "raichu-mega-x": [
+            "라이츄 X"
+        ],
+        "raichu-mega-y": [
+            "라이츄 Y"
+        ],
+        "sableye": [
+            "깜까미"
+        ],
+        "salamence": [
+            "보만다"
+        ],
+        "sceptile": [
+            "나무킹"
+        ],
+        "scizor": [
+            "핫삼"
+        ],
+        "scolipede": [
+            "펜드라"
+        ],
+        "scovillain": [
+            "스코빌런"
+        ],
+        "scrafty": [
+            "곤율거니"
+        ],
+        "sharpedo": [
+            "샤크니아"
+        ],
+        "skarmory": [
+            "무장조"
+        ],
+        "slowbro": [
+            "야도란"
+        ],
+        "staraptor": [
+            "찌르호크"
+        ],
+        "starmie": [
+            "아쿠스타"
+        ],
+        "steelix": [
+            "강철톤"
+        ],
+        "swampert": [
+            "대짱이"
+        ],
+        "tatsugiri": [
+            "싸리용"
+        ],
+        "tyranitar": [
+            "마기라스"
+        ],
+        "venusaur": [
+            "이상해꽃"
+        ],
+        "victreebel": [
+            "우츠보트"
+        ]
+    },
+    "chi_sim": {
+        "abomasnow": [
+            "暴雪王"
+        ],
+        "absol": [
+            "阿勃梭鲁"
+        ],
+        "absol-mega-z": [
+            "阿勃梭鲁 Z"
+        ],
+        "aerodactyl": [
+            "化石翼龙"
+        ],
+        "aggron": [
+            "波士可多拉"
+        ],
+        "alakazam": [
+            "胡地"
+        ],
+        "altaria": [
+            "七夕青鸟"
+        ],
+        "ampharos": [
+            "电龙"
+        ],
+        "audino": [
+            "差不多娃娃"
+        ],
+        "banette": [
+            "诅咒娃娃"
+        ],
+        "barbaracle": [
+            "龟足巨铠"
+        ],
+        "baxcalibur": [
+            "戟脊龙"
+        ],
+        "beedrill": [
+            "大针蜂"
+        ],
+        "blastoise": [
+            "水箭龟"
+        ],
+        "blaziken": [
+            "火焰鸡"
+        ],
+        "camerupt": [
+            "喷火驼"
+        ],
+        "chandelure": [
+            "水晶灯火灵"
+        ],
+        "charizard": [
+            "喷火龙"
+        ],
+        "charizard-mega-x": [
+            "喷火龙 X"
+        ],
+        "charizard-mega-y": [
+            "喷火龙 Y"
+        ],
+        "chesnaught": [
+            "布里卡隆"
+        ],
+        "chimecho": [
+            "风铃铃"
+        ],
+        "clefable": [
+            "皮可西"
+        ],
+        "crabominable": [
+            "好胜毛蟹"
+        ],
+        "delphox": [
+            "妖火红狐"
+        ],
+        "dragalge": [
+            "毒藻龙"
+        ],
+        "dragonite": [
+            "快龙"
+        ],
+        "drampa": [
+            "老翁龙"
+        ],
+        "eelektross": [
+            "麻麻鳗鱼王"
+        ],
+        "emboar": [
+            "炎武王"
+        ],
+        "excadrill": [
+            "龙头地鼠"
+        ],
+        "falinks": [
+            "列阵兵"
+        ],
+        "feraligatr": [
+            "大力鳄"
+        ],
+        "floette": [
+            "花叶蒂"
+        ],
+        "froslass": [
+            "雪妖女"
+        ],
+        "gallade": [
+            "艾路雷朵"
+        ],
+        "garchomp": [
+            "烈咬陆鲨"
+        ],
+        "garchomp-mega-z": [
+            "烈咬陆鲨 Z"
+        ],
+        "gardevoir": [
+            "沙奈朵"
+        ],
+        "gengar": [
+            "耿鬼"
+        ],
+        "glalie": [
+            "冰鬼护"
+        ],
+        "glimmora": [
+            "晶光花"
+        ],
+        "golisopod": [
+            "具甲武者"
+        ],
+        "golurk": [
+            "泥偶巨人"
+        ],
+        "greninja": [
+            "甲贺忍蛙"
+        ],
+        "gyarados": [
+            "暴鲤龙"
+        ],
+        "hawlucha": [
+            "摔角鹰人"
+        ],
+        "heatran": [
+            "席多蓝恩"
+        ],
+        "heracross": [
+            "赫拉克罗斯"
+        ],
+        "houndoom": [
+            "黑鲁加"
+        ],
+        "kangaskhan": [
+            "袋兽"
+        ],
+        "latias": [
+            "拉帝亚斯"
+        ],
+        "latios": [
+            "拉帝欧斯"
+        ],
+        "lopunny": [
+            "长耳兔"
+        ],
+        "lucario": [
+            "路卡利欧"
+        ],
+        "lucario-mega-z": [
+            "路卡利欧 Z"
+        ],
+        "malamar": [
+            "乌贼王"
+        ],
+        "manectric": [
+            "雷电兽"
+        ],
+        "mawile": [
+            "大嘴娃"
+        ],
+        "medicham": [
+            "恰雷姆"
+        ],
+        "meganium": [
+            "大竺葵"
+        ],
+        "meowstic": [
+            "超能妙喵"
+        ],
+        "metagross": [
+            "巨金怪"
+        ],
+        "pidgeot": [
+            "大比鸟"
+        ],
+        "pinsir": [
+            "凯罗斯"
+        ],
+        "pyroar": [
+            "火炎狮"
+        ],
+        "raichu": [
+            "雷丘"
+        ],
+        "raichu-mega-x": [
+            "雷丘 X"
+        ],
+        "raichu-mega-y": [
+            "雷丘 Y"
+        ],
+        "sableye": [
+            "勾魂眼"
+        ],
+        "salamence": [
+            "暴飞龙"
+        ],
+        "sceptile": [
+            "蜥蜴王"
+        ],
+        "scizor": [
+            "巨钳螳螂"
+        ],
+        "scolipede": [
+            "蜈蚣王"
+        ],
+        "scovillain": [
+            "狠辣椒"
+        ],
+        "scrafty": [
+            "头巾混混"
+        ],
+        "sharpedo": [
+            "巨牙鲨"
+        ],
+        "skarmory": [
+            "盔甲鸟"
+        ],
+        "slowbro": [
+            "呆壳兽"
+        ],
+        "staraptor": [
+            "姆克鹰"
+        ],
+        "starmie": [
+            "宝石海星"
+        ],
+        "steelix": [
+            "大钢蛇"
+        ],
+        "swampert": [
+            "巨沼怪"
+        ],
+        "tatsugiri": [
+            "米立龙"
+        ],
+        "tyranitar": [
+            "班基拉斯"
+        ],
+        "venusaur": [
+            "妙蛙花"
+        ],
+        "victreebel": [
+            "大食花"
+        ]
+    },
+    "chi_tra": {
+        "abomasnow": [
+            "暴雪王"
+        ],
+        "absol": [
+            "阿勃梭魯"
+        ],
+        "absol-mega-z": [
+            "阿勃梭魯 Z"
+        ],
+        "aerodactyl": [
+            "化石翼龍"
+        ],
+        "aggron": [
+            "波士可多拉"
+        ],
+        "alakazam": [
+            "胡地"
+        ],
+        "altaria": [
+            "七夕青鳥"
+        ],
+        "ampharos": [
+            "電龍"
+        ],
+        "audino": [
+            "差不多娃娃"
+        ],
+        "banette": [
+            "詛咒娃娃"
+        ],
+        "barbaracle": [
+            "龜足巨鎧"
+        ],
+        "baxcalibur": [
+            "戟脊龍"
+        ],
+        "beedrill": [
+            "大針蜂"
+        ],
+        "blastoise": [
+            "水箭龜"
+        ],
+        "blaziken": [
+            "火焰雞"
+        ],
+        "camerupt": [
+            "噴火駝"
+        ],
+        "chandelure": [
+            "水晶燈火靈"
+        ],
+        "charizard": [
+            "噴火龍"
+        ],
+        "charizard-mega-x": [
+            "噴火龍 X"
+        ],
+        "charizard-mega-y": [
+            "噴火龍 Y"
+        ],
+        "chesnaught": [
+            "布里卡隆"
+        ],
+        "chimecho": [
+            "風鈴鈴"
+        ],
+        "clefable": [
+            "皮可西"
+        ],
+        "crabominable": [
+            "好勝毛蟹"
+        ],
+        "delphox": [
+            "妖火紅狐"
+        ],
+        "dragalge": [
+            "毒藻龍"
+        ],
+        "dragonite": [
+            "快龍"
+        ],
+        "drampa": [
+            "老翁龍"
+        ],
+        "eelektross": [
+            "麻麻鰻魚王"
+        ],
+        "emboar": [
+            "炎武王"
+        ],
+        "excadrill": [
+            "龍頭地鼠"
+        ],
+        "falinks": [
+            "列陣兵"
+        ],
+        "feraligatr": [
+            "大力鱷"
+        ],
+        "floette": [
+            "花葉蒂"
+        ],
+        "froslass": [
+            "雪妖女"
+        ],
+        "gallade": [
+            "艾路雷朵"
+        ],
+        "garchomp": [
+            "烈咬陸鯊"
+        ],
+        "garchomp-mega-z": [
+            "烈咬陸鯊 Z"
+        ],
+        "gardevoir": [
+            "沙奈朵"
+        ],
+        "gengar": [
+            "耿鬼"
+        ],
+        "glalie": [
+            "冰鬼護"
+        ],
+        "glimmora": [
+            "晶光花"
+        ],
+        "golisopod": [
+            "具甲武者"
+        ],
+        "golurk": [
+            "泥偶巨人"
+        ],
+        "greninja": [
+            "甲賀忍蛙"
+        ],
+        "gyarados": [
+            "暴鯉龍"
+        ],
+        "hawlucha": [
+            "摔角鷹人"
+        ],
+        "heatran": [
+            "席多藍恩"
+        ],
+        "heracross": [
+            "赫拉克羅斯"
+        ],
+        "houndoom": [
+            "黑魯加"
+        ],
+        "kangaskhan": [
+            "袋獸"
+        ],
+        "latias": [
+            "拉帝亞斯"
+        ],
+        "latios": [
+            "拉帝歐斯"
+        ],
+        "lopunny": [
+            "長耳兔"
+        ],
+        "lucario": [
+            "路卡利歐"
+        ],
+        "lucario-mega-z": [
+            "路卡利歐 Z"
+        ],
+        "malamar": [
+            "烏賊王"
+        ],
+        "manectric": [
+            "雷電獸"
+        ],
+        "mawile": [
+            "大嘴娃"
+        ],
+        "medicham": [
+            "恰雷姆"
+        ],
+        "meganium": [
+            "大竺葵"
+        ],
+        "meowstic": [
+            "超能妙喵"
+        ],
+        "metagross": [
+            "巨金怪"
+        ],
+        "pidgeot": [
+            "大比鳥"
+        ],
+        "pinsir": [
+            "凱羅斯"
+        ],
+        "pyroar": [
+            "火炎獅"
+        ],
+        "raichu": [
+            "雷丘"
+        ],
+        "raichu-mega-x": [
+            "雷丘 X"
+        ],
+        "raichu-mega-y": [
+            "雷丘 Y"
+        ],
+        "sableye": [
+            "勾魂眼"
+        ],
+        "salamence": [
+            "暴飛龍"
+        ],
+        "sceptile": [
+            "蜥蜴王"
+        ],
+        "scizor": [
+            "巨鉗螳螂"
+        ],
+        "scolipede": [
+            "蜈蚣王"
+        ],
+        "scovillain": [
+            "狠辣椒"
+        ],
+        "scrafty": [
+            "頭巾混混"
+        ],
+        "sharpedo": [
+            "巨牙鯊"
+        ],
+        "skarmory": [
+            "盔甲鳥"
+        ],
+        "slowbro": [
+            "呆殼獸"
+        ],
+        "staraptor": [
+            "姆克鷹"
+        ],
+        "starmie": [
+            "寶石海星"
+        ],
+        "steelix": [
+            "大鋼蛇"
+        ],
+        "swampert": [
+            "巨沼怪"
+        ],
+        "tatsugiri": [
+            "米立龍"
+        ],
+        "tyranitar": [
+            "班基拉斯"
+        ],
+        "venusaur": [
+            "妙蛙花"
+        ],
+        "victreebel": [
+            "大食花"
+        ]
+    }
+}

@@ -1,0 +1,209 @@
+{
+    "eng": {
+        "attack": [
+            "Attack"
+        ],
+        "defense": [
+            "Defense"
+        ],
+        "sp-atk": [
+            "Sp. Atk"
+        ],
+        "sp-def": [
+            "Sp. Def"
+        ],
+        "speed": [
+            "Speed"
+        ],
+        "evasiveness": [
+            "evasiveness"
+        ],
+        "accuracy": [
+            "accuracy"
+        ]
+    },
+    "jpn": {
+        "attack": [
+            "攻撃"
+        ],
+        "defense": [
+            "防御"
+        ],
+        "sp-atk": [
+            "特攻"
+        ],
+        "sp-def": [
+            "特防"
+        ],
+        "speed": [
+            "素早さ"
+        ],
+        "evasiveness": [
+            "回避率"
+        ],
+        "accuracy": [
+            "命中率"
+        ]
+    },
+    "spa": {
+        "attack": [
+            "Ataque"
+        ],
+        "defense": [
+            "Defensa"
+        ],
+        "sp-atk": [
+            "Ataque Especial"
+        ],
+        "sp-def": [
+            "Defensa Especial"
+        ],
+        "speed": [
+            "Velocidad"
+        ],
+        "evasiveness": [
+            "Evasión"
+        ],
+        "accuracy": [
+            "Precisión"
+        ]
+    },
+    "fra": {
+        "attack": [
+            "Attaque"
+        ],
+        "defense": [
+            "Défense"
+        ],
+        "sp-atk": [
+            "Attaque Spéciale"
+        ],
+        "sp-def": [
+            "Défense Spéciale"
+        ],
+        "speed": [
+            "Vitesse"
+        ],
+        "evasiveness": [
+            "Esquive"
+        ],
+        "accuracy": [
+            "Précision"
+        ]
+    },
+    "deu": {
+        "attack": [
+            "Angriff"
+        ],
+        "defense": [
+            "Verteidigung"
+        ],
+        "sp-atk": [
+            "Spezial-Angriff"
+        ],
+        "sp-def": [
+            "Spezial-Verteidigung"
+        ],
+        "speed": [
+            "Initiative"
+        ],
+        "evasiveness": [
+            "Ausweichwert"
+        ],
+        "accuracy": [
+            "Genauigkeit"
+        ]
+    },
+    "ita": {
+        "attack": [
+            "Attacco"
+        ],
+        "defense": [
+            "Difesa"
+        ],
+        "sp-atk": [
+            "Attacco Speciale"
+        ],
+        "sp-def": [
+            "Difesa Speciale"
+        ],
+        "speed": [
+            "Velocità"
+        ],
+        "evasiveness": [
+            "elusione"
+        ],
+        "accuracy": [
+            "precisione"
+        ]
+    },
+    "kor": {
+        "attack": [
+            "공격"
+        ],
+        "defense": [
+            "방어"
+        ],
+        "sp-atk": [
+            "특수공격"
+        ],
+        "sp-def": [
+            "특수방어"
+        ],
+        "speed": [
+            "스피드"
+        ],
+        "evasiveness": [
+            "회피율"
+        ],
+        "accuracy": [
+            "명중률"
+        ]
+    },
+    "chi_sim": {
+        "attack": [
+            "攻击"
+        ],
+        "defense": [
+            "防御"
+        ],
+        "sp-atk": [
+            "特攻"
+        ],
+        "sp-def": [
+            "特防"
+        ],
+        "speed": [
+            "速度"
+        ],
+        "evasiveness": [
+            "闪避率"
+        ],
+        "accuracy": [
+            "命中率"
+        ]
+    },
+    "chi_tra": {
+        "attack": [
+            "攻擊"
+        ],
+        "defense": [
+            "防禦"
+        ],
+        "sp-atk": [
+            "特攻"
+        ],
+        "sp-def": [
+            "特防"
+        ],
+        "speed": [
+            "速度"
+        ],
+        "evasiveness": [
+            "閃避率"
+        ],
+        "accuracy": [
+            "命中率"
+        ]
+    }
+}
