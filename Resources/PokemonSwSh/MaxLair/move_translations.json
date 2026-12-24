@@ -192,10 +192,16 @@
         "zh-Hans": "终极吸取"
     },
     "804": {
+        "ja-Hrkt": "ライジングボルト",
         "ko": "라이징볼트",
+        "zh-Hant": "電力上升",
         "fr": "Monte-Tension",
+        "de": "Hochspannung",
         "es": "Alto Voltaje",
-        "en": "Rising Voltage"
+        "it": "Elettroimpennata",
+        "en": "Rising Voltage",
+        "ja": "ライジングボルト",
+        "zh-Hans": "电力上升"
     },
     "683": {
         "ja-Hrkt": "スピードスワップ",
@@ -378,10 +384,16 @@
         "zh-Hans": "剑舞"
     },
     "815": {
-        "ko": "열사의대지t",
+        "ja-Hrkt": "ねっさのだいち",
+        "ko": "열사의대지",
+        "zh-Hant": "熱沙大地",
         "fr": "Sable Ardent",
+        "de": "Brandsand",
         "es": "Arenas Ardientes",
-        "en": "Scorching Sands"
+        "it": "Sabbiardente",
+        "en": "Scorching Sands",
+        "ja": "ねっさのだいち",
+        "zh-Hans": "热沙大地"
     },
     "204": {
         "ja-Hrkt": "あまえる",
@@ -504,10 +516,16 @@
         "zh-Hans": "反射壁"
     },
     "800": {
+        "ja-Hrkt": "メテオビーム",
         "ko": "메테오빔",
+        "zh-Hant": "流星光束",
         "fr": "Laser Météore",
+        "de": "Meteorstrahl",
         "es": "Rayo Meteórico",
-        "en": "Meteor Beam"
+        "it": "Raggiometeora",
+        "en": "Meteor Beam",
+        "ja": "メテオビーム",
+        "zh-Hans": "流星光束"
     },
     "605": {
         "ja-Hrkt": "マジカルシャイン",
@@ -582,10 +600,16 @@
         "zh-Hans": "吸取之吻"
     },
     "797": {
+        "ja-Hrkt": "ワイドフォース",
         "ko": "와이드포스",
+        "zh-Hant": "廣域戰力",
         "fr": "Vaste Pouvoir",
+        "de": "Flächenmacht",
         "es": "Vasta Fuerza",
-        "en": "Expanding Force"
+        "it": "Vastenergia",
+        "en": "Expanding Force",
+        "ja": "ワイドフォース",
+        "zh-Hans": "广域战力"
     },
     "186": {
         "ja-Hrkt": "てんしのキッス",
@@ -828,10 +852,16 @@
         "zh-Hans": "泰山压顶"
     },
     "811": {
+        "ja-Hrkt": "コーチング",
         "ko": "코칭",
+        "zh-Hant": "指導",
         "fr": "Coaching",
+        "de": "Coaching",
         "es": "Motivación",
-        "en": "Coaching"
+        "it": "Coaching",
+        "en": "Coaching",
+        "ja": "コーチング",
+        "zh-Hans": "指导"
     },
     "710": {
         "ja-Hrkt": "アクアブレイク",
@@ -1086,10 +1116,16 @@
         "zh-Hans": "精神利刃"
     },
     "805": {
+        "ja-Hrkt": "だいちのはどう",
         "ko": "대지의파동",
+        "zh-Hant": "大地波動",
         "fr": "Champlification",
+        "de": "Feldimpuls",
         "es": "Pulso de Campo",
-        "en": "Terrain Pulse"
+        "it": "Campopulsar",
+        "en": "Terrain Pulse",
+        "ja": "だいちのはどう",
+        "zh-Hans": "大地波动"
     },
     "155": {
         "ja-Hrkt": "ホネブーメラン",
@@ -1380,10 +1416,16 @@
         "zh-Hans": "强力鞭打"
     },
     "803": {
-        "ko": "﻿그래스슬라이더",
+        "ja-Hrkt": "グラススライダー",
+        "ko": "그래스슬라이더",
+        "zh-Hant": "青草滑梯",
         "fr": "Gliss'Herbe",
+        "de": "Grasrutsche",
         "es": "Fitoimpulso",
-        "en": "Grassy Glide"
+        "it": "Erboscivolata",
+        "en": "Grassy Glide",
+        "ja": "グラススライダー",
+        "zh-Hans": "青草滑梯"
     },
     "200": {
         "ja-Hrkt": "げきりん",
@@ -1530,10 +1572,16 @@
         "zh-Hans": "大字爆炎"
     },
     "807": {
+        "ja-Hrkt": "しっとのほのお",
         "ko": "질투의불꽃",
+        "zh-Hant": "妒火",
         "fr": "Feu Envieux",
+        "de": "Neidflammen",
         "es": "Envidia Ardiente",
-        "en": "Burning Jealousy"
+        "it": "Fiamminvidia",
+        "en": "Burning Jealousy",
+        "ja": "しっとのほのお",
+        "zh-Hans": "妒火"
     },
     "144": {
         "ja-Hrkt": "へんしん",
@@ -1641,13 +1689,19 @@
         "it": "Vastoimpatto",
         "en": "Breaking Swipe",
         "ja": "ワイドブレイカー",
-        "zh-Hans": "廣域破壞"
+        "zh-Hans": "广域破坏"
     },
     "799": {
+        "ja-Hrkt": "スケイルショット",
         "ko": "스케일샷",
+        "zh-Hant": "鱗射",
         "fr": "Rafale Écailles",
+        "de": "Schuppenschuss",
         "es": "Ráfaga Escamas",
-        "en": "Scale Shot"
+        "it": "Squamacolpo",
+        "en": "Scale Shot",
+        "ja": "スケイルショット",
+        "zh-Hans": "鳞射"
     },
     "497": {
         "ja-Hrkt": "エコーボイス",
@@ -1678,7 +1732,7 @@
         "ko": "이상한빛",
         "zh-Hant": "奇異之光",
         "fr": "Onde Folie",
-        "de": "Konfustrahl",
+        "de": "Konfusstrahl",
         "es": "Rayo Confuso",
         "it": "Stordiraggio",
         "en": "Confuse Ray",
@@ -1743,7 +1797,7 @@
         "it": "Schiacciacorpo",
         "en": "Body Press",
         "ja": "ボディプレス",
-        "zh-Hans": "撲擊"
+        "zh-Hans": "扑击"
     },
     "414": {
         "ja-Hrkt": "だいちのちから",
@@ -1806,34 +1860,64 @@
         "zh-Hans": "贝壳刃"
     },
     "806": {
+        "ja-Hrkt": "はいよるいちげき",
         "ko": "엄습하는일격",
+        "zh-Hant": "爬擊",
         "fr": "Ravage Rampant",
+        "de": "Krabbelkracher",
         "es": "Golpe Rastrero",
-        "en": "Skitter Smack"
+        "it": "Strisciacolpo",
+        "en": "Skitter Smack",
+        "ja": "はいよるいちげき",
+        "zh-Hans": "爬击"
     },
     "814": {
+        "ja-Hrkt": "ダブルウイング",
         "ko": "더블윙",
+        "zh-Hant": "雙翼",
         "fr": "Double Volée",
+        "de": "Doppelflügel",
         "es": "Ala Bis",
-        "en": "Dual Wingbeat"
+        "it": "Doppia Ala",
+        "en": "Dual Wingbeat",
+        "ja": "ダブルウイング",
+        "zh-Hans": "双翼"
     },
     "798": {
+        "ja-Hrkt": "アイアンローラー",
         "ko": "아이언롤러",
+        "zh-Hant": "鐵滾輪",
         "fr": "Métalliroue",
+        "de": "Eisenwalze",
         "es": "Allanador Férreo",
-        "en": "Steel Roller"
+        "it": "Ferrorullo",
+        "en": "Steel Roller",
+        "ja": "アイアンローラー",
+        "zh-Hans": "铁滚轮"
     },
     "813": {
+        "ja-Hrkt": "トリプルアクセル",
         "ko": "트리플악셀",
+        "zh-Hant": "三旋擊",
         "fr": "Triple Axel",
+        "de": "Dreifach-Axel",
         "es": "Triple Axel",
-        "en": "Triple Axel"
+        "it": "Triplo Axel",
+        "en": "Triple Axel",
+        "ja": "トリプルアクセル",
+        "zh-Hans": "三旋击"
     },
     "808": {
+        "ja-Hrkt": "うっぷんばらし",
         "ko": "분풀이",
+        "zh-Hant": "洩憤",
         "fr": "Cent Rancunes",
+        "de": "Frustventil",
         "es": "Desahogo",
-        "en": "Lash Out"
+        "it": "Sfogarabbia",
+        "en": "Lash Out",
+        "ja": "うっぷんばらし",
+        "zh-Hans": "泄愤"
     },
     "420": {
         "ja-Hrkt": "こおりのつぶて",
@@ -2356,7 +2440,7 @@
         "ko": "스킬스웹",
         "zh-Hant": "特性互換",
         "fr": "Échange",
-        "de": "Wertewechsel",
+        "de": "Fähigkeitstausch",
         "es": "Intercambio",
         "it": "Baratto",
         "en": "Skill Swap",
@@ -2661,7 +2745,7 @@
         "it": "Cambiomarcia",
         "en": "Shift Gear",
         "ja": "ギアチェンジ",
-        "zh-Hans": "换挡"
+        "zh-Hans": "换档"
     },
     "522": {
         "ja-Hrkt": "むしのていこう",
@@ -3148,7 +3232,7 @@
         "ko": "뱀눈초리",
         "zh-Hant": "大蛇瞪眼",
         "fr": "Regard Médusant",
-        "de": "Giftblick",
+        "de": "Schlangenblick",
         "es": "Deslumbrar",
         "it": "Sguardo Feroce",
         "en": "Glare",
@@ -3213,7 +3297,7 @@
         "it": "Decorazione",
         "en": "Decorate",
         "ja": "デコレーション",
-        "zh-Hans": "裝飾"
+        "zh-Hans": "装饰"
     },
     "660": {
         "ja-Hrkt": "であいがしら",
@@ -3240,7 +3324,7 @@
         "zh-Hans": "冥想"
     },
     "783": {
-        "ja-Hrkt": "オーラ",
+        "ja-Hrkt": "オーラぐるま",
         "ko": "오라휠",
         "zh-Hant": "氣場輪",
         "fr": "Roue Libre",
@@ -3248,8 +3332,8 @@
         "es": "Rueda Aural",
         "it": "Ruota d'Aura",
         "en": "Aura Wheel",
-        "ja": "オーラ",
-        "zh-Hans": "氣場輪"
+        "ja": "オーラぐるま",
+        "zh-Hans": "气场轮"
     },
     "407": {
         "ja-Hrkt": "ドラゴンダイブ",
