@@ -1,0 +1,652 @@
+{
+    "weather": {
+        "eng": {
+            "sun": [
+                "Harsh Sunlight"
+            ],
+            "rain": [
+                "Rain"
+            ],
+            "sandstorm": [
+                "Sandstorm"
+            ],
+            "snow": [
+                "Snow"
+            ]
+        },
+        "jpn": {
+            "sun": [
+                "にほんばれ状態"
+            ],
+            "rain": [
+                "あめ状態"
+            ],
+            "sandstorm": [
+                "すなあらし状態"
+            ],
+            "snow": [
+                "ゆき状態"
+            ]
+        },
+        "spa": {
+            "sun": [
+                "Sol"
+            ],
+            "rain": [
+                "Lluvia"
+            ],
+            "sandstorm": [
+                "Tormenta de arena"
+            ],
+            "snow": [
+                "Nieve"
+            ]
+        },
+        "fra": {
+            "sun": [
+                "Soleil"
+            ],
+            "rain": [
+                "Pluie"
+            ],
+            "sandstorm": [
+                "Tempête de sable"
+            ],
+            "snow": [
+                "Neige"
+            ]
+        },
+        "deu": {
+            "sun": [
+                "Sonnenschein"
+            ],
+            "rain": [
+                "Regen"
+            ],
+            "sandstorm": [
+                "Sandsturm"
+            ],
+            "snow": [
+                "Schnee"
+            ]
+        },
+        "ita": {
+            "sun": [
+                "Sole intenso"
+            ],
+            "rain": [
+                "Pioggia"
+            ],
+            "sandstorm": [
+                "Tempesta di sabbia"
+            ],
+            "snow": [
+                "Neve"
+            ]
+        },
+        "kor": {
+            "sun": [
+                "쾌청 상태"
+            ],
+            "rain": [
+                "비 상태"
+            ],
+            "sandstorm": [
+                "모래바람 상태"
+            ],
+            "snow": [
+                "눈 상태"
+            ]
+        },
+        "chi_sim": {
+            "sun": [
+                "大晴天状态"
+            ],
+            "rain": [
+                "下雨状态"
+            ],
+            "sandstorm": [
+                "沙暴状态"
+            ],
+            "snow": [
+                "下雪状态"
+            ]
+        },
+        "chi_tra": {
+            "sun": [
+                "大晴天狀態"
+            ],
+            "rain": [
+                "下雨狀態"
+            ],
+            "sandstorm": [
+                "沙暴狀態"
+            ],
+            "snow": [
+                "下雪狀態"
+            ]
+        }
+    },
+    "terrain": {
+        "eng": {
+            "electric": [
+                "Electric Terrain"
+            ],
+            "grassy": [
+                "Grassy Terrain"
+            ],
+            "misty": [
+                "Misty Terrain"
+            ],
+            "psychic": [
+                "Psychic Terrain"
+            ]
+        },
+        "jpn": {
+            "electric": [
+                "エレキフィールド状態"
+            ],
+            "grassy": [
+                "グラスフィールド状態"
+            ],
+            "misty": [
+                "ミストフィールド状態"
+            ],
+            "psychic": [
+                "サイコフィールド状態"
+            ]
+        },
+        "spa": {
+            "electric": [
+                "Campo eléctrico"
+            ],
+            "grassy": [
+                "Campo de hierba",
+                "Campo de césped"
+            ],
+            "misty": [
+                "Campo de niebla"
+            ],
+            "psychic": [
+                "Campo psíquico"
+            ]
+        },
+        "fra": {
+            "electric": [
+                "Champ Électrifié"
+            ],
+            "grassy": [
+                "Champ Herbu"
+            ],
+            "misty": [
+                "Champ Brumeux"
+            ],
+            "psychic": [
+                "Champ Psychique"
+            ]
+        },
+        "deu": {
+            "electric": [
+                "Elektrofeld"
+            ],
+            "grassy": [
+                "Grasfeld"
+            ],
+            "misty": [
+                "Nebelfeld"
+            ],
+            "psychic": [
+                "Psychofeld"
+            ]
+        },
+        "ita": {
+            "electric": [
+                "Campo elettrico"
+            ],
+            "grassy": [
+                "Campo erboso"
+            ],
+            "misty": [
+                "Campo nebbioso"
+            ],
+            "psychic": [
+                "Campo psichico"
+            ]
+        },
+        "kor": {
+            "electric": [
+                "일렉트릭필드 상태"
+            ],
+            "grassy": [
+                "그래스필드 상태"
+            ],
+            "misty": [
+                "미스트필드 상태"
+            ],
+            "psychic": [
+                "사이코필드 상태"
+            ]
+        },
+        "chi_sim": {
+            "electric": [
+                "电气场地状态"
+            ],
+            "grassy": [
+                "青草场地状态"
+            ],
+            "misty": [
+                "薄雾场地状态"
+            ],
+            "psychic": [
+                "精神场地状态"
+            ]
+        },
+        "chi_tra": {
+            "electric": [
+                "電氣場地狀態"
+            ],
+            "grassy": [
+                "青草場地狀態"
+            ],
+            "misty": [
+                "薄霧場地狀態"
+            ],
+            "psychic": [
+                "精神場地狀態"
+            ]
+        }
+    },
+    "field": {
+        "eng": {
+            "trick-room": [
+                "Trick Room"
+            ],
+            "magic-room": [
+                "Magic Room"
+            ],
+            "wonder-room": [
+                "Wonder Room"
+            ],
+            "gravity": [
+                "Gravity"
+            ]
+        },
+        "jpn": {
+            "trick-room": [
+                "トリックルーム状態"
+            ],
+            "magic-room": [
+                "マジックルーム状態"
+            ],
+            "wonder-room": [
+                "ワンダールーム状態"
+            ],
+            "gravity": [
+                "じゅうりょく状態"
+            ]
+        },
+        "spa": {
+            "trick-room": [
+                "Espacio Raro"
+            ],
+            "magic-room": [
+                "Zona Mágica"
+            ],
+            "wonder-room": [
+                "Zona Extraña"
+            ],
+            "gravity": [
+                "Gravedad"
+            ]
+        },
+        "fra": {
+            "trick-room": [
+                "Distorsion"
+            ],
+            "magic-room": [
+                "Zone Magique"
+            ],
+            "wonder-room": [
+                "Zone Étrange"
+            ],
+            "gravity": [
+                "Gravité"
+            ]
+        },
+        "deu": {
+            "trick-room": [
+                "Bizarroraum"
+            ],
+            "magic-room": [
+                "Magieraum"
+            ],
+            "wonder-room": [
+                "Wunderraum"
+            ],
+            "gravity": [
+                "Erdanziehung"
+            ]
+        },
+        "ita": {
+            "trick-room": [
+                "Zona distorta"
+            ],
+            "magic-room": [
+                "Zona magica"
+            ],
+            "wonder-room": [
+                "Zona miracolosa"
+            ],
+            "gravity": [
+                "Gravità"
+            ]
+        },
+        "kor": {
+            "trick-room": [
+                "트릭룸 상태"
+            ],
+            "magic-room": [
+                "매직룸 상태"
+            ],
+            "wonder-room": [
+                "원더룸 상태"
+            ],
+            "gravity": [
+                "중력 상태"
+            ]
+        },
+        "chi_sim": {
+            "trick-room": [
+                "戏法空间状态"
+            ],
+            "magic-room": [
+                "魔法空间状态"
+            ],
+            "wonder-room": [
+                "奇妙空间状态"
+            ],
+            "gravity": [
+                "重力状态"
+            ]
+        },
+        "chi_tra": {
+            "trick-room": [
+                "戲法空間狀態"
+            ],
+            "magic-room": [
+                "魔法空間狀態"
+            ],
+            "wonder-room": [
+                "奇妙空間狀態"
+            ],
+            "gravity": [
+                "重力狀態"
+            ]
+        }
+    },
+    "side": {
+        "eng": {
+            "tailwind": [
+                "Tailwind"
+            ],
+            "safeguard": [
+                "Safeguard"
+            ],
+            "stealth-rock": [
+                "Stealth Rock"
+            ],
+            "toxic-spikes": [
+                "Toxic Spikes"
+            ],
+            "sticky-web": [
+                "Sticky Web"
+            ],
+            "light-screen": [
+                "Light Screen"
+            ],
+            "reflect": [
+                "Reflect"
+            ],
+            "spikes": [
+                "Spikes"
+            ],
+            "aurora-veil": [
+                "Aurora Veil"
+            ]
+        },
+        "jpn": {
+            "tailwind": [
+                "おいかぜ状態"
+            ],
+            "safeguard": [
+                "しんぴのまもり状態"
+            ],
+            "stealth-rock": [
+                "ステルスロック状態"
+            ],
+            "toxic-spikes": [
+                "どくびし状態"
+            ],
+            "sticky-web": [
+                "ねばねばネット状態"
+            ],
+            "light-screen": [
+                "ひかりのかべ状態"
+            ],
+            "reflect": [
+                "リフレクター状態"
+            ],
+            "spikes": [
+                "まきびし状態"
+            ],
+            "aurora-veil": [
+                "オーロラベール状態"
+            ]
+        },
+        "spa": {
+            "tailwind": [
+                "Viento Afín"
+            ],
+            "safeguard": [
+                "Velo Sagrado"
+            ],
+            "stealth-rock": [
+                "Trampa Rocas",
+                "Trampa de Rocas"
+            ],
+            "toxic-spikes": [
+                "Púas tóxicas"
+            ],
+            "sticky-web": [
+                "Red Viscosa",
+                "Red Pegajosa"
+            ],
+            "light-screen": [
+                "Pantalla de Luz"
+            ],
+            "reflect": [
+                "Reflejo"
+            ],
+            "spikes": [
+                "Púas"
+            ],
+            "aurora-veil": [
+                "Velo Aurora"
+            ]
+        },
+        "fra": {
+            "tailwind": [
+                "Vent Arrière"
+            ],
+            "safeguard": [
+                "Rune Protect"
+            ],
+            "stealth-rock": [
+                "Piège de Roc"
+            ],
+            "toxic-spikes": [
+                "Pics Toxik"
+            ],
+            "sticky-web": [
+                "Toile Gluante"
+            ],
+            "light-screen": [
+                "Mur Lumière"
+            ],
+            "reflect": [
+                "Protection"
+            ],
+            "spikes": [
+                "Picots"
+            ],
+            "aurora-veil": [
+                "Voile Aurore"
+            ]
+        },
+        "deu": {
+            "tailwind": [
+                "Rückenwind"
+            ],
+            "safeguard": [
+                "Bodyguard"
+            ],
+            "stealth-rock": [
+                "Tarnsteine"
+            ],
+            "toxic-spikes": [
+                "Giftspitzen"
+            ],
+            "sticky-web": [
+                "Klebenetz"
+            ],
+            "light-screen": [
+                "Lichtschild"
+            ],
+            "reflect": [
+                "Reflektor"
+            ],
+            "spikes": [
+                "Stachler"
+            ],
+            "aurora-veil": [
+                "Auroraschleier"
+            ]
+        },
+        "ita": {
+            "tailwind": [
+                "Vento in coda"
+            ],
+            "safeguard": [
+                "Salvaguardia"
+            ],
+            "stealth-rock": [
+                "Rocce levitanti"
+            ],
+            "toxic-spikes": [
+                "Punte velenose"
+            ],
+            "sticky-web": [
+                "Rete vischiosa"
+            ],
+            "light-screen": [
+                "Schermo di luce"
+            ],
+            "reflect": [
+                "Riflesso"
+            ],
+            "spikes": [
+                "Punte"
+            ],
+            "aurora-veil": [
+                "Velo dell’aurora"
+            ]
+        },
+        "kor": {
+            "tailwind": [
+                "순풍 상태"
+            ],
+            "safeguard": [
+                "신비의부적 상태"
+            ],
+            "stealth-rock": [
+                "스텔스록 상태"
+            ],
+            "toxic-spikes": [
+                "독압정 상태"
+            ],
+            "sticky-web": [
+                "끈적끈적네트 상태"
+            ],
+            "light-screen": [
+                "빛의장막 상태"
+            ],
+            "reflect": [
+                "리플렉터 상태"
+            ],
+            "spikes": [
+                "압정뿌리기 상태"
+            ],
+            "aurora-veil": [
+                "오로라베일 상태"
+            ]
+        },
+        "chi_sim": {
+            "tailwind": [
+                "顺风状态"
+            ],
+            "safeguard": [
+                "神秘守护状态"
+            ],
+            "stealth-rock": [
+                "隐形岩状态"
+            ],
+            "toxic-spikes": [
+                "毒菱状态"
+            ],
+            "sticky-web": [
+                "黏黏网状态"
+            ],
+            "light-screen": [
+                "光墙状态"
+            ],
+            "reflect": [
+                "反射壁状态"
+            ],
+            "spikes": [
+                "撒菱状态"
+            ],
+            "aurora-veil": [
+                "极光幕状态"
+            ]
+        },
+        "chi_tra": {
+            "tailwind": [
+                "順風狀態"
+            ],
+            "safeguard": [
+                "神秘守護狀態"
+            ],
+            "stealth-rock": [
+                "隱形岩狀態"
+            ],
+            "toxic-spikes": [
+                "毒菱狀態"
+            ],
+            "sticky-web": [
+                "黏黏網狀態"
+            ],
+            "light-screen": [
+                "光牆狀態"
+            ],
+            "reflect": [
+                "反射壁狀態"
+            ],
+            "spikes": [
+                "撒菱狀態"
+            ],
+            "aurora-veil": [
+                "極光幕狀態"
+            ]
+        }
+    }
+}
