@@ -12,6 +12,7 @@
         "the Catch of the Day",
         "the Celebratory",
         "the Champion",
+        "the Champion-Tiered",
         "the Cherished",
         "the Chipper",
         "the Chosen One",
@@ -199,6 +200,7 @@
         "スキをねらう",
         "タワーマスター",
         "チャンピオン",
+        "チャンピオンきゅうの",
         "ツリーウィナー",
         "ツリーマスター",
         "トゥインクルスター",
@@ -224,6 +226,7 @@
         "１００にんぬきの"
     ],
     "spa": [
+        "de Nivel Champions",
         "el Abatido",
         "el Adorable",
         "el Adormilado",
@@ -360,6 +363,7 @@
         "la Vieja Gloria"
     ],
     "fra": [
+        "de rang Champion",
         "la Beauté d’Antan",
         "la Grâce Incarnée",
         "la Légende Vivante",
@@ -581,7 +585,8 @@
         "Winzling",
         "Wolkengucker",
         "Wunscherfüller",
-        "Zeitzeuge"
+        "Zeitzeuge",
+        "der Champion-Klasse"
     ],
     "ita": [
         "Campione",
@@ -625,6 +630,7 @@
         "dalle virtù memorabili",
         "dall’acume sopraffino",
         "delle nevi",
+        "di Classe Champions",
         "di gran classe",
         "di un lontano passato",
         "dieci e lode",
@@ -779,6 +785,7 @@
         "주인이었던",
         "지적인",
         "챔피언",
+        "챔피언급",
         "천재라 불리던",
         "천재일우의",
         "최강의",
@@ -826,6 +833,7 @@
         "克服了困难的",
         "兴奋期待的",
         "冠军",
+        "冠军级的",
         "冻得发抖的",
         "刚钓上来活蹦乱跳的",
         "千载难逢的",
@@ -936,6 +944,7 @@
         "充滿幹勁的",
         "克服了困難的",
         "冠軍",
+        "冠軍級的",
         "凍得發抖的",
         "剛釣上來活蹦亂跳的",
         "千載難逢的",
